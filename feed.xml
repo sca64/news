@@ -5,9 +5,70 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:02:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 05:46:29 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Une étude préliminaire sur l'effet du cadrage des tâches dans Claude Code</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-une-etude-preliminaire-sur-l-effet-du-cadrage-des.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-une-etude-preliminaire-sur-l-effet-du-cadrage-des</guid>
+      <pubDate>Sun, 29 Nov 2026 05:46:00 GMT</pubDate>
+      <description>Une étude intitulée *Does Task Framing Change How Claude Code Works?</description>
+      <content:encoded><![CDATA[<p>Une étude intitulée <a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">*Does Task Framing Change How Claude Code Works? A Preliminary Study*</a> a été publiée sous la plume d'un·e chercheur·se hébergé·e sur GitHub Pages, et son titre est à lui seul une question : le <em>cadrage</em> d'une tâche — la manière dont on la formule et la présente à l'agent — modifie-t-il la façon dont Claude Code fonctionne ?</p>
+<p>Le mot « <em>preliminary</em> » dans le titre n'est pas un artifice de modestie. Il indique que le travail se situe en amont de conclusions définitives, qu'il ouvre une investigation plutôt qu'il ne la referme. C'est, dans le domaine encore jeune de l'ingénierie des agents conversationnels appliqués au code, une posture honnête : on ne sait pas encore grand-chose de la sensibilité comportementale de ces outils à la formulation des consignes, et le dire est préférable à simuler une certitude.</p>
+<p>L'accueil réservé à la publication donne la mesure de l'intérêt de la communauté : 951 points et 368 commentaires sur Hacker News. Pour une étude qui se veut « préliminaire », c'est un volume de discussion considérable, à la mesure de l'angoisse pratique qui la sous-tend — si le cadrage change le comportement, alors tout·e développeur·se qui délègue du code à un agent manipule, sans le mesurer, une variable qu'il ou elle croit fixée.</p>
+<p>Le chemin d'URL du billet, qui contient le mot <em>sabotage</em>, est visible et fait sens à côté du titre : la question du cadrage touche aussi à la possibilité qu'une formulation inhabituelle détourne l'agent de sa fonction attendue. Mais l'étude reste, comme elle l'annonce, préliminaire.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Hacker News (100 points et plus) — Does Task Framing Change How Claude Code Works? A Preliminary Study</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Des pizzas gratuites contre des photos pour entraîner une IA</title>
+      <link>https://sca64.github.io/news/articles/techno-des-pizzas-gratuites-contre-des-photos-pour-entrainer.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-des-pizzas-gratuites-contre-des-photos-pour-entrainer</guid>
+      <pubDate>Sun, 29 Nov 2026 05:46:00 GMT</pubDate>
+      <description>Une grande chaîne de pizzerias a lancé une opération pour le moins inhabituelle : offrir des pizzas gratuites à ses clients en échange d'une photographie de leur commande, rapporte Les Numériques .</description>
+      <content:encoded><![CDATA[<p>Une grande chaîne de pizzerias a lancé une opération pour le moins inhabituelle : offrir des pizzas gratuites à ses clients en échange d'une photographie de leur commande, rapporte <a href="https://www.lesnumeriques.com/intelligence-artificielle/une-chaine-de-restauration-rapide-offre-des-pizzas-gratuites-a-ses-clients-en-echange-de-photos-de-leurs-commandes-pour-entrainer-son-intelligence-artificielle-n268865.html">Les Numériques</a>. L'objectif affiché : collecter des images pour entraîner une intelligence artificielle et, à terme, améliorer la qualité des menus servis dans ses 6 000 restaurants.</p>
+<p>Le pari commercial semble, à première vue, gagnant pour l'enseigne comme pour les consommateurs. Quelques jours après le lancement, des milliers de photographies ont déjà afflué, chacune correspondant à une pizza offerte. Les clients se sont « bousculés », selon les termes employés par le site, pour profiter de l'aubaine.</p>
+<p>L'affaire pose toutefois une question que la dépêche ne tranche pas : que devient la photo, une fois envoyée ? Sur quoi exactement l'IA est-elle entraînée — la présentation visuelle du produit, la reconnaissance d'ingrédients, la détection d'anomalies dans les commandes ? Le texte ne le précise pas. On sait seulement que la chaîne entend s'appuyer sur cette masse d'images pour travailler sur la qualité de ses menus à grande échelle.</p>
+<p>Ce qui frappe, c'est la simplicité du mécanisme. Pas besoin d'application dédiée ni de questionnaires : il suffit de braquer son téléphone sur sa boîte de pizza et de l'envoyer. En quelques secondes, le client a sa pizza gratuite, et l'entreprise une donnée d'entraînement de plus dans sa base. Une transaction d'un nouveau genre, où le consentement se résume à un geste photographique.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/une-chaine-de-restauration-rapide-offre-des-pizzas-gratuites-a-ses-clients-en-echange-de-photos-de-leurs-commandes-pour-entrainer-son-intelligence-artificielle-n268865.html">Les Numériques — Une chaîne de restauration rapide offre des pizzas gratuites à ses clients en échange de photos de leurs commandes pour entraîner son intelligence artificielle</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Biarritz : les violences contre un banquet embrasent le débat</title>
+      <link>https://sca64.github.io/news/articles/national-biarritz-les-violences-contre-un-banquet-embrasent-le.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-biarritz-les-violences-contre-un-banquet-embrasent-le</guid>
+      <pubDate>Sun, 29 Nov 2026 05:45:00 GMT</pubDate>
+      <description>Samedi 28 novembre, dans le Pays basque, un banquet organisé par l'entreprise Le Canon français a dégénéré en affrontements entre manifestants et forces de l'ordre.</description>
+      <content:encoded><![CDATA[<p>Samedi 28 novembre, dans le Pays basque, un banquet organisé par l'entreprise <a href="https://www.lefigaro.fr/actualite-france/pretendus-saluts-nazis-cabale-anti-sterin-aux-banquets-du-canon-francais-la-gauche-joue-les-trouble-fete-20260514">Le Canon français</a> a dégénéré en affrontements entre manifestants et forces de l'ordre. L'événement, qui réunissait 1 500 convives, a été empêché par la constitution d'un « rempart humain » de protestataires masqués et cagoulés venus bloquer l'accès au déjeuner.</p>
+<p>Les opposants ont riposté aux lacrymogènes de la police par des tirs tendus de mortiers d'artifice. Au moins huit policiers ont été blessés, dont un par arme blanche, et plusieurs participants ont également été touchés.</p>
+<p><a href="https://www.lefigaro.fr/faits-divers/banquet-du-canon-francais-a-biarritz-au-moins-8-policiers-blesses-dont-un-par-arme-blanche-20261128">Le ministre de l'Intérieur Laurent Nuñez a condamné la « violence extrême » de certains protestataires</a>. À droite et au Rassemblement national, la réaction a été unanime : Bruno Retailleau, David Lisnard, Marine Le Pen ou encore Éric Zemmour <a href="https://www.lefigaro.fr/actualite-france/violences-au-banquet-du-canon-francais-a-biarritz-la-droite-et-le-rn-denoncent-les-methodes-liberticides-de-l-extreme-gauche-20261128">ont fustigé les méthodes « liberticides » de l'« extrême gauche »</a>, dénonçant la minorité d'activistes qui a perturbé la tenue de l'événement.</p>
+<p>Ces heurts surviennent dans un contexte d'hostilité déjà ancienne. Depuis des mois, les banquets franchouillards organisés par Le Canon français sont dans le viseur de La France insoumise et d'une partie de la presse, accusés à tort, selon <em>Le Figaro</em>, de « prétendus saluts nazis » et de « cabale anti-Stérin ». L'entreprise était, avant Biarritz, déjà dans le collimateur de la gauche radicale.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lefigaro.fr/actualite-france/pretendus-saluts-nazis-cabale-anti-sterin-aux-banquets-du-canon-francais-la-gauche-joue-les-trouble-fete-20260514">Le Figaro — Prétendus saluts nazis, cabale anti-Stérin : le Canon français depuis des mois dans le viseur de LFI et de la gauche radicale</a></li>
+<li><a href="https://www.lefigaro.fr/actualite-france/violences-au-banquet-du-canon-francais-a-biarritz-la-droite-et-le-rn-denoncent-les-methodes-liberticides-de-l-extreme-gauche-20261128">Le Figaro — Violences contre le banquet du «Canon français» à Biarritz : la droite et le RN dénoncent les méthodes «liberticides» de l’«extrême gauche»</a></li>
+<li><a href="https://www.lefigaro.fr/faits-divers/banquet-du-canon-francais-a-biarritz-au-moins-8-policiers-blesses-dont-un-par-arme-blanche-20261128">Le Figaro — Manifestations contre le «Canon français» à Biarritz : des policiers blessés, Laurent Nuñez condamne la «violence extrême» de certains protestataires</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>L'Espinouse dévastée : tempêtes, sécheresse et parasites</title>
+      <link>https://sca64.github.io/news/articles/occitanie-l-espinouse-devastee-tempetes-secheresse-et-parasites.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-l-espinouse-devastee-tempetes-secheresse-et-parasites</guid>
+      <pubDate>Sun, 29 Nov 2026 05:45:00 GMT</pubDate>
+      <description>« On dirait qu'une bombe a explosé.</description>
+      <content:encoded><![CDATA[<p>« On dirait qu'une bombe a explosé. » Le massif forestier de l'Espinouse, dans l'Hérault, traverse une crise majeure, fruit de la叠加 de tempêtes, de sécheresses et de parasites qui frappent la forêt ces derniers mois.</p>
+<p>Ce qui se joue dépasse le seul paysage. La filière bois est percutée de plein fouet : des quantités astronomiques de bois arrivent simultanément sur un marché déjà saturé, et les prix dégringolent. Les exploitants forestiers se retrouvent pris en étau — face à une offre de bois qui s'effondre en valeur et à des coûts de gestion qui, eux, ne baissent pas.</p>
+<p>La situation est critique. <a href="https://france3-regions.franceinfo.fr/occitanie/herault/beziers/on-dirait-qu-une-bombe-a-explose-tempete-secheresse-parasites-ce-que-l-on-sait-de-la-crise-majeure-qui-frappe-et-devaste-la-foret-de-l-espinouse-3456047.html">Faute de moyens, beaucoup d'entre eux risquent de jeter l'éponge et de ne pas replanter</a>, <a href="https://france3-regions.franceinfo.fr/occitanie/herault/beziers/on-dirait-qu-une-bombe-a-explose-tempete-secheresse-parasites-ce-que-l-on-sait-de-la-crise-majeure-qui-frappe-et-devaste-la-foret-de-l-espinouse-3456047.html">relève France 3 Occitanie</a>. C'est un cercle vicieux : les arbres qui ne repoussent pas aujourd'hui sont ceux qui, demain, ne fourniront plus ni bois, ni refuges pour la biodiversité, ni remparts contre l'érosion. L'exemple du massif de l'Espinouse illustre ce qui menace une bonne partie de la forêt française.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/herault/beziers/on-dirait-qu-une-bombe-a-explose-tempete-secheresse-parasites-ce-que-l-on-sait-de-la-crise-majeure-qui-frappe-et-devaste-la-foret-de-l-espinouse-3456047.html">France 3 Occitanie — "On dirait qu'une bombe a explosé", tempête, sécheresse, parasites... ce que l'on sait de la crise majeure qui frappe et dévaste la forêt de l'Espinouse</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Alain Cavalier, testament espiègle au creux de sa caméra</title>
       <link>https://sca64.github.io/news/articles/culture-alain-cavalier-testament-espiegle-au-creux-de-sa-camera.html</link>
