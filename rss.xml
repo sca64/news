@@ -5,9 +5,83 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 29 Nov 2026 05:46:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:03:11 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Marie-Antoinette de Sofia Coppola, vingt ans après son rejet à Cannes</title>
+      <link>https://sca64.github.io/news/articles/culture-marie-antoinette-de-sofia-coppola-vingt-ans-apres-son.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-marie-antoinette-de-sofia-coppola-vingt-ans-apres-son</guid>
+      <pubDate>Sun, 29 Nov 2026 20:03:00 GMT</pubDate>
+      <description>En 2006, Marie-Antoinette est fraîchement accueilli sur la croisette.</description>
+      <content:encoded><![CDATA[<p>En 2006, <em>Marie-Antoinette</em> est fraîchement accueilli sur la croisette. Vivement critiqué après sa projection à Cannes, le long métrage de Sofia Coppola — déjà réalisatrice de <em>Virgin Suicides</em> et de <em>Lost in Translation</em> — aura pourtant mis le temps pour trouver son public. Vingt ans plus tard, il ressort en salles et, à cette occasion, la cinéaste <a href="https://www.telerama.fr/cinema/sofia-coppola-raconte-marie-antoinette-vingt-ans-apres-je-ne-voulais-pas-realiser-un-film-d-epoque-guinde-7034093.php">revient sur sa genèse et sa réception</a>.</p>
+<p>Son intention, elle la formule simplement dans l'entretien accordé à Télérama : « Je ne voulais pas réaliser un film d'époque guindé ». La formule résume sans doute pourquoi le film a décontenancé en 2006 : là où le cinéma historique français attendait costumes compassés et diction de tragédie, Coppola imposait un regard anachronique, presque adolescent, sur une reine qu'on croyait figée dans le marbre.</p>
+<p>Aujourd'hui, la cinéaste se réjouit que le film connaisse une seconde vie auprès d'une nouvelle génération, celle qui n'avait pas de souvenir de la polémique cannoise et qui découvre <em>Marie-Antoinette</em> comme un objet singulier plutôt que comme un scandale à décrypter. C'est souvent le destin des films qui décalent : rejetés pour leur forme, réhabilités le jour où leur grammaire est devenue celle du plus grand nombre.</p>
+<p>La ressortie offre au spectateur l'occasion de revoir ce que le contexte de 2006 empêchait peut-être de voir : un film d'époque qui refuse le carcan, un portrait de jeune femme fait à hauteur d'ennui et de liberté, et l'assertion tranquille d'une autrice qui, vingt ans plus tard, n'a pas besoin de se justifier.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/cinema/sofia-coppola-raconte-marie-antoinette-vingt-ans-apres-je-ne-voulais-pas-realiser-un-film-d-epoque-guinde-7034093.php">Télérama — Sofia Coppola raconte “Marie-Antoinette”, vingt ans après : “Je ne voulais pas réaliser un film d’époque guindé”</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Pinecone ouvre la recherche vectorielle à PostgreSQL</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-pinecone-ouvre-la-recherche-vectorielle-a-postgresql.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-pinecone-ouvre-la-recherche-vectorielle-a-postgresql</guid>
+      <pubDate>Sun, 29 Nov 2026 20:01:00 GMT</pubDate>
+      <description>Pinecone a annoncé pg_pinecone , une extension PostgreSQL open source qui ajoute la recherche vectorielle aux colonnes pgvector existantes, sans exiger de compte Pinecone.</description>
+      <content:encoded><![CDATA[<p>Pinecone a annoncé <a href="https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">pg_pinecone</a>, une extension PostgreSQL open source qui ajoute la recherche vectorielle aux colonnes pgvector existantes, sans exiger de compte Pinecone.</p>
+<p>Le choix est notable : jusqu'ici, la recherche vectorielle en production impliquait soit un service managé externe, soit une couche pgvector dont les performances plafonnaient sur les gros volumes. En publiant un moteur natif directement dans l'écosystème PostgreSQL, Pinecone retire la barrière de l'abonnement cloud à ceux qui hébergent leur propre base.</p>
+<p>Sur le plan technique, l'extension s'appuie sur un index IVF avec quantification RaBitQ. Elle applique les filtres <em>pendant</em> la recherche plutôt qu'après la récupération des candidats — une distinction qui change le profil de latence quand le jeu de données est volumineux et que le filtre est sélectif : on ne récupère plus une surcollection de candidats pour les jeter ensuite.</p>
+<p>Pour les équipes de développement qui utilisent déjà pgvector au quotidien, l'intérêt est immédiat : pas de migration de données, pas de nouveau service à orchestrer, pas de contrat commercial à négocier. On installe une extension, on ajoute un index, on requête. Pour Pinecone, c'est un pari sur la distribution : rendre l'outil gratuit à l'intérieur de l'outil que tout le monde a déjà.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Pinecone Introduces Open Source Vector Search Extension for PostgreSQL</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ouvriers Volvo : ils forment les robots qui pourraient les remplacer</title>
+      <link>https://sca64.github.io/news/articles/techno-ouvriers-volvo-ils-forment-les-robots-qui-pourraient.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-ouvriers-volvo-ils-forment-les-robots-qui-pourraient</guid>
+      <pubDate>Sun, 29 Nov 2026 20:01:00 GMT</pubDate>
+      <description>À l'usine Volvo de Gand, en Belgique, les ouvriers accomplissent depuis quelques temps une tâche aussi singulière que vertigineuse : ils apprennent à des robots humanoïdes à effectuer certaines des tâches pour lesquelles ils sont eux-mêmes rémunérés .</description>
+      <content:encoded><![CDATA[<p>À l'usine Volvo de Gand, en Belgique, les ouvriers accomplissent depuis quelques temps une tâche aussi singulière que vertigineuse : <a href="https://www.lesnumeriques.com/intelligence-artificielle/en-belgique-les-ouvriers-d-une-usine-volvo-apprennent-leur-metier-a-des-robots-humanoides-qui-pourraient-un-jour-les-remplacer-n268899.html">ils apprennent à des robots humanoïdes à effectuer certaines des tâches pour lesquelles ils sont eux-mêmes rémunérés</a>. Un paradoxe que la dépêche ne cherche même pas à dissimuler — il est là, dans la situation elle-même.</p>
+<p>Les salariés transmettent leur savoir-faire, leurs gestes, leur compréhension du travail à des machines dont on imagine sans peine qu'elles seront un jour capables de reprendre le poste. Le constructeur automobile suédois ne s'en cache pas d'ailleurs : il compte faire travailler ces robots sur ses chaînes de production dès 2027.</p>
+<p>Il n'y a rien de spectaculaire dans ce qui est rapporté — pas de licenciement, pas de conflit, pas de grève. Juste une formation qui se déroule normalement, dans une usine, des mains dans les mains d'une mécanique qui absorbe ce que les hommes lui montrent. C'est peut-être là ce qui rend la scène la plus dérangeante : la banalité. Personne ne proteste, personne n'interrompt le geste pédagogique. On enseigne, on corrige, on répète. Et l'on se dit, quelque part entre deux ajustements, que le robot saura bientôt faire seul ce que l'on vient de lui apprendre à faire ensemble.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/en-belgique-les-ouvriers-d-une-usine-volvo-apprennent-leur-metier-a-des-robots-humanoides-qui-pourraient-un-jour-les-remplacer-n268899.html">Les Numériques — En Belgique, les ouvriers d'une usine Volvo apprennent leur métier à des robots humanoïdes qui pourraient un jour les remplacer</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Budget 2027 : le Sénat donne son feu vert aux recettes</title>
+      <link>https://sca64.github.io/news/articles/national-budget-2027-le-senat-donne-son-feu-vert-aux-recettes.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-budget-2027-le-senat-donne-son-feu-vert-aux-recettes</guid>
+      <pubDate>Sun, 29 Nov 2026 20:00:00 GMT</pubDate>
+      <description>Le Sénat a adopté, ce dimanche, la partie « recettes » du projet de loi de finances pour 2027, par 194 voix contre 119 .</description>
+      <content:encoded><![CDATA[<p>Le Sénat a adopté, ce dimanche, la partie « recettes » du projet de loi de finances pour 2027, par <a href="https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-adopte-la-partie-recettes-du-plf-une-etape-importante-a-l-aube-d-une-semaine-de-negociations-cruciales_6816374_823448.html">194 voix contre 119</a>. Un vote qui, selon <em>Le Monde</em>, constitue « une étape importante à l'aube d'une semaine de négociations cruciales ».</p>
+<p>Ce premier volet du budget porte une ambition chiffrée : ramener le déficit public à 5 % du produit intérieur brut en 2027, <em>moyennant d'importants efforts</em>. C'est autour de cette cible que les tractations parlementaires vont se poursuivre dans les jours à venir, entre les chambres et, en filigrane, entre les groupes politiques qui devront se prononcer sur l'ensemble du texte.</p>
+<p>L'adoption par le Sénat ne tranche rien définitivement : le texte doit encore être discuté dans un calendrier serré, où chaque arbitrage sur les prélèvements aura des répercussions sur la partie « dépenses » et sur la trajectoire globale des finances publiques. Le vote du Palais du Luxembourg donne néanmoins une première indication du rapport de forces sur l'effort budgétaire que les parlementaires jugent acceptable pour l'année 2027.</p>
+<p>Le résultat du scrutin — une majorité nette de soixante-quinze voix — suggère que le texte a trouvé un soutien au-delà du seul camp gouvernemental, même si les détails du vote et la composition exacte des voix favorables ne sont pas précisés dans la dépêche.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-adopte-la-partie-recettes-du-plf-une-etape-importante-a-l-aube-d-une-semaine-de-negociations-cruciales_6816374_823448.html">Le Monde — Budget 2027 : le Sénat adopte la partie « recettes » du PLF, une étape importante à l’aube d’une semaine de négociations cruciales</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Le XV de France décroche un titre inédit face aux Springboks</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-le-xv-de-france-decroche-un-titre-inedit-face-aux.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-le-xv-de-france-decroche-un-titre-inedit-face-aux</guid>
+      <pubDate>Sun, 29 Nov 2026 20:00:00 GMT</pubDate>
+      <description>C'est un dimanche qui restera gravé dans les mémoires rugbystiques.</description>
+      <content:encoded><![CDATA[<p>C'est un dimanche qui restera gravé dans les mémoires rugbystiques. Le XV de France a remporté le Championnat des nations en dominant l'Afrique du Sud en finale, sur le score de 40 à 34, décrochant au passage <a href="https://www.ici.fr/sports/rugby/direct-championnat-des-nations-le-xv-de-france-affronte-l-afrique-du-sud-en-finale-suivez-le-match-4932027?at_medium=lien_RSS&amp;amp;at_locale=41">un titre que personne ne lui avait vu remporter jusque-là</a>.</p>
+<p>Le scénario de la rencontre a tenu le suspense jusqu'au bout. Les Bleus ont d'abord livré une solide première mi-temps, posant les bases de leur domination. Mais la seconde période a été bien plus difficile, les Springboks revenant avec toute leur puissance habituelle. Il a fallu un effort supplémentaire des Français pour conserver leur avance et s'imposer de six points.</p>
+<p>Ce qui rend ce succès encore plus marquant, c'est la régularité de l'exploit. Il y a deux semaines déjà, les Bleus étaient parvenus à battre les Springboks. Réitérer une performance de cette nature face à l'une des équipes les plus redoutées du rugby mondial confirme que ce n'était pas un accident. Le Championnat des nations vient donc récompenser un groupe capable de hausser son niveau de jeu quand les enjeux montent, match après match.</p>
+<p>Pour les amateurs de rugby au Pays basque, cette victoire résonne avec une ferveur toute particulière. Le ballon ovale fait vibrer la région, et voir les Bleus soulever un trophée inédit offre un motif de satisfaction supplémentaire à un public déjà passionné par la discipline.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/sports/rugby/direct-championnat-des-nations-le-xv-de-france-affronte-l-afrique-du-sud-en-finale-suivez-le-match-4932027?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — Championnat des nations : le XV de France remporte la compétition en battant l'Afrique du Sud en finale (40</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Une étude préliminaire sur l'effet du cadrage des tâches dans Claude Code</title>
       <link>https://sca64.github.io/news/articles/dev-ia-une-etude-preliminaire-sur-l-effet-du-cadrage-des.html</link>
@@ -21,21 +95,6 @@
 <p>Sources</p>
 <ul>
 <li><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html">Hacker News (100 points et plus) — Does Task Framing Change How Claude Code Works? A Preliminary Study</a></li>
-</ul>]]></content:encoded>
-    </item>
-    <item>
-      <title>Des pizzas gratuites contre des photos pour entraîner une IA</title>
-      <link>https://sca64.github.io/news/articles/techno-des-pizzas-gratuites-contre-des-photos-pour-entrainer.html</link>
-      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-des-pizzas-gratuites-contre-des-photos-pour-entrainer</guid>
-      <pubDate>Sun, 29 Nov 2026 05:46:00 GMT</pubDate>
-      <description>Une grande chaîne de pizzerias a lancé une opération pour le moins inhabituelle : offrir des pizzas gratuites à ses clients en échange d'une photographie de leur commande, rapporte Les Numériques .</description>
-      <content:encoded><![CDATA[<p>Une grande chaîne de pizzerias a lancé une opération pour le moins inhabituelle : offrir des pizzas gratuites à ses clients en échange d'une photographie de leur commande, rapporte <a href="https://www.lesnumeriques.com/intelligence-artificielle/une-chaine-de-restauration-rapide-offre-des-pizzas-gratuites-a-ses-clients-en-echange-de-photos-de-leurs-commandes-pour-entrainer-son-intelligence-artificielle-n268865.html">Les Numériques</a>. L'objectif affiché : collecter des images pour entraîner une intelligence artificielle et, à terme, améliorer la qualité des menus servis dans ses 6 000 restaurants.</p>
-<p>Le pari commercial semble, à première vue, gagnant pour l'enseigne comme pour les consommateurs. Quelques jours après le lancement, des milliers de photographies ont déjà afflué, chacune correspondant à une pizza offerte. Les clients se sont « bousculés », selon les termes employés par le site, pour profiter de l'aubaine.</p>
-<p>L'affaire pose toutefois une question que la dépêche ne tranche pas : que devient la photo, une fois envoyée ? Sur quoi exactement l'IA est-elle entraînée — la présentation visuelle du produit, la reconnaissance d'ingrédients, la détection d'anomalies dans les commandes ? Le texte ne le précise pas. On sait seulement que la chaîne entend s'appuyer sur cette masse d'images pour travailler sur la qualité de ses menus à grande échelle.</p>
-<p>Ce qui frappe, c'est la simplicité du mécanisme. Pas besoin d'application dédiée ni de questionnaires : il suffit de braquer son téléphone sur sa boîte de pizza et de l'envoyer. En quelques secondes, le client a sa pizza gratuite, et l'entreprise une donnée d'entraînement de plus dans sa base. Une transaction d'un nouveau genre, où le consentement se résume à un geste photographique.</p>
-<p>Sources</p>
-<ul>
-<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/une-chaine-de-restauration-rapide-offre-des-pizzas-gratuites-a-ses-clients-en-echange-de-photos-de-leurs-commandes-pour-entrainer-son-intelligence-artificielle-n268865.html">Les Numériques — Une chaîne de restauration rapide offre des pizzas gratuites à ses clients en échange de photos de leurs commandes pour entraîner son intelligence artificielle</a></li>
 </ul>]]></content:encoded>
     </item>
     <item>
