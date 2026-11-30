@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DoorDash réduit ses coûts de recherche LLM de plus de 98 % — News</title>
+<meta name="description" content="DoorDash a présenté Decoupled Search Grounding , une passerelle compatible MCP qui sépare la récupération web du raisonnement du modèle de langage.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>DoorDash réduit ses coûts de recherche LLM de plus de 98 %</h1>
+<time datetime="2026-11-30T20:01:00.000Z">30 novembre 2026</time>
+<p>DoorDash a présenté <a href="https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">Decoupled Search Grounding</a>, une passerelle compatible MCP qui sépare la récupération web du raisonnement du modèle de langage. L'idée centrale : au lieu de laisser le LLM piloter lui-même les appels de recherche à chaque étape, l'architecture confie la récupération à un intermédiaire dédié, capable de choisir, mettre en cache et substituer les fournisseurs de recherche sans solliciter le modèle.</p>
+<p>Concrètement, cette passerelle prend en charge :</p>
+<ul>
+<li>des fournisseurs de recherche interchangeables,</li>
+<li>une mise en cache exacte et sémantique des résultats,</li>
+<li>une profondeur de récupération configurable,</li>
+<li>des mécanismes de repli (fallback) en cas de défaillance d'un fournisseur.</li>
+</ul>
+<p>En évaluation en production sur des requêtes à intention, le système a réduit les coûts de recherche de plus de 98 %.</p>
+<p>L'approche est particulièrement intéressante pour les équipes qui intègrent un RAG ou un agent outillé dans une application à fort volume : elle isole le coût de la récupération — qui peut exploser avec des requêtes mal cadrées ou redondantes — de la phase de génération, où la valeur du modèle est réellement exploitée. En découplant les deux, on peut ajuster la profondeur de recherche, mettre en cache sans toucher au prompt, et basculer d'un fournisseur à l'autre sans réécrire la chaîne de raisonnement.</p>
+<p>Le fait que la passerelle soit compatible MCP (Model Context Protocol) la rend aussi directement intégrable dans un écosystème d'outils déjà standardisé, sans adapter le code applicatif à un SDK propriétaire.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>

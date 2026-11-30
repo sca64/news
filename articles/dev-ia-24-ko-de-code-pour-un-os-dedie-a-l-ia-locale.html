@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24 Ko de code pour un OS dédié à l'IA locale — News</title>
+<meta name="description" content="Un développeur a écrit un système d'exploitation amorçable entièrement en assembleur x86-64 , dont la seule et unique fonction est d'exécuter Qwen3-0.6B , un modèle d'IA local.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>24 Ko de code pour un OS dédié à l'IA locale</h1>
+<time datetime="2026-11-30T20:01:00.000Z">30 novembre 2026</time>
+<p>Un développeur a écrit un système d'exploitation amorçable entièrement en <a href="https://intelligence-artificielle.developpez.com/actu/389574/Un-passionne-d-IA-remplace-Linux-par-un-systeme-d-exploitation-de-24-Ko-ecrit-en-assembleur-x86-64-pur-qui-demarre-en-74-millisecondes-et-n-execute-que-le-modele-d-IA-local-Qwen3-0-6B/">assembleur x86-64</a>, dont la seule et unique fonction est d'exécuter <a href="https://intelligence-artificielle.developpez.com/actu/389574/Un-passionne-d-IA-remplace-Linux-par-un-systeme-d-exploitation-de-24-Ko-ecrit-en-assembleur-x86-64-pur-qui-demarre-en-74-millisecondes-et-n-execute-que-le-modele-d-IA-local-Qwen3-0-6B/">Qwen3-0.6B</a>, un modèle d'IA local. Le résultat tient dans 24 Ko et démarre en 74 millisecondes.</p>
+<p>L'exercice n'a aucune prétention实用性. Pas de réseau, pas de pilotes, pas de gestionnaire de paquets. Juste un bootloader, une boucle d'invite, et un modèle de langage qui répond à ce qu'on lui demande. Linux, dans sa version minimale, pèse des mégaoctets ; ici, l'auteur a supprimé tout ce qui n'est pas strictement nécessaire pour afficher un prompt et faire tourner l'inférence.</p>
+<p>Ce qui frappe dans cette réalisation, c'est le contraste entre l'ambition du modèle et la nudité du véhicule. Qwen3-0.6B est un réseau de neurones complexe, entraîné sur des quantités massives de texte. Le système qui le porte tient dans la mémoire vive d'une calculatrice des années quatre-vingt. Le développeur a choisi de réduire l'infrastructure au silence pour laisser la voix au modèle, et rien d'autre.</p>
+<p>L'expérience interroge une hypothèse implicite du développement logiciel contemporain : on part du principe qu'il faut un OS généraliste, un runtime, une pile de dépendances, un gestionnaire d'environnement, avant de pouvoir exécuter un modèle d'IA. En supprimant tout l'échafaudage, l'auteur montre qu'il ne s'agit pas d'une nécessité technique, mais d'une habitude.</p>
+<p>Reste que ce système ne fait rien d'autre. Il n'a pas de navigateur, pas de terminal multiplexé, pas de moyen de charger un autre modèle. C'est un monospace logiciel, une vitrine technique où l'exploit est le minimalisme lui-même.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/389574/Un-passionne-d-IA-remplace-Linux-par-un-systeme-d-exploitation-de-24-Ko-ecrit-en-assembleur-x86-64-pur-qui-demarre-en-74-millisecondes-et-n-execute-que-le-modele-d-IA-local-Qwen3-0-6B/">Developpez — Un passionné d'IA remplace Linux par un système d'exploitation de 24 Ko écrit en assembleur x86-64 pur, qui démarre en 74 millisecondes, et n'exécute que le modèle d'IA local Qwen3</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>
