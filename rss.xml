@@ -5,9 +5,74 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:02:37 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 05:47:58 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic et la cryptographie sur réseaux : les experts réagissent</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-anthropic-et-la-cryptographie-sur-reseaux-les-experts.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-anthropic-et-la-cryptographie-sur-reseaux-les-experts</guid>
+      <pubDate>Tue, 01 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Anthropic a publié sur son compte GitHub un papier intitulé Galactic quasi-polynomial quantum algorithms for integral and module lattices , disponible dans un répertoire dédié aux mathématiques formelles appliquées aux réseaux.</description>
+      <content:encoded><![CDATA[<p>Anthropic a publié sur son compte GitHub un papier intitulé <a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf">Galactic quasi-polynomial quantum algorithms for integral and module lattices</a>, disponible dans un répertoire dédié aux mathématiques formelles appliquées aux réseaux. L'article a suscité un intérêt notable sur Hacker News, avec 217 points et plus de cent commentaires.</p>
+<p>Dans la foulée, le CIRG (Centre for Information Research and Governance) a mis en ligne une <a href="https://cirg.org/statements/1/">évaluation initiale des découvertes d'Anthropic sur la cryptographie sur réseaux</a>. Ce document a été le sujet le plus discuté de la journée sur Hacker News, atteignant 449 points et 268 commentaires.</p>
+<p>Scott Aaronson a de son côté publié un billet intitulé <a href="https://scottaaronson.blog/?p=10405">Quantum Quasi-polynomial algorithms for lattice problems</a>, relayé sur Hacker News sous deux titres distincts, « Quantum Quasi-polynomial algorithms for lattice problems » et « Now It Can Be Told ».</p>
+<p>Le contexte plus large est celui d'une inquiétude croissante parmi les experts. Un article de Developpez résume la préoccupation ainsi : alors qu'OpenAI et Anthropic revendiquent de plus en plus de percées mathématiques, des experts se demandent si ces laboratoires d'IA ne cachent pas des découvertes capables de briser le chiffrement. Les mathématiciens, eux, explorent au lendemain de ce que certains appellent la « mathocalypse » les implications de l'IA pour la recherche et l'avenir, avec l'idée que les mathématiques doivent bénéficier d'une compréhension humaine.</p>
+<p>La convergence de ces signaux — une publication technique sur des algorithmes quantiques quasi-polynomiaux, une évaluation institutionnelle immédiate, et des réactions publiques de chercheurs — suggère que la communauté cryptographique et mathématique prend très au sérieux ce que les laboratoires d'IA publient, ou choisissent de ne pas publier.</p>
+<p>Sources</p>
+<ul>
+<li>[Hacker News (100 points et plus) — Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)</li>
+<li><a href="https://cirg.org/statements/1/">Hacker News (100 points et plus) — Initial Assessment of Anthropic's Findings on Lattice Cryptography</a></li>
+<li><a href="https://scottaaronson.blog/?p=10405">Hacker News (100 points et plus) — Quantum Quasi-polynomial algorithms for lattice problems</a></li>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/389623/Alors-qu-OpenAI-et-Anthropic-annoncent-de-plus-en-plus-de-percees-mathematiques-des-experts-se-demandent-si-ces-laboratoires-d-IA-ne-cachent-pas-des-decouvertes-capables-de-briser-le-chiffrement/">Developpez — Alors qu'OpenAI et Anthropic annoncent de plus en plus de percées mathématiques, des experts se demandent si ces laboratoires d'IA ne cachent pas des découvertes capables de briser le chiffrement</a></li>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/389599/Au-lendemain-de-la-mathocalypse-les-mathematiciens-explorent-les-implications-de-l-IA-pour-la-recherche-mathematique-et-l-avenir-les-mathematiques-doivent-beneficier-d-une-comprehension-humaine/">Developpez — Au lendemain de la « mathocalypse », les mathématiciens explorent les implications de l'IA pour la recherche mathématique et l'avenir, les mathématiques doivent bénéficier d'une compréhension humaine</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Budget 2027 : le PS et Lecornu dans l'impasse, l'ordonnance en vue</title>
+      <link>https://sca64.github.io/news/articles/national-budget-2027-le-ps-et-lecornu-dans-l-impasse-l.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-budget-2027-le-ps-et-lecornu-dans-l-impasse-l</guid>
+      <pubDate>Tue, 01 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Lundi soir, les dirigeants socialistes ont été reçus à Matignon par Sébastien Lecornu.</description>
+      <content:encoded><![CDATA[<p>Lundi soir, les dirigeants socialistes ont été reçus à Matignon par Sébastien Lecornu. Les discussions sur le budget 2027 n'ont rien donné : elles sont « dans l'impasse », écrit <a href="https://www.lemonde.fr/politique/article/2026/12/01/budget-2027-les-discussions-entre-le-ps-et-sebastien-lecornu-dans-l-impasse_6817046_823448.html">Le Monde</a>.</p>
+<p>Du côté du Parti socialiste, la ligne n'a pas bougé. Les dirigeants restent « décidés à censurer un projet de budget jugé "épouvantable" ». Un accord, de plus en plus improbable, ne se profile pas.</p>
+<p>Faute de compromis, le premier ministre disposerait d'une option inédite : promulguer son texte initial par ordonnance. Le Monde emploie une formule sans ambiguïté — « du jamais-vu sous la Vᵉ République ».</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/politique/article/2026/12/01/budget-2027-les-discussions-entre-le-ps-et-sebastien-lecornu-dans-l-impasse_6817046_823448.html">Le Monde — Budget 2027 : les discussions entre le PS et Sébastien Lecornu dans l’impasse</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Brevet : un collège privé de Montpellier soupçonné de fraude</title>
+      <link>https://sca64.github.io/news/articles/occitanie-brevet-un-college-prive-de-montpellier-soupconne-de.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-brevet-un-college-prive-de-montpellier-soupconne-de</guid>
+      <pubDate>Tue, 01 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Des soupçons de fraude pèsent sur le collège privé de l'Assomption, à Montpellier , dont les résultats au diplôme national du brevet sont qualifiés de « hors normes ».</description>
+      <content:encoded><![CDATA[<p>Des soupçons de fraude pèsent sur le <a href="https://france3-regions.franceinfo.fr/occitanie/herault/montpellier/des-irregularites-significatives-a-l-examen-du-diplome-national-du-brevet-ce-college-prive-soupconne-d-avoir-gonfle-les-notes-de-ses-eleves-3458585.html">collège privé de l'Assomption, à Montpellier</a>, dont les résultats au diplôme national du brevet sont qualifiés de « hors normes ». Le rectorat a ouvert une enquête après avoir relevé « des irrégularités significatives à l'examen du diplôme national du brevet ».</p>
+<p>Ce qui frappe dans ce dossier, c'est l'ampleur du phénomène suspecté : ce ne sont pas quelques notes isolées qui auraient été gonflées, mais celles de tous les élèves de troisième de l'établissement, qui auraient été artificiellement augmentées.</p>
+<p>L'affaire pose une question élémentaire d'égalité devant un examen national. Si les soupçons se confirment, des élèves ayant obtenu un brevet dans d'autres établissements — publics comme privés — auraient été desservis par comparaison, dans un système où la mention et la moyenne jouent un rôle concret dans les orientations scolaires.</p>
+<p>Le collège de l'Assomption n'est pas le premier établissement privé à susciter l'attention du rectorat pour des résultats anormalement élevés. Mais cette fois, le terme retenu par l'administration est net : « irrégularités significatives ». Une enquête est en cours ; ses conclusions détermineront si des sanctions sont engagées et si les notes contestées seront recalculées.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/herault/montpellier/des-irregularites-significatives-a-l-examen-du-diplome-national-du-brevet-ce-college-prive-soupconne-d-avoir-gonfle-les-notes-de-ses-eleves-3458585.html">France 3 Occitanie — "Des irrégularités significatives à l’examen du diplôme national du brevet" : ce collège privé soupçonné d'avoir gonflé les notes de ses élèves</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>IA dans les soins : la CNIL et la HAS publient un guide commun</title>
+      <link>https://sca64.github.io/news/articles/techno-ia-dans-les-soins-la-cnil-et-la-has-publient-un-guide.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-ia-dans-les-soins-la-cnil-et-la-has-publient-un-guide</guid>
+      <pubDate>Tue, 01 Dec 2026 05:45:00 GMT</pubDate>
+      <description>La Haute Autorité de santé (HAS) et la CNIL ont publié le 27 novembre 2026 un guide conjoint sur l'usage des systèmes d'intelligence artificielle dans les soins .</description>
+      <content:encoded><![CDATA[<p>La Haute Autorité de santé (HAS) et la CNIL ont publié le 27 novembre 2026 un <a href="https://next.ink/270779/ia-dans-les-soins-la-cnil-et-la-has-joignent-leurs-forces-dans-un-guide/">guide conjoint sur l'usage des systèmes d'intelligence artificielle dans les soins</a>. Deux autorités qui, jusqu'ici, travaillaient en parallèle sur des terrains distincts — la qualité et la sécurité des soins d'un côté, la protection des données personnelles de l'autre — choisissent cette fois de produire un document unique.</p>
+<p>Le guide se présente en onze fiches. Son propos n'est pas d'inventer des obligations nouvelles : il rassemble et met en perspective des exigences qui découlent déjà du règlement européen sur l'IA, du RGPD et du code de la santé publique. Les praticiens, les établissements ou les éditeurs de logiciels médicaux qui cherchent à savoir quelles règles s'appliquent à un outil d'aide au diagnostic ou à un système de tri de patients n'auront plus à croiser trois corps de textes séparément.</p>
+<p>Le document ne se limite toutefois pas à un rappel à droit constant. Il ajoute 72 principes, formulation qui suppose un travail d'interprétation et de hiérarchisation des textes existants pour les rendre opérationnels dans le contexte clinique.</p>
+<p>L'intérêt de cette initiative réside autant dans le fond que dans la forme. Un médecin qui déploie un modèle d'IA dans son service se heurte souvent à une question simple mais lourde : ai-je respecté mes obligations ? En rapprochant le regard sanitaire et le regard protection des données dans un même support, la HAS et la CNIL réduisent l'espace d'incertitude dans lequel les acteurs hésitent, innovent à contretemps ou renoncent.</p>
+<p>Reste à savoir comment ce guide sera effectivement utilisé sur le terrain, et si les onze fiches suffiront à couvrir la variété des systèmes déployés — de la simple aide à la prise de notes au copilote de prescription.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/270779/ia-dans-les-soins-la-cnil-et-la-has-joignent-leurs-forces-dans-un-guide/">Next — IA dans les soins : la CNIL et la HAS joignent leurs forces dans un guide</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Adam Driver et Jenna Ortega réunis dans le nouveau Leos Carax</title>
       <link>https://sca64.github.io/news/articles/culture-adam-driver-et-jenna-ortega-reunis-dans-le-nouveau.html</link>
