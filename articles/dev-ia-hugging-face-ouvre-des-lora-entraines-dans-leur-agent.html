@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hugging Face ouvre des LoRA entraînés dans leur agent d'exécution — News</title>
+<meta name="description" content="Hugging Face a publié une recette reproductible accompagnée d'adapters LoRA ouverts, destinés à spécialiser des modèles ouverts pour les environnements d'exécution d'agents.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>Hugging Face ouvre des LoRA entraînés dans leur agent d'exécution</h1>
+<time datetime="2026-12-01T20:02:00.000Z">1 décembre 2026</time>
+<p>Hugging Face a publié une recette reproductible accompagnée d'adapters LoRA ouverts, destinés à spécialiser des modèles ouverts pour les environnements d'exécution d'agents. Le principe est précis : le modèle de base reste gelé et l'entraînement par renforcement a lieu <em>à l'intérieur même de l'agent de codage dans lequel le modèle sera déployé</em>, plutôt que dans un environnement générique. La démarche est décrite comme une recette, ce qui laisse entendre que le pipeline est documenté pour être rejoué (<a href="https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">source InfoQ</a>).</p>
+<p>Cette approche s'inscrit dans une réflexion plus large autour de la conception des <em>harnesses</em>, ces couches logicielles qui enveloppent un modèle pour lui donner accès à des outils, à un terminal ou à un éditeur. Hugging Face et IBM Research ont d'ailleurs publié un retour d'expérience sur ce que le projet VAKRA a appris au projet CUGA en matière d'<a href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra">ingénierie du harnais par la configuration</a>, un angle complémentaire qui traite des choix de configuration plutôt que de l'entraînement des poids eux-mêmes.</p>
+<p>Sur le même terrain, un autre article du blog Hugging Face présente <a href="https://huggingface.co/blog/allenai/dr-tulu2">DR Tulu 2</a>, un agent de recherche approfondie entraîné dans des environnements simulés diversifiés — même logique de spécialisation par l'expérience d'exécution, appliquée cette fois à la recherche documentaire plutôt qu'au codage.</p>
+<p>L'idée transversale qui se dessine dans ces trois publications : plutôt que d'entraîner un modèle pour un contexte théorique, on l'entraîne — ou on le configure — à l'intérieur des contraintes réelles du runtime qui l'hébergera. Les adapters LoRA ouverts de Hugging Face en sont la traduction la plus concrète : un ensemble de poids, un agent cible, et une méthode pour reproduire le tout.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes</a></li>
+<li><a href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra">Hugging Face Blog — Harness Engineering Through Configuration: What VAKRA Taught CUGA</a></li>
+<li><a href="https://huggingface.co/blog/allenai/dr-tulu2">Hugging Face Blog — Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>
