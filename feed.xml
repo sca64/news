@@ -5,9 +5,109 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 05:47:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:05:09 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>En roue libre : la comédie norvégienne qui piétine les clichés</title>
+      <link>https://sca64.github.io/news/articles/series-en-roue-libre-la-comedie-norvegienne-qui-pietine-les.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-en-roue-libre-la-comedie-norvegienne-qui-pietine-les</guid>
+      <pubDate>Wed, 02 Dec 2026 20:04:00 GMT</pubDate>
+      <description>Fanny a la trentaine et le choc de l'accident n'a rien d'une révélation.</description>
+      <content:encoded><![CDATA[<p>Fanny a la trentaine et le choc de l'accident n'a rien d'une révélation. Après un accident qui la contraint au fauteuil roulant, la jeune femme continue de boire, de mentir, de s'embrouiller avec ses proches. Pas un de ces travers ne s'atténue sous le regard du scénario, et surtout : aucun n'est expliqué, excusé ou racheté par le fauteuil. Au contraire, c'est sur ces trois tics tenaces que repose toute la série. Dans <em>En roue libre</em>, <a href="https://www.telerama.fr/series-tv/en-roue-libre-sur-arte-tv-une-comedie-dramatique-sans-tabous-autour-d-une-antiheroine-paraplegique-3241_cri-7047054.php">comédie dramatique norvégienne</a> disponible sur Arte.tv, l'antihéroïne paraplégique piétine allègrement les clichés sur le handicap, dans un registre explicitement « sans tabous ».</p>
+<p>Télérama la présente comme l'« héritière norvégienne de <em>Fleabag</em> ». Le mot <em>antihéroïne</em>, appliqué à un personnage paraplégique, suffit à mesurer l'écart pris avec le récit classique : Fanny n'est ni exemplaire, ni en progrès, ni là pour qu'on admire son courage. La série lui refuse la rédemption narrative. Le fauteuil, chez elle, est un état — pas une métaphore, pas un arc, pas une leçon.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/series-tv/en-roue-libre-sur-arte-tv-une-comedie-dramatique-sans-tabous-autour-d-une-antiheroine-paraplegique-3241_cri-7047054.php">Télérama Séries — “En roue libre” sur Arte.tv, une comédie dramatique sans tabous autour d’une antihéroïne paraplégique</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Sandra Hüller, en Erika Mann chez Pawlikowski</title>
+      <link>https://sca64.github.io/news/articles/culture-sandra-huller-en-erika-mann-chez-pawlikowski.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-sandra-huller-en-erika-mann-chez-pawlikowski</guid>
+      <pubDate>Wed, 02 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Ce mercredi sort Fatherland , de Pawel Pawlikowski, où Sandra Hüller incarne Erika Mann — la fille de Thomas, actrice et femme de lettres allemande.</description>
+      <content:encoded><![CDATA[<p>Ce mercredi sort <em>Fatherland</em>, de Pawel Pawlikowski, où Sandra Hüller incarne Erika Mann — la fille de Thomas, actrice et femme de lettres allemande. L'actrice ne cherche pas la ressemblance physique : « Il ne s'agissait pas de ressembler à Erika Mann mais de capter son essence », <a href="https://www.telerama.fr/cinema/sandra-huller-geniale-dans-fatherland-il-ne-s-agissait-pas-de-ressembler-a-erika-mann-mais-de-capter-son-essence-7034133.php">explique-t-elle à Télérama</a>.</p>
+<p>Cette sortie prolonge une année déjà saturée pour l'actrice allemande : <em>Projet Dernière Chance</em>, <em>Rose</em> et <em>Digger</em> sont tous sortis cette année, et <em>Fatherland</em> vient s'y ajouter comme quatrième film. Télérama la qualifie d'« invariablement remarquable » — un adjectif qui, dans la bouche d'un critique, vaut davantage quand on vient d'enchaîner quatre rôles.</p>
+<p>Ce n'est pas tout à fait une fin d'année pour Sandra Hüller : le journal précise qu'elle apparaîtra bientôt dans l'univers Marvel. De Pawlikowski aux blockbusters de super-héros, l'écart est saisissant, mais l'actrice semble le franchir sans effort apparent.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/cinema/sandra-huller-geniale-dans-fatherland-il-ne-s-agissait-pas-de-ressembler-a-erika-mann-mais-de-capter-son-essence-7034133.php">Télérama — Sandra Hüller, géniale dans “Fatherland” : “Il ne s’agissait pas de ressembler à Erika Mann mais de capter son essence”</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Amazon annonce Ergo, son premier modèle d'IA à poids ouverts</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-amazon-annonce-ergo-son-premier-modele-d-ia-a-poids.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-amazon-annonce-ergo-son-premier-modele-d-ia-a-poids</guid>
+      <pubDate>Wed, 02 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Amazon a annoncé Ergo, son premier modèle d'intelligence artificielle à poids ouverts.</description>
+      <content:encoded><![CDATA[<p>Amazon a annoncé Ergo, son premier modèle d'intelligence artificielle à poids ouverts. Le modèle adopte une architecture de type <em>mixture-of-experts</em> (MoE) comptant 1 100 milliards de paramètres, dont 55 milliards sont actifs pour chaque token. Il est conçu spécifiquement pour le codage et les tâches agentiques.</p>
+<p>Cette annonce positionne Amazon comme un « laboratoire de pointe en matière d'IA », selon la formulation de la dépêche, et la place désormais dans la course aux grands modèles ouverts aux côtés d'acteurs comme Mistral, qui vient de publier <a href="https://intelligence-artificielle.developpez.com/actu/389695/La-societe-francaise-d-IA-Mistral-lance-Clipstral-un-modele-a-poids-ouvert-pour-la-recherche-d-images-et-de-videos-1-24-milliard-de-parametres-sur-un-seul-GPU-et-gratuit-sous-licence-Apache-2-0/">Clipstral</a>, ou AllenAI avec <a href="https://huggingface.co/blog/allenai/molmoweb2">MolmoWeb 2</a>.</p>
+<p>Le choix d'une architecture MoE — une poignée d'experts actifs par requête sur un total de paramètres gigantesque — vise un compromis entre capacité et coût d'inférence. Les 55 milliards de paramètres actifs par token, contre 1 100 au total, signifient qu'une grande partie du modèle reste au repos lors de chaque génération, ce qui réduit la charge de calcul et la latence.</p>
+<p>La destination du modèle — le codage et les tâches agentiques — rejoint l'orientation que prennent la plupart des laboratoires : <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">OpenAI propose désormais Dots dans ChatGPT Plus à l'échelle mondiale</a> pour des assistants proactifs multi-applications, et <a href="https://visualstudio.developpez.com/actu/389696/Microsoft-publie-Visual-Studio-Code-1-148-qui-permet-d-empecher-la-mise-en-veille-de-votre-PC-lorsque-les-agents-IA-sont-actifs-et-de-creer-des-conteneurs-de-developpement-pour-les-sessions-d-agent/">Microsoft a publié VS Code 1.148</a> avec des conteneurs dédiés aux sessions d'agents. Ergo entre dans ce paysage comme une brique ouverte que les équipes d'ingénierie pourraient déployer sur leur propre infrastructure, sans dépendre d'une API facturée à l'usage.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/389675/Amazon-est-desormais-un-laboratoire-de-pointe-en-matiere-d-IA-et-annonce-Ergo-son-premier-modele-d-IA-a-poids-ouvert-comptant-1-100-milliards-de-parametres-concu-pour-le-codage-et-les-taches-agentiques/">Developpez — Amazon est désormais un laboratoire de pointe en matière d'IA et annonce Ergo, son premier modèle d'IA à poids ouvert comptant 1 100 milliards de paramètres, conçu pour le codage et les tâches agentiques</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cloudflare publie Kitesurf, son moteur de navigateur pour agents IA</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-cloudflare-publie-kitesurf-son-moteur-de-navigateur.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-cloudflare-publie-kitesurf-son-moteur-de-navigateur</guid>
+      <pubDate>Wed, 02 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Cloudflare a publié sur GitHub Kitesurf , son moteur de navigateur conçu pour les agents IA, sous licence Apache 2.0.</description>
+      <content:encoded><![CDATA[<p>Cloudflare a publié sur GitHub <a href="https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">Kitesurf</a>, son moteur de navigateur conçu pour les agents IA, sous licence Apache 2.0. L'entreprise avait promis cette ouverture trois mois plus tôt.</p>
+<p>Le choix technique est distinctif : Kitesurf est écrit en Rust et s'appuie sur WebAssembly, loin d'un simple fork de Chromium. L'engine implémente le Chrome DevTools Protocol, ce qui permet aux agents existants de piloter la navigation sans réécriture spécifique. Côté déploiement, le moteur tourne en local via Wrangler, ou se déploie sur un plan Workers Payant.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Plainte contre Google pour l'intégration forcée de Gemini</title>
+      <link>https://sca64.github.io/news/articles/techno-plainte-contre-google-pour-l-integration-forcee-de.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-plainte-contre-google-pour-l-integration-forcee-de</guid>
+      <pubDate>Wed, 02 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Des parents ont déposé mardi 1er décembre une plainte en justice contre Google aux États-Unis.</description>
+      <content:encoded><![CDATA[<p>Des parents ont déposé mardi 1er décembre une plainte en justice contre Google aux États-Unis.</p>
+<p>Le groupe est accusé d'avoir forcé l'utilisation de ses outils d'intelligence artificielle générative par les élèves. Le mécanisme décrit est simple : <a href="https://next.ink/271542/google-attaquee-en-justice-pour-lintegration-forcee-de-gemini-dans-les-ecoles-americaines/">Gemini est rendu inséparable des autres outils Google</a>, ce qui signifie que l'élève qui travaille avec les produits de l'entreprise rencontre nécessairement l'IA, qu'elle soit demandée ou non. Il n'existe pas, selon les plaignants, de parcours utilisateur des services Google qui permette d'échapper au chatbot.</p>
+<p>Le contexte invoqué dans la plainte est celui d'une position dominante de Google dans le secteur de l'éducation aux États-Unis. L'entreprise aurait utilisé cette domination pour imposer son IA générative auprès du jeune public. La logique dénoncée : des élèves qui n'ont pas le choix des outils mis à leur disposition dans le cadre scolaire se retrouvent exposés, sans alternative pratique, à une technologie qu'ils n'ont pas choisie.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/271542/google-attaquee-en-justice-pour-lintegration-forcee-de-gemini-dans-les-ecoles-americaines/">Next — Google attaquée en justice pour l’intégration forcée de Gemini dans les écoles américaines</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>À Lahonce, Les Retournées industrialisent le réemploi des emballages alimentaires</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-a-lahonce-les-retournees-industrialisent-le-reemploi.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-a-lahonce-les-retournees-industrialisent-le-reemploi</guid>
+      <pubDate>Wed, 02 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Au Pays basque, le réemploi des contenants alimentaires franchit un cap.</description>
+      <content:encoded><![CDATA[<p>Au Pays basque, le réemploi des contenants alimentaires franchit un cap. L'association <a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/lahonce/au-pays-basque-une-unite-de-lavage-industrialise-le-reemploi-des-emballages-alimentaires-7908365?at_medium=lien_RSS&amp;amp;at_locale=41">Les Retournées</a> a mis en service une nouvelle unité de lavage à Lahonce, destinée à traiter les emballages alimentaires usagés — barquettes et bocaux — à une échelle jusqu'ici inégalée dans le territoire.</p>
+<p>Jusqu'à présent, le réemploi fonctionnait à une échelle plus artisanale ou expérimentale. Cette unité de lavage change d'échelle : l'objectif affiché est de structurer une filière locale capable de traiter des millions de barquettes et de bocaux chaque année. Il ne s'agit plus simplement de récupérer quelques contenants épars, mais de bâtir une organisation industrielle du lavage et du retour à l'emploi, directement au Pays basque.</p>
+<p>L'enjeu, tel que le décrit l'association, est celui d'une étape importante dans le développement du réemploi des contenants alimentaires. En ancrant cette capacité de traitement sur place, Les Retournées entendent offrir une solution concrète et locale, sans dépendre d'infrastructures extérieures au territoire.</p>
+<p>Une démarche qui inscrit le Pays basque parmi les territoires qui tentent de passer d'initiatives ponctuelles de réduction des déchets à une véritable filière organisée.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/lahonce/au-pays-basque-une-unite-de-lavage-industrialise-le-reemploi-des-emballages-alimentaires-7908365?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — Au Pays Basque, une unité de lavage industrialise le réemploi des emballages alimentaires</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cancer du sein : l'Assemblée vote sur son origine professionnelle</title>
+      <link>https://sca64.github.io/news/articles/national-cancer-du-sein-l-assemblee-vote-sur-son-origine.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-cancer-du-sein-l-assemblee-vote-sur-son-origine</guid>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 GMT</pubDate>
+      <description>L'Assemblée nationale est appelée, jeudi 3 décembre, à se prononcer sur une proposition de résolution invitant le gouvernement à reconnaître le cancer du sein comme maladie professionnelle .</description>
+      <content:encoded><![CDATA[<p>L'Assemblée nationale est appelée, jeudi 3 décembre, à se prononcer sur une <a href="https://www.lemonde.fr/planete/article/2026/12/02/cancer-du-sein-le-gouvernement-appele-a-reconnaitre-son-origine-professionnelle-aujourd-hui-invisibilisee_6817587_3244.html">proposition de résolution invitant le gouvernement à reconnaître le cancer du sein comme maladie professionnelle</a>.</p>
+<p>Le texte, porté par des députés qui jugent cette origine aujourd'hui « invisibilisée », pointe une exposition professionnelle largement méconnue : travail de nuit, rayonnements ionisants, produits chimiques. Autant de facteurs de risque auxquels les femmes sont confrontées dans leur activité professionnelle <em>sans en être informées</em>, souligne la dépêche.</p>
+<p>La portée symbolique du vote est double. D'abord, il obligerait le gouvernement à interroger les tableaux de maladies professionnelles existants, qui ne prennent pas en compte le cancer du sein comme pouvant être d'origine professionnelle. Ensuite, il mettrait en lumière une dimension de santé publique souvent reléguée à la sphère individuelle ou hormonale, en réintroduisant la question des conditions de travail dans le débat sur cette pathologie.</p>
+<p>Le calendrier du vote — à la veille du week-end et au mois de décembre, période de sensibilisation au cancer du sein — n'est pas anodin. Il s'agit, pour les porteurs du texte, de profiter de l'attention médiatique autour de la maladie pour déplacer le regard du traitement vers la prévention en milieu professionnel.</p>
+<p>La résolution, à ce stade, n'a qu'une valeur d'invitation. Elle ne contraint pas l'exécutif à modifier la réglementation. Mais elle offre à l'Assemblée une occasion de statuer collectivement sur une question que les textes en vigueur laissent, pour l'heure, sans réponse.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/planete/article/2026/12/02/cancer-du-sein-le-gouvernement-appele-a-reconnaitre-son-origine-professionnelle-aujourd-hui-invisibilisee_6817587_3244.html">Le Monde — Cancer du sein : le gouvernement appelé à reconnaître son origine professionnelle aujourd’hui « invisibilisée »</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>ChatGPT résout en 22 minutes une énigme historique qui résistait depuis des années</title>
       <link>https://sca64.github.io/news/articles/techno-chatgpt-resout-en-22-minutes-une-enigme-historique-qui.html</link>
