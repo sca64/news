@@ -5,9 +5,122 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:48:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:04:17 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Jane Austen à l'écran : dix adaptations qui ont su garder son ironie</title>
+      <link>https://sca64.github.io/news/articles/culture-jane-austen-a-l-ecran-dix-adaptations-qui-ont-su.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-jane-austen-a-l-ecran-dix-adaptations-qui-ont-su</guid>
+      <pubDate>Thu, 03 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Adapter Jane Austen pour l'écran est un exercice d'équilibre.</description>
+      <content:encoded><![CDATA[<p>Adapter Jane Austen pour l'écran est un exercice d'équilibre. <a href="https://www.telerama.fr/cinema/orgueil-et-prejuges-persuasion-emma-top-10-des-meilleures-adaptations-des-romans-de-jane-austen-a-l-ecran-7034154.php">Télérama</a> en publie la preuve sous la forme d'un top 10, et l'article énonce sa grille de lecture dès son chapeau : de beaux costumes et de beaux décors sont nécessaires, certes ; le romantisme aussi, bien sûr. Mais ce qui fait la réussite d'une adaptation, c'est « un soupçon d'ironie, un zeste de critique sociale ». C'est, selon Télérama, « tout un art », et seuls dix films ou séries parviennent à restituer l'esprit des romans.</p>
+<p>Les titres cités en exemple dans le bandeau — <em>Orgueil et préjugés</em>, <em>Persuasion</em>, <em>Emma</em> — sont ceux que l'on imagine les plus adaptés, les plus revisités, les plus trahis aussi. Le pari de ce classement est justement de distinguer, parmi ces relectures multiples, celles qui conservent la pointe, le sarcasme sous la dentelle, la satire des classes sous le bal.</p>
+<p>On attendra donc le détail de la sélection, mais l'intention est claire : le spectateur ne viendra pas pour les jupes à volants. Il viendra pour ce que Austen disait entre deux révérences, et que beaucoup d'adaptations ont soigneusement gommé.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/cinema/orgueil-et-prejuges-persuasion-emma-top-10-des-meilleures-adaptations-des-romans-de-jane-austen-a-l-ecran-7034154.php">Télérama — “Orgueil et préjugés”, “Persuasion”, “Emma”… : top 10 des meilleures adaptations des romans de Jane Austen à l’écran</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Devframe : un socle neutre pour outils de dev et agents</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-devframe-un-socle-neutre-pour-outils-de-dev-et-agents.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-devframe-un-socle-neutre-pour-outils-de-dev-et-agents</guid>
+      <pubDate>Thu, 03 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Anthony Fu a introduit Devframe, une fondation indépendante des frameworks permettant de définir un outil de développement une seule fois, puis de le diffuser à travers plusieurs adaptateurs — ligne de commande, plugin Vite DevTools, serveur MCP ou rapport statique, présente l…</description>
+      <content:encoded><![CDATA[<p>Anthony Fu a introduit Devframe, une fondation indépendante des frameworks permettant de définir un outil de développement une seule fois, puis de le diffuser à travers plusieurs adaptateurs — ligne de commande, plugin Vite DevTools, serveur MCP ou rapport statique, présente <a href="https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">l'article d'InfoQ</a>.</p>
+<p>Deux outils existants reposent déjà sur Devframe : Vite DevTools et Nuxt DevTools v4.</p>
+<p>Le point qui touche directement à l'intelligence artificielle concerne la gestion des fonctions RPC dans le contexte des agents de codage. L'annonce indique que ces fonctions restent « private to coding agents unless… », une phrase tronquée avant l'explicitation de la condition d'ouverture. Cette mention d'une confidentialité par défaut des appels réservés aux agents, distincts de ceux d'un utilisateur humain, dessine une intention notable : traiter l'agent comme un consommateur à part entière de l'outillage, avec une surface d'exposition qui lui est propre, dans un socle pourtant conçu pour être neutre vis-à-vis du framework.</p>
+<p>La publication simultanée d'un adaptateur MCP parmi les canaux de distribution confirme que Devframe anticipe une réalité de plus en plus courante : un même outil de développement, qu'il s'agisse d'un profilateur, d'un inspecteur d'état ou d'un tableau de bord, est désormais invoqué par des agents autant que par des développeurs.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Devframe: A Framework-Neutral Foundation for Pluggable DevTools</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Phony sur Disney+, la teen série bizarre qui sent Twin Peaks</title>
+      <link>https://sca64.github.io/news/articles/series-phony-sur-disney-la-teen-serie-bizarre-qui-sent-twin.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-phony-sur-disney-la-teen-serie-bizarre-qui-sent-twin</guid>
+      <pubDate>Thu, 03 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Le pitch de Phony , nouvelle série disponible sur Disney+, tient dans une question vertigineuse : est-ce une impostrice, ou est-ce sa propre perception post-traumatique qui lui joue des tours ?</description>
+      <content:encoded><![CDATA[<p>Le pitch de <em>Phony</em>, nouvelle série disponible sur Disney+, tient dans une question vertigineuse : est-ce une impostrice, ou est-ce sa propre perception post-traumatique qui lui joue des tours ? Sonny se réveille après un accident et découvre une femme à son chevet qui ressemble à sa mère. Pas exactement sa mère. Quelque chose de légèrement décalé, de dérangeant, qui installe d'emblée un malaise à mi-chemin entre le thriller psychologique et le conte familial dysfonctionnel.</p>
+<p>La comparaison avancée par <a href="https://www.telerama.fr/series-tv/phony-sur-disney-une-drole-de-teen-serie-entre-freaks-and-geeks-twin-peaks-et-psychose-5808_cri-7047155.php">Télérama</a> donne le ton : <em>Freaks and Geeks</em> pour la chronique adolescente, <em>Twin Peaks</em> pour l'irruption de l'étrange dans le quotidien d'une petite communauté, <em>Psychose</em> pour la tension maternelle qui sous-tend toute l'affaire. Trois univers a priori incompatibles, pourtant réunis en huit courts épisodes « bien balancés » selon la critique.</p>
+<p>Ce qui rend l'entreprise intéressante, c'est la nature même du doute laissé ouvert. La série ne tranche pas immédiatement entre la paranoïa du personnage et la réalité d'une substitution. Le spectateur, comme Sonny, doit composer avec l'incertitude : est-on face à une usurpation d'identité ou à un cerveau blessé qui reconstruit les visages qu'il reconnaît ? L'ambiguïté est maintenue comme moteur narratif, et non comme simple effet de manche.</p>
+<p>Le format court — huit épisodes — colle à cette mécanique : pas le temps de s'embourber dans des sous-intrigues, pas le temps de diluer le suspense. Chaque épisode avance une pièce supplémentaire dans un puzzle dont on ne sait pas encore s'il représente une famille reconstituée ou une prison mentale.</p>
+<p>Une série pour ceux qui aiment les histoires qui font douter le spectateur de ses propres yeux.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/series-tv/phony-sur-disney-une-drole-de-teen-serie-entre-freaks-and-geeks-twin-peaks-et-psychose-5808_cri-7047155.php">Télérama Séries — “Phony”, sur Disney+ : une drôle de teen série entre “Freaks and Geeks”, “Twin Peaks” et “Psychose”</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Laravel Rust en bêta : tout Laravel, réécrit en Rust</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-laravel-rust-en-beta-tout-laravel-reecrit-en-rust.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-laravel-rust-en-beta-tout-laravel-reecrit-en-rust</guid>
+      <pubDate>Thu, 03 Dec 2026 20:02:00 GMT</pubDate>
+      <description>L'équipe Laravel a publié la première version bêta de Laravel Rust , qui transpose la philosophie « full-stack » du framework vers le langage Rust.</description>
+      <content:encoded><![CDATA[<p>L'équipe Laravel a publié la première version <a href="https://rust.developpez.com/actu/389738/Laravel-Rust-est-actuellement-en-version-beta-et-propose-des-fonctionnalites-telles-que-le-routage-la-validation-typee-les-modeles-les-files-d-attente-les-workflows-durables-le-tout-en-langage-Rust/">bêta de Laravel Rust</a>, qui transpose la philosophie « full-stack » du framework vers le langage Rust.</p>
+<p>Les fonctionnalités annoncées couvrent l'essentiel de ce qui fait la cohérence de Laravel dans le monde PHP :</p>
+<ul>
+<li>le routage</li>
+<li>la validation typée</li>
+<li>les modèles</li>
+<li>les files d'attente</li>
+<li>les workflows durables</li>
+</ul>
+<p>L'ensemble est proposé en Rust natif, ce qui positionne le portage comme une alternative crédible pour les équipes souhaitant bénéficier des garanties du compilateur tout en conservant la surface d'API et la logique de développement qui ont fait le succès de Laravel. La mention d'un <em>langage</em> Rust « full-stack » est notable : il ne s'agit pas d'un simple micro-framework ou d'un portage partiel, mais d'une reprise complète de la vision initiale, formulée dès l'annonce sur le <a href="https://rust.developpez.com/actu/389738/Laravel-Rust-est-actuellement-en-version-beta-et-propose-des-fonctionnalites-telles-que-le-routage-la-validation-typee-les-modeles-les-files-d-attente-les-workflows-durables-le-tout-en-langage-Rust/">dépôt communautaire</a>.</p>
+<p>Sur Hacker News, un projet parallèle nommé <a href="https://github.com/pihedy/laravel-cobol">Laravel for COBOL</a> a rassemblé 262 points, preuve que l'idée d'accoler le nom Laravel à des écosystèmes inattendus continue d'irriter et d'amuser autant la communauté. Laravel Rust, lui, relève d'une démarche plus structurée : une équipe, une feuille de route, une version bêta assumée.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://rust.developpez.com/actu/389738/Laravel-Rust-est-actuellement-en-version-beta-et-propose-des-fonctionnalites-telles-que-le-routage-la-validation-typee-les-modeles-les-files-d-attente-les-workflows-durables-le-tout-en-langage-Rust/">Developpez — Laravel Rust est actuellement en version bêta et propose des fonctionnalités telles que le routage, la validation typée, les modèles, les files d'attente, les workflows durables, le tout en langage Rust</a></li>
+<li><a href="https://github.com/pihedy/laravel-cobol">Hacker News (100 points et plus) — Laravel for COBOL</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Le Pays basque sans matchs de la Coupe du Monde 2030</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-le-pays-basque-sans-matchs-de-la-coupe-du-monde-2030.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-le-pays-basque-sans-matchs-de-la-coupe-du-monde-2030</guid>
+      <pubDate>Thu, 03 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Coup de ton sur la façade atlantique : le maire de Saint-Sébastien, côté espagnol, a annoncé ce jeudi 3 décembre le retrait de sa commune en tant que « ville hôte » de la Coupe du monde de football 2030.</description>
+      <content:encoded><![CDATA[<p>Coup de ton sur la façade atlantique : le maire de Saint-Sébastien, côté espagnol, a annoncé ce jeudi 3 décembre le retrait de sa commune en tant que « ville hôte » de la Coupe du monde de football 2030. La nouvelle, rapportée par <a href="https://actu.fr/nouvelle-aquitaine/hendaye_64260/il-n-y-aura-pas-de-matchs-de-la-coupe-du-monde-2030-au-pays-basque-voici-pourquoi-saint-sebastien-a-renonce_65134734.html">Actu Pays Basque</a>, prive ainsi l'ensemble du Pays basque de la moindre rencontre sur son sol pour le tournoi que l'Espagne, le Portugal et le Maroc s'apprêtent à organiser conjointement.</p>
+<p>Saint-Sébastien était la seule candidature basque en lice pour accueillir des matchs. Son retrait signifie que le plus grand événement footballistique du monde se déroulera sans escale ni au nord ni au sud de la frontière. Pour une région qui vit le ballon rond avec une intensité particulière — Biarritz et Bayonne alignent des clubs de Pro D2, et la <a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/coupe-de-france-de-football-la-billetterie-pour-le-match-de-l-aviron-bayonnais-contre-angers-est-ouverte-7808964?at_medium=lien_RSS&amp;amp;at_locale=41">billetterie pour l'affiche Aviron Bayonnais contre Angers en Coupe de France</a> s'ouvrait le même jour —, la nouvelle résonne comme une occasion manquée.</p>
+<p>Le titre de la dépêche promet d'expliquer <em>pourquoi</em> la commune a renoncé, mais la brève se contente de relater l'annonce du maire sans en détailler les motifs. On sait seulement que la décision est tombée ce jeudi, en même temps que trois villes du nord du Pays basque — Bidart, Bayonne et Biarritz — recevaient un trophée national pour leur dynamisme associatif. Un petit pied de nez : le football international s'éloigne, la vie associative locale, elle, est saluée.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://actu.fr/nouvelle-aquitaine/hendaye_64260/il-n-y-aura-pas-de-matchs-de-la-coupe-du-monde-2030-au-pays-basque-voici-pourquoi-saint-sebastien-a-renonce_65134734.html">Actu Pays Basque — Il n'y aura pas de matchs de la Coupe du Monde 2030 au Pays basque : voici pourquoi Saint</a></li>
+<li><a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/coupe-de-france-de-football-la-billetterie-pour-le-match-de-l-aviron-bayonnais-contre-angers-est-ouverte-7808964?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — Coupe de France de football : la billetterie pour le match de l'Aviron Bayonnais contre Angers est ouverte</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI déploie ses assistants personnels  dots  en Europe</title>
+      <link>https://sca64.github.io/news/articles/techno-openai-deploie-ses-assistants-personnels-dots-en-europe.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-openai-deploie-ses-assistants-personnels-dots-en-europe</guid>
+      <pubDate>Thu, 03 Dec 2026 20:02:00 GMT</pubDate>
+      <description>OpenAI lance en Europe, France incluse, son service « dots » : des assistants personnels que chaque utilisateur peut configurer pour lui confier de multiples tâches, rapporte Next .</description>
+      <content:encoded><![CDATA[<p>OpenAI lance en Europe, France incluse, son service « dots » : des assistants personnels que chaque utilisateur peut configurer pour lui confier de multiples tâches, <a href="https://next.ink/272003/agents-personnels-openai-fait-debouler-ses-dots-sur-leurope/">rapporte Next</a>.</p>
+<p>L'accès n'est pas ouvert à tous : il faut disposer au minimum d'un abonnement ChatGPT Plus pour bénéficier du service.</p>
+<p>La question de la vie privée se pose naturellement lorsqu'on confie à un assistant des tâches personnelles, professionnelles ou administratives. OpenAI affirme qu'en Europe les données sont traitées en conséquence, mais la promesse mérite d'être scrutée à l'heure où ces agents sont amenés à manipuler un nombre croissant d'informations intimes.</p>
+<p>Ce lancement européen intervient dans un contexte où la régulation des agents conversationnels se durcit. Le <a href="https://next.ink/272098/kids-act-le-senat-veut-durcir-les-regles-pour-toutes-les-plateformes/">Sénat français</a> vient justement de proposer, dans le cadre du KIDS Act, un contrôle parental commun à plusieurs services et des règles de sécurité renforcées pour les plateformes, y compris celles reposant sur des agents interactifs. Les dots d'OpenAI, s'ils séduisent par leur promesse d'automatisation, tomberont sous le coup de ces nouvelles exigences.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/272003/agents-personnels-openai-fait-debouler-ses-dots-sur-leurope/">Next — Agents personnels : OpenAI fait débouler ses dots sur l’Europe</a></li>
+<li><a href="https://next.ink/272098/kids-act-le-senat-veut-durcir-les-regles-pour-toutes-les-plateformes/">Next — KIDS Act : le Sénat veut durcir les règles pour toutes les plateformes</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Air France-KLM change de nom de holding pour devenir Aravel Group</title>
+      <link>https://sca64.github.io/news/articles/national-air-france-klm-change-de-nom-de-holding-pour-devenir.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-air-france-klm-change-de-nom-de-holding-pour-devenir</guid>
+      <pubDate>Thu, 03 Dec 2026 20:01:00 GMT</pubDate>
+      <description>La holding de tête du groupe Air France-KLM s'appelle désormais Aravel Group, a révélé jeudi 3 décembre l'entreprise franco-néerlandaise, rapporte Le Monde .</description>
+      <content:encoded><![CDATA[<p>La holding de tête du groupe Air France-KLM s'appelle désormais Aravel Group, a révélé jeudi 3 décembre l'entreprise franco-néerlandaise, rapporte <a href="https://www.lemonde.fr/economie/article/2026/12/03/pourquoi-air-france-klm-change-de-nom-et-devient-aravel-group_6817945_3234.html">Le Monde</a>.</p>
+<p>Le nouveau nom fait référence à « la mythique Caravelle » et évoque un « art du voyage », formulé en anglais par la formule « art of travel », détaille le quotidien.</p>
+<p><a href="https://www.lemonde.fr/economie/article/2026/12/03/pourquoi-air-france-klm-change-de-nom-et-devient-aravel-group_6817945_3234.html">Les marques des compagnies aériennes du groupe – Air France, KLM et Transavia – restent inchangées</a>, précise Le Monde, ce qui circonscrit la modification à l'échelle de la société holding.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/economie/article/2026/12/03/pourquoi-air-france-klm-change-de-nom-et-devient-aravel-group_6817945_3234.html">Le Monde — Pourquoi Air France-KLM change de nom et devient Aravel Group</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Un pilote Linux open source pour Nvidia, écrit en Rust et assisté par IA</title>
       <link>https://sca64.github.io/news/articles/dev-ia-un-pilote-linux-open-source-pour-nvidia-ecrit-en-rust.html</link>
