@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un pilote Linux open source pour Nvidia, écrit en Rust et assisté par IA — News</title>
+<meta name="description" content="Un développeur a publié nvdriver v0.1.0 , un pilote open source pour le noyau Linux développé sous le nom de QuixiAI.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>Un pilote Linux open source pour Nvidia, écrit en Rust et assisté par IA</h1>
+<time datetime="2026-12-03T05:47:00.000Z">3 décembre 2026</time>
+<p>Un développeur a publié <a href="https://hardware.developpez.com/actu/389714/Un-developpeur-procede-a-une-ingenierie-inverse-du-pilote-Nvidia-et-publie-un-pilote-open-source-pour-le-noyau-Linux-liberant-davantage-de-performances-en-supprimant-les-limitations-logicielles-artificielles/">nvdriver v0.1.0</a>, un pilote open source pour le noyau Linux développé sous le nom de QuixiAI. Le projet est né d'une ingénierie inverse du pilote Nvidia, réalisée avec l'assistance d'une IA et écrite en Rust.</p>
+<p>L'ambition affichée est simple : remplacer le module propriétaire de NVIDIA sans modifier CUDA, en supprimant les limitations logicielles artificielles imposées par le pilote officiel. En d'autres termes, le même matériel pourrait libérer davantage de performances une fois débarrassé des verrous que Nvidia y a placés côté logiciel.</p>
+<p>Le fait que la rétro-ingénierie ait été conduite par IA soulève un point intéressant pour l'écosystème du développement. La tâche de comprendre un pilote propriétaire, d'en reconstruire le comportement et de le réécrire dans un langage système comme Rust était, jusqu'à récemment, l'affaire d'une poignée de spécialistes capables de passer des mois dans la documentation inverse d'un pilote graphique. L'assistance d'outils d'IA sur un chantier de cette nature suggère que la barrière d'entrée pour des projets de rétro-ingénierie de bas niveau est en train de baisser.</p>
+<p>Le pilote en est à sa toute première version (v0.1.0). QuixiAI revendique un remplacement du module propriétaire sans toucher à la pile CUDA, ce qui laisse entendre que l'intention n'est pas de réécrire l'écosystème de calcul GPU, mais uniquement la couche noyau qui dialogue avec le matériel. Si cette approche se confirme, elle pourrait offrir une alternative crédible aux distributions qui cherchent à éviter le blob propriétaire Nvidia tout en conservant la compatibilité avec les outils de calcul existants.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://hardware.developpez.com/actu/389714/Un-developpeur-procede-a-une-ingenierie-inverse-du-pilote-Nvidia-et-publie-un-pilote-open-source-pour-le-noyau-Linux-liberant-davantage-de-performances-en-supprimant-les-limitations-logicielles-artificielles/">Developpez — Un développeur procède à une ingénierie inverse du pilote Nvidia et publie un pilote open source pour le noyau Linux, libérant davantage de performances en supprimant les limitations logicielles artificielles</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>

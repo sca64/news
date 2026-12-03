@@ -5,9 +5,69 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:05:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:48:38 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Un pilote Linux open source pour Nvidia, écrit en Rust et assisté par IA</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-un-pilote-linux-open-source-pour-nvidia-ecrit-en-rust.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-un-pilote-linux-open-source-pour-nvidia-ecrit-en-rust</guid>
+      <pubDate>Thu, 03 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Un développeur a publié nvdriver v0.1.0 , un pilote open source pour le noyau Linux développé sous le nom de QuixiAI.</description>
+      <content:encoded><![CDATA[<p>Un développeur a publié <a href="https://hardware.developpez.com/actu/389714/Un-developpeur-procede-a-une-ingenierie-inverse-du-pilote-Nvidia-et-publie-un-pilote-open-source-pour-le-noyau-Linux-liberant-davantage-de-performances-en-supprimant-les-limitations-logicielles-artificielles/">nvdriver v0.1.0</a>, un pilote open source pour le noyau Linux développé sous le nom de QuixiAI. Le projet est né d'une ingénierie inverse du pilote Nvidia, réalisée avec l'assistance d'une IA et écrite en Rust.</p>
+<p>L'ambition affichée est simple : remplacer le module propriétaire de NVIDIA sans modifier CUDA, en supprimant les limitations logicielles artificielles imposées par le pilote officiel. En d'autres termes, le même matériel pourrait libérer davantage de performances une fois débarrassé des verrous que Nvidia y a placés côté logiciel.</p>
+<p>Le fait que la rétro-ingénierie ait été conduite par IA soulève un point intéressant pour l'écosystème du développement. La tâche de comprendre un pilote propriétaire, d'en reconstruire le comportement et de le réécrire dans un langage système comme Rust était, jusqu'à récemment, l'affaire d'une poignée de spécialistes capables de passer des mois dans la documentation inverse d'un pilote graphique. L'assistance d'outils d'IA sur un chantier de cette nature suggère que la barrière d'entrée pour des projets de rétro-ingénierie de bas niveau est en train de baisser.</p>
+<p>Le pilote en est à sa toute première version (v0.1.0). QuixiAI revendique un remplacement du module propriétaire sans toucher à la pile CUDA, ce qui laisse entendre que l'intention n'est pas de réécrire l'écosystème de calcul GPU, mais uniquement la couche noyau qui dialogue avec le matériel. Si cette approche se confirme, elle pourrait offrir une alternative crédible aux distributions qui cherchent à éviter le blob propriétaire Nvidia tout en conservant la compatibilité avec les outils de calcul existants.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://hardware.developpez.com/actu/389714/Un-developpeur-procede-a-une-ingenierie-inverse-du-pilote-Nvidia-et-publie-un-pilote-open-source-pour-le-noyau-Linux-liberant-davantage-de-performances-en-supprimant-les-limitations-logicielles-artificielles/">Developpez — Un développeur procède à une ingénierie inverse du pilote Nvidia et publie un pilote open source pour le noyau Linux, libérant davantage de performances en supprimant les limitations logicielles artificielles</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>AWS ouvre ses poids avec Ergo et muscle l'inférence avec Trainium3SR</title>
+      <link>https://sca64.github.io/news/articles/techno-aws-ouvre-ses-poids-avec-ergo-et-muscle-l-inference.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-aws-ouvre-ses-poids-avec-ergo-et-muscle-l-inference</guid>
+      <pubDate>Thu, 03 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Amazon tenait cette semaine sa grand-messe annuelle re:Invent, la conférence qu'Amazon Web Services consacre aux développeurs et aux entreprises.</description>
+      <content:encoded><![CDATA[<p>Amazon tenait cette semaine sa grand-messe annuelle re:Invent, la conférence qu'Amazon Web Services consacre aux développeurs et aux entreprises. L'événement a donné lieu à un déluge d'annonces de nouveaux produits, dont la plupart concernent l'intelligence artificielle.</p>
+<p>Au premier rang des nouveautés : <a href="https://next.ink/271598/aws-reinvent-un-premier-modele-ouvert-du-controle-dagents-et-une-suite-bureautique/">Ergo</a>, le tout premier modèle à poids ouverts d'AWS. Le groupe a également annoncé des fonctionnalités de contrôle d'agents IA ainsi qu'une suite bureautique, deux autres axes développés lors de la conférence.</p>
+<p>Côté matériel, Amazon a présenté sa nouvelle <a href="https://next.ink/271592/trainium3sr-la-memoire-hbm-est-trop-lente-amazon-passe-a-la-sram/">Trainium3SR</a>, une puce dédiée à l'inférence, dopée à la SRAM, qui travaille de concert avec la puce Trainium3. Elle a été conçue pour servir au mieux le modèle d'IA générative Ergo. Le choix de la SRAM, en lieu et place de la mémoire HBM, se justifie par un constat clair : la HBM est jugée trop lente pour les besoins de ce type de charge.</p>
+<p>Enfin, Amazon a fait le point au cours de ces journées sur les annonces en cours autour de Trainium4, dans la foulée des présentations consacrées à la génération précédente.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/271598/aws-reinvent-un-premier-modele-ouvert-du-controle-dagents-et-une-suite-bureautique/">Next — AWS re:Invent : un premier modèle ouvert, du contrôle d’agents et une suite bureautique</a></li>
+<li><a href="https://next.ink/271592/trainium3sr-la-memoire-hbm-est-trop-lente-amazon-passe-a-la-sram/">Next — Trainium3SR : la mémoire HBM est trop lente, Amazon passe à la SRAM</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Data centers en France : l'eau et l'électricité sous pression</title>
+      <link>https://sca64.github.io/news/articles/national-data-centers-en-france-l-eau-et-l-electricite-sous.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-data-centers-en-france-l-eau-et-l-electricite-sous</guid>
+      <pubDate>Thu, 03 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Alors que la course à l'intelligence artificielle s'accélère partout dans le monde, une question cruciale se pose en France : le pays peut-il absorber la construction massive de centres de données sans mettre en péril les autres usages de l'électricité et de l'eau ?</description>
+      <content:encoded><![CDATA[<p>Alors que la course à l'intelligence artificielle s'accélère partout dans le monde, une question cruciale se pose en France : le pays peut-il absorber la construction massive de centres de données sans mettre en péril les autres usages de l'électricité et de l'eau ? <a href="https://www.lemonde.fr/les-decodeurs/article/2026/12/03/comment-les-futurs-data-centers-en-france-risquent-d-accaparer-electricite-et-eau_6817826_4355770.html">Le Monde</a>, en collaboration avec l'ONG Data for Good et le consortium Investigate Europe, a mené une évaluation inédite de l'empreinte potentielle sur l'environnement de l'ensemble des data centers connus et, surtout, de ceux encore en projet sur le territoire.</p>
+<p>Le résultat de cette enquête, premier volet d'une série intitulée « Black-out : la face cachée des data centers », dresse un constat qui interroge les capacités réelles du pays à satisfaire les besoins massifs générés par l'IA sans pénaliser les autres usages. La formulation est prudente, mais l'inquiétude est explicite : les projections issues de ce travail ne laissent pas entrevoir une coexistence sans heurt entre les exigences énergétiques et hydriques des centres de données et les besoins déjà tendus des ménages, de l'agriculture et de l'industrie.</p>
+<p>L'enjeu dépasse la seule question environnementale. Il touche à l'aménagement du territoire, à la planification des réseaux et à la hiérarchie des priorités nationales. La série du Monde, déclinée en cinq volets, s'annonce comme un travail de fond sur un sujet encore largement absent du débat public français, alors même que les projets s'accumulent à un rythme soutenu.</p>
+<p>Pour l'instant, le détail chiffré des évaluations — volumes d'eau mobilisés, puissances électriques en jeu, localisation des projets — reste à découvrir dans les épisodes suivants. Mais l'ampleur du questionnement, elle, est déjà là : jusqu'où la France peut-elle accueillir l'infrastructure de l'IA sans que quelqu'un, quelque part, en fasse les frais ?</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/les-decodeurs/article/2026/12/03/comment-les-futurs-data-centers-en-france-risquent-d-accaparer-electricite-et-eau_6817826_4355770.html">Le Monde — Comment les futurs data centers en France risquent d’accaparer l’eau et l’électricité</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Crise à l'hôtel l'Imperator de Nîmes : six mois de sursis judiciaire</title>
+      <link>https://sca64.github.io/news/articles/occitanie-crise-a-l-hotel-l-imperator-de-nimes-six-mois-de.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-crise-a-l-hotel-l-imperator-de-nimes-six-mois-de</guid>
+      <pubDate>Thu, 03 Dec 2026 05:45:00 GMT</pubDate>
+      <description>L'hôtel 5 étoiles l'Imperator, à Nîmes, traverse une crise grave.</description>
+      <content:encoded><![CDATA[<p>L'hôtel 5 étoiles l'Imperator, à Nîmes, traverse une crise grave. Le tribunal des affaires économiques de Paris a placé l'établissement en redressement judiciaire, lui accordant un sursis de 6 mois, <a href="https://france3-regions.franceinfo.fr/occitanie/gard/nimes/salaires-impayes-greve-du-personnel-et-redressement-judiciaire-pour-6-mois-la-crise-s-aggrave-a-l-hotel-l-imperator-de-nimes-un-etablissement-5-etoiles-de-luxe-3459947.html">rapporte France 3 Occitanie</a>.</p>
+<p>Au cœur du conflit : des salaires impayés. Des salariés sont en grève depuis plus de 70 jours. L'établissement de luxe appartient au groupe Maison Albar - Centaurus.</p>
+<p>L'Imperator est un hôtel 5 étoiles de luxe, une adresse qui accueille une clientèle exigeante. La situation de ses employés, privés de rémunération pendant plus de deux mois, jette une ombre sur ce prestige affiché.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/gard/nimes/salaires-impayes-greve-du-personnel-et-redressement-judiciaire-pour-6-mois-la-crise-s-aggrave-a-l-hotel-l-imperator-de-nimes-un-etablissement-5-etoiles-de-luxe-3459947.html">France 3 Occitanie — Salaires impayés, grève du personnel et redressement judiciaire pour 6 mois : la crise s'aggrave à l'hôtel l'Imperator de Nîmes, un établissement 5 étoiles de luxe</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>En roue libre : la comédie norvégienne qui piétine les clichés</title>
       <link>https://sca64.github.io/news/articles/series-en-roue-libre-la-comedie-norvegienne-qui-pietine-les.html</link>
