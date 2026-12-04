@@ -5,9 +5,87 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 03 Dec 2026 20:04:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:46:54 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NVIDIA envoie l'IA en orbite avec SpaceX et le projet Kyber Galaxy</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-nvidia-envoie-l-ia-en-orbite-avec-spacex-et-le-projet.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-nvidia-envoie-l-ia-en-orbite-avec-spacex-et-le-projet</guid>
+      <pubDate>Fri, 04 Dec 2026 05:46:00 GMT</pubDate>
+      <description>NVIDIA a dévoilé Kyber Galaxy , un système de calcul d'intelligence artificielle pensé pour fonctionner dans l'espace.</description>
+      <content:encoded><![CDATA[<p><a href="https://intelligence-artificielle.developpez.com/actu/389762/NVIDIA-devoile-Kyber-Galaxy-un-systeme-de-calcul-IA-orbital-developpe-en-partenariat-avec-SpaceX-en-vue-de-son-integration-dans-les-satellites-de-centres-de-donnees-Starmind-prevus-par-l-entreprise/">NVIDIA a dévoilé Kyber Galaxy</a>, un système de calcul d'intelligence artificielle pensé pour fonctionner dans l'espace. L'entreprise a développé ce projet en partenariat avec SpaceX, en vue de son intégration dans les satellites de centres de données Starmind, une infrastructure que la société d'Elon Musk prévoit de déployer en orbite.</p>
+<p>L'idée derrière Kyber Galaxy est simple sur le papier, considérable en ingénierie : mettre une partie du tout dernier matériel d'IA de NVIDIA en orbite pour y exécuter des opérations d'inférence. Plutôt que de construire un ordinateur spatial ex nihilo, l'équipe a repensé un rack Vera Rubin NVL72 — l'architecture de calcul la plus récente de l'entreprise — pour qu'il survive et fonctionne dans un environnement orbital. NVIDIA vise un lancement en 2027.</p>
+<p>Deux points retiennent l'attention. D'abord le choix du modèle de calcul : on parle d'inférence, pas d'entraînement. Autrement dit, l'ambition n'est pas de recréer un datacenter terrestre là-haut, mais de rapprocher le poids des modèles des utilisateurs ou des capteurs qui en ont besoin, en réduisant la latence d'un aller-retour vers le sol. Ensuite le partenariat : NVIDIA et SpaceX, l'un fournissant le silicium et l'architecture système, l'autre le vecteur de lancement et la plateforme satellite.</p>
+<p>Le détail technique reste encore très mince — le rack, sa consommation, son refroidissement en apesanteur, sa résistance aux radiations — autant de questions que la communication de NVIDIA ne traite pas dans cette annonce initiale. Mais l'intention est nette : l'infrastructure d'IA ne veut plus se limiter à la surface de la Terre.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/389762/NVIDIA-devoile-Kyber-Galaxy-un-systeme-de-calcul-IA-orbital-developpe-en-partenariat-avec-SpaceX-en-vue-de-son-integration-dans-les-satellites-de-centres-de-donnees-Starmind-prevus-par-l-entreprise/">Developpez — NVIDIA dévoile Kyber Galaxy, un système de calcul IA orbital développé en partenariat avec SpaceX en vue de son intégration dans les satellites de centres de données Starmind prévus par l'entreprise</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Un ingénieur solo construit un moteur physique avec des agents IA</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-un-ingenieur-solo-construit-un-moteur-physique-avec.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-un-ingenieur-solo-construit-un-moteur-physique-avec</guid>
+      <pubDate>Fri, 04 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Un ingénieur en mécanique et design produit, vingt-trois années d'expérience dans le matériel, a quitté une grande entreprise technologique en avril pour développer seul un moteur de physique ingénierie fondé sur les premiers principes.</description>
+      <content:encoded><![CDATA[<p>Un ingénieur en mécanique et design produit, vingt-trois années d'expérience dans le matériel, a quitté une grande entreprise technologique en avril pour développer seul un moteur de physique ingénierie fondé sur les premiers principes. Son outil de travail : des agents de codage alimentés par de grands modèles de langage. Le blog qu'il tient à ce sujet décrit <a href="https://drawsolve.com/blog/building-with-ai">sa première véritable construction logicielle</a>.</p>
+<p>L'architecture qu'il a mise en place repose sur une séparation claire entre deux couches. D'un côté, les LLM formulent des équations résiduelles symboliques de la forme R(x) = 0. De l'autre, un solveur déterministe indépendant prend en charge l'ensemble des calculs mathématiques et de la recherche d'objectif. Autrement dit, l'intelligence artificielle ne fait pas les maths : elle écrit les équations, et un moteur classique les résout.</p>
+<p>Les chiffres que l'auteur avance témoignent d'une ampleur inattendue pour un projet mené en solo. Plus de mille sessions de travail avec les agents, environ 300 000 lignes de code, et une suite de tests d'envergure comparable au code de production lui-même.</p>
+<p>L'expérience soulève une question qui intéresse tout développeur envisageant de travailler avec des agents : où placer la frontière entre ce qui est délégué au modèle et ce qui reste du ressort d'un calcul déterministe et vérifiable ? La réponse de ce praticien du matériel est sans ambiguïté — les équations, oui ; les résultats numériques, jamais.</p>
+<p>C'est aussi, dans une perspective plus large, un cas d'usage qui ne ressemble ni à du développement web itératif ni à de la génération de scripts utilitaires, mais à de la simulation physique rigoureuse, domaine où une erreur numérique se propage en cascade. Le fait qu'un ingénieur hardware sans bagage logiciel préalable puisse y arriver change l'échelle du public visé par les agents de codage.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://drawsolve.com/blog/building-with-ai">Hacker News (100 points et plus) — I quit big tech to build with AI</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Messages de Raphaël Arnault après la mort de Quentin Deranque :  plus concret la rue</title>
+      <link>https://sca64.github.io/news/articles/national-messages-de-raphael-arnault-apres-la-mort-de-quentin.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-messages-de-raphael-arnault-apres-la-mort-de-quentin</guid>
+      <pubDate>Fri, 04 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Trois heures seulement après l'agression mortelle de Quentin Deranque, Raphaël Arnault, député La France insoumise, saluait les militants antifas dans une conversation privée.</description>
+      <content:encoded><![CDATA[<p>Trois heures seulement après l'agression mortelle de Quentin Deranque, Raphaël Arnault, député La France insoumise, saluait les militants antifas dans une conversation privée. <a href="https://www.lefigaro.fr/faits-divers/c-est-sympa-l-assemblee-mais-bordel-c-est-quand-meme-plus-concret-la-rue-nos-revelations-sur-les-messages-de-raphael-arnault-apres-le-lynchage-de-quentin-deranque-20261204">Le Figaro a consulté les échanges du parlementaire dans deux boucles Signal</a>, qui éclairent d'un jour nouveau sa connaissance des événements et sa réaction au lendemain du drame.</p>
+<p>Parmi les messages consultés par le journal, figure cette phrase, que Le Figaro place en titre de son enquête exclusive : « C'est sympa l'Assemblée mais, bordel, c'est quand même plus concret la rue. »</p>
+<p>L'article, présenté comme un « EXCLUSIF », se fonde sur deux boucles Signal distinctes dans lesquelles le député échangeait après le lynchage. Ces conversations privées interviennent dans un contexte où l'agression de Quentin Deranque est désignée comme un « lynchage » dans le titre du Figaro, et où sa dimension politique est au cœur des réactions publiques des uns et des autres.</p>
+<p>Le caractère exclusif de la consultation des échanges — le quotidien précise les avoir obtenus — distingue cette révélation d'une simple compilation de déclarations publiques. Le titre du journal met en exergue le contraste entre la fonction parlementaire du député et le registre de ses messages privés.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lefigaro.fr/faits-divers/c-est-sympa-l-assemblee-mais-bordel-c-est-quand-meme-plus-concret-la-rue-nos-revelations-sur-les-messages-de-raphael-arnault-apres-le-lynchage-de-quentin-deranque-20261204">Le Figaro — «C’est sympa l’Assemblée mais, bordel, c’est quand même plus concret la rue» : nos révélations sur les messages de Raphaël Arnault après le lynchage de Quentin Deranque</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Mission Gaia : un catalogue animé de 2,8 milliards d'objets célestes</title>
+      <link>https://sca64.github.io/news/articles/occitanie-mission-gaia-un-catalogue-anime-de-2-8-milliards-d.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-mission-gaia-un-catalogue-anime-de-2-8-milliards-d</guid>
+      <pubDate>Fri, 04 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Le télescope spatial européen Gaia vient de livrer la plus belle carte animée de la Voie lactée jamais produite.</description>
+      <content:encoded><![CDATA[<p>Le télescope spatial européen Gaia vient de livrer la plus belle carte animée de la Voie lactée jamais produite. <a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/mission-gaia-un-nouveau-catalogue-anime-de-2-8-milliards-d-objets-celestes-devoile-avec-l-appui-du-cnes-de-toulouse-3460280.html">L'annonce a été faite ce mercredi 2 décembre</a>, avec la mise à jour d'un catalogue qui compile les données envoyées par le télescope depuis qu'il scrute notre galaxie, en 2013.</p>
+<p>Ce catalogue animé recense 2,8 milliards d'objets célestes. Le travail de compilation s'appuie sur l'expertise du CNES de Toulouse, l'agence spatiale française basée en Haute-Garonne, qui accompagne la mission Gaia depuis ses origines.</p>
+<p>La particularité de ce nouveau livrable tient à son caractère animé : là où les catalogues successifs offraient des instantanés, celui-ci restitue le mouvement des astres, une donnée essentielle pour comprendre la dynamique de la Voie lactée. Le télescope, rappelle France 3 Occitanie, continue d'envoyer ses observations en continu, alimentant un catalogue mis à jour de façon régulière.</p>
+<p>Avec presque vingt ans d'observation à son actif — le télescope opère depuis 2013 —, Gaia dispose d'un recul suffisant pour capter non plus seulement la position des étoiles, mais leur déplacement apparent. Les 2,8 milliards d'objets catalogués couvrent l'essentiel de notre galaxie et constituent, selon la formule reprise par le média régional, la carte la plus fine jamais obtenue.</p>
+<p>Le rôle du CNES toulousain dans la chaîne de traitement et la compilation de ces données confirme l'ancrage de la Haute-Garonne dans les grandes missions spatiales européennes.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/mission-gaia-un-nouveau-catalogue-anime-de-2-8-milliards-d-objets-celestes-devoile-avec-l-appui-du-cnes-de-toulouse-3460280.html">France 3 Occitanie — Mission Gaia : un nouveau catalogue animé de 2,8 milliards d'objets célestes dévoilé avec l'appui du CNES de Toulouse</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>La fondation OpenAI devient la plus riche des États-Unis</title>
+      <link>https://sca64.github.io/news/articles/techno-la-fondation-openai-devient-la-plus-riche-des-etats.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-la-fondation-openai-devient-la-plus-riche-des-etats</guid>
+      <pubDate>Fri, 04 Dec 2026 05:45:00 GMT</pubDate>
+      <description>La fondation OpenAI est désormais la plus riche des États-Unis, forte de 167 milliards de dollars selon sa déclaration fiscale .</description>
+      <content:encoded><![CDATA[<p>La fondation OpenAI est désormais la plus riche des États-Unis, forte de 167 milliards de dollars selon sa <a href="https://next.ink/271894/forte-de-167-milliards-de-dollars-la-fondation-openai-devient-la-plus-riche-des-etats-unis/">déclaration fiscale</a>. Le détail est éloquent : fin 2025, elle détenait 26,8 milliards de dollars d'actions OpenAI, auxquels s'ajoutent environ 140,2 milliards de capitaux propres.</p>
+<p>Le changement de statut est récent. En 2025, OpenAI a modifié sa gouvernance pour quitter le statut d'organisation à but non lucratif. C'est cette restructuration qui a mécaniquement gonflé la valeur des participations détenues par la fondation — qui reste l'actionnaire principal — à mesure que la valorisation de l'entreprise augmentait.</p>
+<p>En octobre, la fondation annonçait vouloir créer un fonds philanthropique de 25 milliards de dollars. Soit, en l'état, environ 15 % de l'actif total qu'elle détient aujourd'hui. Une proportion qui, comparée à l'ampleur de la fortune, peut paraître modeste : le fonds annoncé pèserait moins de deux tiers de la seule participation en actions.</p>
+<p>Ce qui frappe, au-delà du montant, c'est la nature de l'actif. La fondation ne dispose pas d'un tas de cash dans un coffre : elle est riche de titres d'une seule entreprise, dont la valorisation repose sur des modèles de langage, des accords commerciaux et des promesses de revenus futurs. Sa richesse fluctue donc au rythme du marché qui entoure OpenAI — un marché qui, rappelons-le, n'a pas encore produit de bénéfices structurels.</p>
+<p>La question que la déclaration fiscale pose sans y répondre : à quoi sert concrètement une fondation philanthropique dotée de 167 milliards de dollars dont la quasi-totalité est immobilisée dans la société qu'elle est censée contrôler ? L'annonce du fonds de 25 milliards en octobre n'a pas fourni de calendrier ni de critères de déploiement détaillés.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/271894/forte-de-167-milliards-de-dollars-la-fondation-openai-devient-la-plus-riche-des-etats-unis/">Next — Forte de 167 milliards de dollars, la fondation OpenAI devient la plus riche des États</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Jane Austen à l'écran : dix adaptations qui ont su garder son ironie</title>
       <link>https://sca64.github.io/news/articles/culture-jane-austen-a-l-ecran-dix-adaptations-qui-ont-su.html</link>
