@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uber nettoie un million de lignes de code mort grâce à ses agents IA — News</title>
+<meta name="description" content="Uber a mis en place AutoClean , un système automatisé qui a supprimé plus de 16 000 feature flags obsolètes et plus d'un million de lignes de code à travers ses monorepositories.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>Uber nettoie un million de lignes de code mort grâce à ses agents IA</h1>
+<time datetime="2026-12-04T20:01:00.000Z">4 décembre 2026</time>
+<p>Uber a mis en place <strong>AutoClean</strong>, un système automatisé qui a supprimé plus de <a href="https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">16 000 feature flags obsolètes et plus d'un million de lignes de code</a> à travers ses monorepositories. Le volume donne une idée de la dette accumulée dans un environnement où des milliers de drapeaux de fonctionnalités, activés puis oubliés, finissent par scléroser la base de code.</p>
+<p>Ce qui distingue AutoClean d'un simple script de nettoyage, c'est son pipeline en plusieurs étapes, chacune reposant sur un outil différent :</p>
+<ul>
+<li>Des <em>agents IA</em> identifient et proposent les suppressions.</li>
+<li><em>PolyglotPiranha</em> applique les transformations structurelles à travers les différents langages présents dans le monorepo.</li>
+<li>Une étape de <em>réparation CI</em> corrige les pipelines cassés par les retraits.</li>
+<li><em>CodeCourt</em> valide indépendamment les modifications avant qu'elles n'atteignent les équipes propriétaires du code.</li>
+</ul>
+<p>Cette dernière étape mérite qu'on s'y arrête : la vérification est séparée de la génération. Les agents ne sont pas juges et parties. CodeCourt opère en aval, comme un contrôle externe, ce qui limite le risque qu'un agent IA supprime silencieusement du code encore utilisé.</p>
+<p>Le résultat — un million de lignes retirées — est un chiffre que peu d'organisations atteignent par la seule volonté humaine, tant la tâche est mécanique et peu valorisante. Le confier à un pipeline automatisé, avec une validation indépendante, relève d'un arbitrage pragmatique entre vitesse de nettoyage et confiance dans le résultat.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>

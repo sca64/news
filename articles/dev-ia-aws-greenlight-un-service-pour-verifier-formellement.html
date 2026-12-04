@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS Greenlight, un service pour vérifier formellement les politiques des agents IA — News</title>
+<meta name="description" content="AWS a mis en préversion Greenlight, un service dédié à la gouvernance des agents d'intelligence artificielle.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>AWS Greenlight, un service pour vérifier formellement les politiques des agents IA</h1>
+<time datetime="2026-12-04T20:01:00.000Z">4 décembre 2026</time>
+<p>AWS a mis en préversion Greenlight, un service dédié à la gouvernance des agents d'intelligence artificielle. Selon <a href="https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">l'annonce publiée par InfoQ</a>, l'outil propose un flux en trois étapes : la rédaction automatique de règles à partir de documents et de traces d'exécution, leur vérification par raisonnement automatisé, puis l'application des politiques approuvées à l'extérieur même de l'agent.</p>
+<p>L'intérêt de la démarche est double. D'abord, Greenlight ne se contente pas de suggérer des garde-fous : il les soumet à une vérification formelle avant leur mise en œuvre, ce qui distingue le service d'un simple framework de prompts système. Ensuite, en appliquant les règles <em>hors</em> de l'agent, AWS évite que l'agent puisse outrepasser ses propres contraintes — un problème récurrent lorsque la logique de contrôle vit dans le même périmètre d'exécution que la logique d'action.</p>
+<p>La préversion est disponible sur la plateforme AWS. Le service s'adresse aux équipes qui déploient des agents IA en production et cherchent à encadrer leur comportement sans devoir tout réécrire à chaque montée de version du modèle sous-jacent. L'approche par documents et traces — plutôt que par règles écrites à la main — laisse entendre que l'outil tente de couvrir des cas d'usage qui échappent aux politiques statiques.</p>
+<p>AWS n'a pas précisé, dans l'annonce, quels types d'agents ou quels frameworks d'orchestration sont pris en charge en premier lieu. La phase de préversion suggère que le périmètre fonctionnel reste ouvert et que les retours des premiers utilisateurs orienteront les itérations futures.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>

@@ -5,9 +5,118 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:46:54 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:02:28 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Désarmer Bolloré  : des cinémas appellent à la mobilisation</title>
+      <link>https://sca64.github.io/news/articles/culture-desarmer-bollore-des-cinemas-appellent-a-la.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-desarmer-bollore-des-cinemas-appellent-a-la</guid>
+      <pubDate>Fri, 04 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Du 4 au 13 décembre 2026, une opération nommée « Désarmer Bolloré » investit les salles de l'Hexagone.</description>
+      <content:encoded><![CDATA[<p>Du 4 au 13 décembre 2026, une opération nommée <a href="https://www.telerama.fr/cinema/desarmer-bollore-des-cinemas-se-mobilisent-contre-l-emprise-de-vincent-bollore-sur-le-secteur-7034171.php">« Désarmer Bolloré »</a> investit les salles de l'Hexagone. Projections, tables rondes et rencontres seront organisées dans toute la France avec un objectif affiché : dénoncer l'influence médiatique et culturelle du milliardaire Vincent Bolloré, propriétaire de CNews.</p>
+<p>L'événement prend une résonance particulière alors que Bolloré devrait bientôt mettre la main sur UGC, l'un des plus grands exploitants de cinémas du pays. C'est cette perspective — celle d'un acteur économique majeur du secteur audiovisuel étendant son emprise jusqu'aux écrans eux-mêmes — qui motive la mobilisation des cinémas participants.</p>
+<p>L'initiative interroge, en filigrane, une question structurelle : celle de la concentration des médias et de ses effets sur la diversité culturelle. En choisissant la forme du cinéma vivant — projections suivies de discussions plutôt que simples communiqués — les organisateurs inscrivent leur démarche dans une tradition de débat public autour du cinéma.</p>
+<p><em>Sources :</em> https://www.telerama.fr/cinema/desarmer-bollore-des-cinemas-se-mobilisent-contre-l-emprise-de-vincent-bollore-sur-le-secteur-7034171.php</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Phony, sur Disney+ : teen série entre Freaks and Geeks et Psychose</title>
+      <link>https://sca64.github.io/news/articles/series-phony-sur-disney-teen-serie-entre-freaks-and-geeks-et.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-phony-sur-disney-teen-serie-entre-freaks-and-geeks-et</guid>
+      <pubDate>Fri, 04 Dec 2026 20:02:00 GMT</pubDate>
+      <description>On ne demande pas souvent à une série pour adolescents de faire tenir Freaks and Geeks , Twin Peaks et Psychose dans un même titre.</description>
+      <content:encoded><![CDATA[<p>On ne demande pas souvent à une série pour adolescents de faire tenir <em>Freaks and Geeks</em>, <em>Twin Peaks</em> et <em>Psychose</em> dans un même titre. Pourtant, c'est exactement le pari de <a href="https://www.telerama.fr/series-tv/phony-sur-disney-une-drole-de-teen-serie-entre-freaks-and-geeks-twin-peaks-et-psychose-0327_cri-7047155.php">Phony, sur Disney+</a>, que Télérama décrit comme « une drôle de teen série ».</p>
+<p>L'histoire tient en une question, posée dès le premier réveil. Sonny se réveille après un accident. À son chevet, une femme. Elle ressemble à sa mère. Et c'est précisément le problème.</p>
+<p>Le téléspectateur, comme Sonny, n'a d'abord aucune prise sur cette ressemblance. Impostrice ? Perception post-traumatique ? La série ne tranche pas aussitôt, et c'est là que le ton se distord : on croit suivre les déambulations timides d'un lycée, façon <em>Freaks and Geeks</em>, puis un détail cloche, un cadrage trop long, et l'on bascule vers une inquiétude qui évoque David Lynch ou Hitchcock. Télérama résume ce déplacement par l'accumulation des trois références — la chronique adolescente, le vertige onirique, la paranoïa — sans qu'aucune ne suffise à enfermer la série dans un genre.</p>
+<p>Le format, lui, est un choix assumé. Huit épisodes courts. Pas de remplissage, pas de saison qui traîne. Télérama parle de épisodes « bien balancés » : chaque épisode apporte sa dose d'information sans épuiser le mystère avant le huitième.</p>
+<p>Pour qui cherche, en cette période d'avalanche de contenus de Noël, une série brève et singulière, <em>Phony</em> coche les cases qui comptent : un hook immédiat, une durée courte, une identité qui ne se laisse pas cataloguer. Pas besoin d'en dire davantage — la dépêche du critique, elle, s'arrête au moment où la question est posée, et c'est déjà assez pour donner envie d'appuyer sur <em>Play</em>.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/series-tv/phony-sur-disney-une-drole-de-teen-serie-entre-freaks-and-geeks-twin-peaks-et-psychose-0327_cri-7047155.php">Télérama Séries — “Phony”, sur Disney+ : une drôle de teen série entre “Freaks and Geeks”, “Twin Peaks” et “Psychose”</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>AWS Greenlight, un service pour vérifier formellement les politiques des agents IA</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-aws-greenlight-un-service-pour-verifier-formellement.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-aws-greenlight-un-service-pour-verifier-formellement</guid>
+      <pubDate>Fri, 04 Dec 2026 20:01:00 GMT</pubDate>
+      <description>AWS a mis en préversion Greenlight, un service dédié à la gouvernance des agents d'intelligence artificielle.</description>
+      <content:encoded><![CDATA[<p>AWS a mis en préversion Greenlight, un service dédié à la gouvernance des agents d'intelligence artificielle. Selon <a href="https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">l'annonce publiée par InfoQ</a>, l'outil propose un flux en trois étapes : la rédaction automatique de règles à partir de documents et de traces d'exécution, leur vérification par raisonnement automatisé, puis l'application des politiques approuvées à l'extérieur même de l'agent.</p>
+<p>L'intérêt de la démarche est double. D'abord, Greenlight ne se contente pas de suggérer des garde-fous : il les soumet à une vérification formelle avant leur mise en œuvre, ce qui distingue le service d'un simple framework de prompts système. Ensuite, en appliquant les règles <em>hors</em> de l'agent, AWS évite que l'agent puisse outrepasser ses propres contraintes — un problème récurrent lorsque la logique de contrôle vit dans le même périmètre d'exécution que la logique d'action.</p>
+<p>La préversion est disponible sur la plateforme AWS. Le service s'adresse aux équipes qui déploient des agents IA en production et cherchent à encadrer leur comportement sans devoir tout réécrire à chaque montée de version du modèle sous-jacent. L'approche par documents et traces — plutôt que par règles écrites à la main — laisse entendre que l'outil tente de couvrir des cas d'usage qui échappent aux politiques statiques.</p>
+<p>AWS n'a pas précisé, dans l'annonce, quels types d'agents ou quels frameworks d'orchestration sont pris en charge en premier lieu. La phase de préversion suggère que le périmètre fonctionnel reste ouvert et que les retours des premiers utilisateurs orienteront les itérations futures.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Uber nettoie un million de lignes de code mort grâce à ses agents IA</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-uber-nettoie-un-million-de-lignes-de-code-mort-grace-a.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-uber-nettoie-un-million-de-lignes-de-code-mort-grace-a</guid>
+      <pubDate>Fri, 04 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Uber a mis en place AutoClean , un système automatisé qui a supprimé plus de 16 000 feature flags obsolètes et plus d'un million de lignes de code à travers ses monorepositories.</description>
+      <content:encoded><![CDATA[<p>Uber a mis en place <strong>AutoClean</strong>, un système automatisé qui a supprimé plus de <a href="https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">16 000 feature flags obsolètes et plus d'un million de lignes de code</a> à travers ses monorepositories. Le volume donne une idée de la dette accumulée dans un environnement où des milliers de drapeaux de fonctionnalités, activés puis oubliés, finissent par scléroser la base de code.</p>
+<p>Ce qui distingue AutoClean d'un simple script de nettoyage, c'est son pipeline en plusieurs étapes, chacune reposant sur un outil différent :</p>
+<ul>
+<li>Des <em>agents IA</em> identifient et proposent les suppressions.</li>
+<li><em>PolyglotPiranha</em> applique les transformations structurelles à travers les différents langages présents dans le monorepo.</li>
+<li>Une étape de <em>réparation CI</em> corrige les pipelines cassés par les retraits.</li>
+<li><em>CodeCourt</em> valide indépendamment les modifications avant qu'elles n'atteignent les équipes propriétaires du code.</li>
+</ul>
+<p>Cette dernière étape mérite qu'on s'y arrête : la vérification est séparée de la génération. Les agents ne sont pas juges et parties. CodeCourt opère en aval, comme un contrôle externe, ce qui limite le risque qu'un agent IA supprime silencieusement du code encore utilisé.</p>
+<p>Le résultat — un million de lignes retirées — est un chiffre que peu d'organisations atteignent par la seule volonté humaine, tant la tâche est mécanique et peu valorisante. Le confier à un pipeline automatisé, avec une validation indépendante, relève d'un arbitrage pragmatique entre vitesse de nettoyage et confiance dans le résultat.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Béthanie à Ciboure : une page se tourne, pas la vocation d'accueil</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-bethanie-a-ciboure-une-page-se-tourne-pas-la-vocation.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-bethanie-a-ciboure-une-page-se-tourne-pas-la-vocation</guid>
+      <pubDate>Fri, 04 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Installés à Béthanie à Ciboure depuis la fin du XIXe siècle, les Frères de Ploërmel ont cédé la propriété à la Ville de Ciboure.</description>
+      <content:encoded><![CDATA[<p>Installés à Béthanie à Ciboure depuis la fin du XIXe siècle, les Frères de Ploërmel ont cédé la propriété à la Ville de Ciboure. Le lieu, connu pour son rôle d'aide et d'accueil, change de main mais conserve, dans sa réaffectation, cette même vocation.</p>
+<p>Ce que deviendra le site : 61 logements sociaux et un équipement de répit destiné aux aidants de personnes dépendantes. La Ville de Ciboure reprend ainsi le flambeau de l'accueil, sous une forme différente.</p>
+<p>Il y a l'histoire institutionnelle, et puis il y a les personnes. Les familles de réfugiées présentes sur les lieux cherchent aujourd'hui un point de chute. Le transfert de propriété ne règle pas, en soi, la question de leur hébergement. Le mot « fini » du titre d'<a href="https://www.ici.fr/emissions/l-info-d-ici-au-pays-basque/photos-bethanie-a-ciboure-c-est-fini-pas-sa-vocation-d-aide-et-d-accueil-6412355?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque</a> dit la fermeture d'un établissement, pas l'arrêt d'un besoin.</p>
+<p>C'est le double mouvement de cette cession : un lieu qui se ferme, une mission qui se redéploie dans un programme immobilier et un équipement de répit. Reste à voir comment les familles affectées par ce changement trouveront à se loger dans un territoire où le logement est déjà tendu.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/emissions/l-info-d-ici-au-pays-basque/photos-bethanie-a-ciboure-c-est-fini-pas-sa-vocation-d-aide-et-d-accueil-6412355?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — PHOTOS - Béthanie à Ciboure, c'est fini, mais pas sa vocation d'aide et d'accueil</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Le bitcoin vacille, le chiffrement face à l'IA au cœur de l'alerte</title>
+      <link>https://sca64.github.io/news/articles/techno-le-bitcoin-vacille-le-chiffrement-face-a-l-ia-au-c-ur.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-le-bitcoin-vacille-le-chiffrement-face-a-l-ia-au-c-ur</guid>
+      <pubDate>Fri, 04 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Une nuit de messages, une alerte de la NSA, et 200 milliards de dollars envolés en 24 heures : le bitcoin a perdu jusqu'à 14 % de sa valeur, propulsant sur le devant de la scène une question que peu posaient.</description>
+      <content:encoded><![CDATA[<p>Une nuit de messages, une alerte de la NSA, et <a href="https://www.lesnumeriques.com/societe-numerique/le-bitcoin-s-effondre-200-milliards-envoles-en-24-heures-son-chiffrement-vacille-face-a-l-ia-n269216.html">200 milliards de dollars envolés en 24 heures</a> : le bitcoin a perdu jusqu'à 14 % de sa valeur, propulsant sur le devant de la scène une question que peu posaient. Le cadenas du navigateur, l'accès à la banque en ligne, les messages privés : tout repose sur des énigmes mathématiques que l'intelligence artificielle commence à ébranler, selon la dépêche qui décrit le séisme.</p>
+<p>L'alerte ne surgit pas de nulle part. <a href="https://korben.info/chiffrement-post-quantique-nsa-ia-ml-kem.html?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=flux-principal">Le 2 décembre, la NSA, la CISA et neuf géants de la tech ont appelé à accélérer vers le chiffrement post-quantique</a>, tout en précisant qu'il n'existe pas de menace immédiate. Le texte de Korben mentionne notamment les travaux d'Anthropic et la vérification de l'échange de clés hybride sur les serveurs SSH et HTTPS. Deux signaux qui, lus côte à côte, suffisent à faire basculer un marché entier en quelques heures.</p>
+<p>Ce que ces deux dépêches racontent ensemble, c'est un décalage de temporalité. D'un côté, les autorités disent : la menace n'est pas là, préparez-vous. De l'autre, le marché entend : la menace est là, vendez. La frontière entre la « menace réelle » et la « panique » — expression reprise mot pour mot par Les Numériques — reste floue. Le chiffre de 14 % de chute n'indique pas si le chiffrement a été percé, seulement que l'idée qu'il <em>pourrait</em> l'être suffit à faire fuir la valeur.</p>
+<p>Reste la question pratique posée par le tutoriel de Korben : les serveurs SSH et HTTPS sont-ils déjà prêts à négocier une clé hybride ? Vérifier n'a jamais coûté aussi peu cher, et attendre le prochain effondrement pour s'en préoccuper semble, à la lecture de ces deux textes, une stratégie fragile.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/societe-numerique/le-bitcoin-s-effondre-200-milliards-envoles-en-24-heures-son-chiffrement-vacille-face-a-l-ia-n269216.html">Les Numériques — Le bitcoin s'effondre : 200 milliards envolés en 24 heures, son chiffrement vacille face à l'IA</a></li>
+<li><a href="https://korben.info/chiffrement-post-quantique-nsa-ia-ml-kem.html?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=flux-principal">Korben — La NSA pousse le post-quantique, c'est le moment de vérifier vos serveurs</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Le banquet du Canon français se heurte aux identités régionales</title>
+      <link>https://sca64.github.io/news/articles/national-le-banquet-du-canon-francais-se-heurte-aux-identites.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-le-banquet-du-canon-francais-se-heurte-aux-identites</guid>
+      <pubDate>Fri, 04 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Perturbé à Biarritz, contesté à Vannes : les banquets organisés par le Canon français sur le Pays basque et en Bretagne ont déclenché des remous dans des territoires où l'on n'accueille pas d'un très bon œil les fêtes vantant « l'art de vivre et la gastronomie à la française ».</description>
+      <content:encoded><![CDATA[<p>Perturbé à Biarritz, contesté à Vannes : les banquets organisés par le <a href="https://www.lemonde.fr/politique/article/2026/12/04/au-pays-basque-et-en-bretagne-le-canon-francais-se-heurte-aux-regionalismes-assumes_6818298_823448.html">Canon français</a> sur le Pays basque et en Bretagne ont déclenché des remous dans des territoires où l'on n'accueille pas d'un très bon œil les fêtes vantant « l'art de vivre et la gastronomie à la française ».</p>
+<p>L'entreprise, qui appartient à la galaxie du milliardaire réactionnaire Pierre-Edouard Stérin, est décrite dans ces territoires comme un « cheval de Troie de l'extrême droite ». Une qualification qui n'a rien d'anodin dans des régions à fortes identités régionales, historiquement rétives à l'extrême droite.</p>
+<p>Le malaise est double : il touche à la fois la promotion d'un modèle culturel centralisé — « français » d'abord, régional ensuite, quand il est mentionné — et l'identité politique de l'organisateur. Le banquet, censé rassembler autour d'un repas, devient alors un espace de confrontation où les habitants disent ce qu'ils ne veulent pas voir s'installer chez eux.</p>
+<p>Le Canon français a-t-il simplement mal calibré son discours pour ces terres, ou y a-t-il là une stratégie assumée ? La dépêche du <em>Monde</em> n'y répond pas. Elle constate : de Biarritz à Vannes, la réception est froide.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/politique/article/2026/12/04/au-pays-basque-et-en-bretagne-le-canon-francais-se-heurte-aux-regionalismes-assumes_6818298_823448.html">Le Monde — Le Canon français se heurte aux régionalismes assumés en organisant ses banquets au Pays basque et en Bretagne</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>NVIDIA envoie l'IA en orbite avec SpaceX et le projet Kyber Galaxy</title>
       <link>https://sca64.github.io/news/articles/dev-ia-nvidia-envoie-l-ia-en-orbite-avec-spacex-et-le-projet.html</link>
