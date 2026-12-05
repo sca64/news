@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google publie ABFS, son service de build pour les monorepos géants — News</title>
+<meta name="description" content="Google a publié sur GitHub ABFS , un service dont le nom complet, Another Build File Service, assume une certaine modestie bureaucratique.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>Google publie ABFS, son service de build pour les monorepos géants</h1>
+<time datetime="2026-12-05T20:01:00.000Z">5 décembre 2026</time>
+<p>Google a publié sur GitHub <a href="https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">ABFS</a>, un service dont le nom complet, Another Build File Service, assume une certaine modestie bureaucratique. L'outil vise un problème bien connu des équipes travaillant sur des dépôts Git de très grande taille : les temps de checkout et de compilation qui s'allongent à mesure que le monorepo gonfle.</p>
+<p>Le contexte d'origine de l'outil est révélateur de l'échelle concernée. ABFS a été développé en interne pour accélérer les builds d'Android — un projet dont la taille défie les infrastructures de développement classiques. Le service agit comme une couche intermédiaire qui réduit ces temps morts pour les développeurs, sans imposer de migration complète de l'outillage existant.</p>
+<p>Un point intéressant pour les équipes en dehors de l'écosystème Android : Google indique étendre ABFS pour qu'il fonctionne avec Bazel, le système de build open source qu'elle maintient déjà, ainsi qu'avec Chromium. Autrement dit, un développeur travaillant sur le navigateur open source pourrait, à terme, bénéficier d'une infrastructure pensée initialement pour le système d'exploitation mobile. La publication sur GitHub signifie que le code est inspectable et que des contributeurs externes peuvent s'y intéresser, même si la trajectoire de support reste, comme pour beaucoup d'outils Google open sourcés, une question à surveiller.</p>
+<p>Pourquoi cela compte au-delà du cercle des ingénieurs Google ? Parce que la friction dans les grands dépôts Git est un frein à la collaboration interne comme externe. Réduire un checkout de plusieurs minutes à quelques secondes, c'est changer le rythme quotidien de milliers de personnes qui compilent, testent et itèrent. ABFS ne prétend pas révolutionner Git, il s'attaque à ses limites pratiques dans un régime de contrainte que peu d'entreprises atteignent, mais dont les principes pourraient, à terme, irriguer l'outillage plus largement.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Google Open-Sources ABFS to Accelerate Development in Large Git Repositories</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>
