@@ -5,9 +5,97 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 20:02:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:47:37 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>L'IA a-t-elle redécouvert une attaque ECC connue de la NSA ?</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-l-ia-a-t-elle-redecouvert-une-attaque-ecc-connue-de-la.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-l-ia-a-t-elle-redecouvert-une-attaque-ecc-connue-de-la</guid>
+      <pubDate>Sat, 05 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Une question circule sur Hacker News et a suscité 832 points et 583 commentaires : celle de savoir si un modèle d'IA a redécouvert une attaque cryptographique sur les courbes elliptiques que la NSA connaissait depuis 2015 .</description>
+      <content:encoded><![CDATA[<p>Une question circule sur Hacker News et a suscité 832 points et 583 commentaires : celle de savoir si un modèle d'IA a <a href="https://an.dywa.ng/ecc.html">redécouvert une attaque cryptographique sur les courbes elliptiques que la NSA connaissait depuis 2015</a>. Le titre lui-même est formulé comme une interrogation — l'article ne tranche pas, et il faut le prendre tel quel.</p>
+<p>Le sujet résonne avec une autre dépêche du même jour, qui rapporte qu'un proche du dossier a entendu dire que la NSA pousse à une transition vers la <a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html">cryptographie post-quantique</a>. Bruce Schneier y fait état d'une information qu'il dit tenir d'une source fiable, sans plus de détail dans le titre tronqué que lui donne Hacker News.</p>
+<p>En pratique, le passage aux courbes de plus grande taille n'est pas qu'une affaire de laboratoire. Un guide technique publié la même journée explique <a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">comment trouver et migrer ses clés SSH et PGP vers P-256, ED25519 et Curve25519</a>.</p>
+<p>L'onde de choc ne s'arrête pas aux développeurs. Le Bitcoin est tombé à 50 861 dollars, son plus bas niveau depuis plus de deux ans, sur fond de craintes que l'IA ne menace la cryptomonnaie elle-même, « après une alerte des entreprises technologiques sur le chiffrement », selon un article relayé par Developpez.</p>
+<p>Rien dans les dépêches ne confirme la véracité du lien entre l'IA et l'attaque NSA. Le point central reste la question, posée, pas résolue. Et l'invitation implicite, elle, est claire : vérifier ses clés avant d'attendre qu'un modèle vous dise lesquelles sont fragiles.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://an.dywa.ng/ecc.html">Hacker News (100 points et plus) — Did AI rediscover a cryptographic attack NSA had known since 2015?</a></li>
+<li><a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html">Hacker News (100 points et plus) — I just heard from a reliable source that ECC P</a></li>
+<li><a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">Hacker News (100 points et plus) — How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519</a></li>
+<li><a href="https://crypto.developpez.com/actu/389767/Le-Bitcoin-s-effondre-sur-fond-de-craintes-que-l-IA-ne-mette-fin-a-la-cryptomonnaie-tombant-a-son-plus-bas-niveau-depuis-deux-ans-apres-une-alerte-des-entreprises-technologiques-sur-le-chiffrement/">Developpez — Le Bitcoin s'effondre sur fond de craintes que l'IA ne mette fin à la cryptomonnaie, tombant à son plus bas niveau depuis deux ans, après une alerte des entreprises technologiques sur le chiffrement</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B : un modèle d'IA ouvert qui tourne sur un PC de bureau</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-qwen4-35b-a3b-un-modele-d-ia-ouvert-qui-tourne-sur-un.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-qwen4-35b-a3b-un-modele-d-ia-ouvert-qui-tourne-sur-un</guid>
+      <pubDate>Sat, 05 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Alibaba a lancé Qwen4-35B-A3B , un modèle de langage à poids ouvert qui se distingue par son architecture « mixture-of-experts » : 35 milliards de paramètres au total, dont seulement 3 milliards sont activés par token généré.</description>
+      <content:encoded><![CDATA[<p>Alibaba a lancé <a href="https://intelligence-artificielle.developpez.com/actu/389793/Le-modele-d-IA-a-poids-ouvert-Alibaba-Qwen4-35B-A3B-est-disponible-et-peut-etre-execute-localement-sur-un-PC-avec-seulement-18-Go-de-RAM-grace-a-une-technique-de-stockage-des-parametres-sur-SSD/">Qwen4-35B-A3B</a>, un modèle de langage à poids ouvert qui se distingue par son architecture « mixture-of-experts » : 35 milliards de paramètres au total, dont seulement 3 milliards sont activés par token généré. L'intérêt pratique est immédiat : le modèle peut être exécuté localement sur un PC doté de 18 Go de RAM, grâce à une technique de stockage des paramètres sur SSD qui évite de tout charger en mémoire vive.</p>
+<p>Cette approche interroge les frontières du déploiement local des grands modèles. L'idée d'un MoE — activer une fraction des paramètres à chaque inférence — n'est pas nouvelle, mais la promesse ici est concrète : un poste de bureau standard, sans GPU dédié mentionné, devient une cible d'exécution. Le stockage sur SSD, autrefois perçu comme un compromis de latence inacceptable, semble désormais faire l'affaire pour certains usages.</p>
+<p>À noter que le décompte des paramètres n'est pas unanime : Hugging Face évalue le nombre de paramètres de Qwen4-35B-A3B à 57 milliards, contre les 35 milliards avancés par Alibaba. Un écart qui rappelle qu'entre les paramètres dits « actifs », les poids dormants des experts non sélectionnés et les éventuelles répliques internes, la frontière entre « taille du modèle » et « mémoire réellement mobilisée » reste mouvante.</p>
+<p>Pour les développeurs qui cherchent à intégrer un LLM dans une application desktop ou un agent local sans dépendre d'une API distante, la disponibilité en poids ouverts est l'ingrédient décisif : elle autorise le fine-tuning, l'audit, et surtout l'exécution hors ligne. Reste à savoir quels benchmarks réels accompagnent ce lancement et à quel prix en débit par token — questions que la dépêche ne tranche pas, mais qui détermineront si Qwen4-35B-A3B s'installe durablement dans les boîtiers, ou rejoint la longue liste des promesses de localisme qui se brisent sur la réalité du matériel.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/389793/Le-modele-d-IA-a-poids-ouvert-Alibaba-Qwen4-35B-A3B-est-disponible-et-peut-etre-execute-localement-sur-un-PC-avec-seulement-18-Go-de-RAM-grace-a-une-technique-de-stockage-des-parametres-sur-SSD/">Developpez — Le modèle d'IA à poids ouvert Alibaba Qwen4-35B-A3B est disponible et peut être exécuté localement sur un PC avec seulement 18 Go de RAM, grâce à une technique de stockage des paramètres sur SSD</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Free entraînera ses IA avec vos données, sauf refus</title>
+      <link>https://sca64.github.io/news/articles/techno-free-entrainera-ses-ia-avec-vos-donnees-sauf-refus.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-free-entrainera-ses-ia-avec-vos-donnees-sauf-refus</guid>
+      <pubDate>Sat, 05 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Free a annoncé par mail à ses abonnés une mise à jour de la politique de confidentialité qui encadre l'utilisation de leurs données personnelles.</description>
+      <content:encoded><![CDATA[<p>Free a annoncé par mail à ses abonnés une mise à jour de la politique de confidentialité qui encadre l'utilisation de leurs données personnelles. L'opérateur invoque l'intérêt légitime pour justifier l'entraînement de ses intelligences artificielles et mentionne que ces données puissent être accédées par des partenaires ou prestataires de services tiers. Concrètement, le FAI s'autorise désormais à nourrir ses propres IA avec les données de ses clients Freebox et mobile, sans leur demander la permission.</p>
+<p>Le point le plus agaçant pour l'abonné tient à la procédure d'opposition. Pour s'y soustraire, aucun interrupteur n'est disponible dans l'espace abonné. Il faut dénicher le bon formulaire, ce qui ajoute une friction peu élégante pour un droit qui se veut fondamental.</p>
+<ul>
+<li><strong>Ce qui change :</strong> les données Freebox et mobile peuvent alimenter l'entraînement des modèles d'IA de l'opérateur.</li>
+<li><strong>Sur quelle base :</strong> l'« intérêt légitime », et non un consentement explicite.</li>
+<li><strong>Tiers concernés :</strong> l'opérateur mentionne des partenaires ou prestataires susceptibles d'accéder à ces données.</li>
+<li><strong>Pour refuser :</strong> un formulaire dédié, pas de bouton en ligne dans l'espace client.</li>
+</ul>
+<p>Cette évolution intervient dans un contexte où d'autres acteurs du numérique ajustent leurs pratiques. <a href="https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/">Free met ainsi à jour ses conditions relatives à l'entraînement d'IA</a>, tandis que les abonnés peuvent <a href="https://www.lesnumeriques.com/intelligence-artificielle/free-va-entrainer-son-ia-avec-vos-donnees-freebox-et-mobile-voici-comment-dire-non-n269207.html">dénicher le formulaire pour dire non</a>.</p>
+<p>L'absence de consentement préalable, compensée par un mécanisme de retrait volontaire peu visible, illustre une tendance lourde : les opérateurs télécoms revendiquent un accès large aux données de leurs clients, tout en laissant à l'individu la charge de prouver qu'il ne souhaite pas y figurer.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/272314/donnees-personnelles-free-met-a-jour-ses-conditions-relatives-a-lentrainement-dia/">Next — Données personnelles : Free met à jour ses conditions relatives à l’entraînement d’IA</a></li>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/free-va-entrainer-son-ia-avec-vos-donnees-freebox-et-mobile-voici-comment-dire-non-n269207.html">Les Numériques — Free va entraîner son IA avec vos données Freebox et mobile : voici comment dire non</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hommage aux victimes de Trappes : tensions politiques aux Invalides</title>
+      <link>https://sca64.github.io/news/articles/national-hommage-aux-victimes-de-trappes-tensions-politiques.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-hommage-aux-victimes-de-trappes-tensions-politiques</guid>
+      <pubDate>Sat, 05 Dec 2026 05:45:00 GMT</pubDate>
+      <description>L' hommage national rendu vendredi aux Invalides aux victimes de l'attentat raciste du 23 octobre à Trappes et La Verrière, dans les Yvelines, a réuni familles et responsables politiques autour d'un message : « regarder en face le racisme qui tue ».</description>
+      <content:encoded><![CDATA[<p>L'<a href="https://www.lefigaro.fr/actualite-france/attentat-de-trappes-apres-les-divisions-un-hommage-national-aux-invalides-pour-regarder-en-face-le-racisme-qui-tue-20261204">hommage national</a> rendu vendredi aux Invalides aux victimes de l'attentat raciste du 23 octobre à Trappes et La Verrière, dans les Yvelines, a réuni familles et responsables politiques autour d'un message : « regarder en face le racisme qui tue ». L'attaque avait fait un mort et sept blessés. Sébastien Lecornu a décoré les victimes. La famille de Pengo Bossio Wangi, tué ce jour-là, a ensuite organisé une marche entre République et Bastille à Paris.</p>
+<p>La cérémonie s'est tenue sur fond de divisions autour de la présence du Rassemblement national. Ali Rabeh, le maire de Trappes, a écarté le parti de l'hommage : les victimes « <a href="https://www.lefigaro.fr/politique/attentat-raciste-a-trappes-on-n-invite-pas-les-bourreaux-a-l-hommage-national-s-indigne-ali-rabeh-20261204">ont exprimé la volonté que le RN soit absent</a> », a-t-il expliqué, avant de lancer : « On n'invite pas les bourreaux. » <a href="https://tvmag.lefigaro.fr/programme-tv/actu-tele/attentat-de-trappes-cnews-porte-plainte-apres-les-propos-diffamatoires-d-ali-rabeh-lors-de-l-hommage-20261204">CNews a déposé plainte</a> après que le maire eut qualifié la chaîne de « complices du terroriste ».</p>
+<p>L'absence d'Emmanuel Macron a, elle aussi, alimenté les critiques. Gérard Lanvin, invité sur le plateau de France 5, a réagi en des termes directs : « Il me choque. » L'acteur a interrogé l'hypothèse d'un « manque de moments de concorde de notre société », sans toutefois en imputer la responsabilité au seul président.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lefigaro.fr/actualite-france/attentat-de-trappes-apres-les-divisions-un-hommage-national-aux-invalides-pour-regarder-en-face-le-racisme-qui-tue-20261204">Le Figaro — Attentat de Trappes : après les divisions, un hommage national aux Invalides pour «regarder en face le racisme qui tue»</a></li>
+<li><a href="https://www.lefigaro.fr/politique/attentat-raciste-a-trappes-on-n-invite-pas-les-bourreaux-a-l-hommage-national-s-indigne-ali-rabeh-20261204">Le Figaro — Attentat raciste à Trappes : «On n’invite pas les bourreaux» à l’hommage national, s’indigne Ali Rabeh</a></li>
+<li><a href="https://tvmag.lefigaro.fr/programme-tv/actu-tele/attentat-de-trappes-cnews-porte-plainte-apres-les-propos-diffamatoires-d-ali-rabeh-lors-de-l-hommage-20261204">Le Figaro — Attentat de Trappes : CNews porte plainte après les propos «diffamatoires» d’Ali Rabeh lors de l’hommage</a></li>
+<li><a href="https://tvmag.lefigaro.fr/programme-tv/actu-tele/il-me-choque-gerard-lanvin-reagit-dans-c-a-vous-a-l-absence-d-emmanuel-macron-a-l-hommage-aux-victimes-de-trappes-20261204">Le Figaro — «Il me choque» : Gérard Lanvin réagit dans «C à vous» à l’absence d’Emmanuel Macron à l’hommage aux victimes de Trappes</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Un journal fondé en 1887 revient dans les kiosques d'Agde</title>
+      <link>https://sca64.github.io/news/articles/occitanie-un-journal-fonde-en-1887-revient-dans-les-kiosques-d.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-un-journal-fonde-en-1887-revient-dans-les-kiosques-d</guid>
+      <pubDate>Sat, 05 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Après six années d'absence, L'Agathois est de retour dans les kiosques.</description>
+      <content:encoded><![CDATA[<p>Après six années d'absence, <em>L'Agathois</em> est de retour dans les kiosques. L'hebdomadaire, fondé en 1887, a fait sa réapparition jeudi 3 décembre à Agde, dans l'Hérault. Sa disparition remontait à septembre 2020, conséquence de difficultés économiques.</p>
+<p>Pour les habitants, le retour est loin d'être anecdotique. « Les gens étaient très attachés », confie l'équipe du titre, qui retrouve une place dans le paysage local après une longue éclipse. L'Agathois se présente comme un journal emblématique de la vie locale, et sa direction entend renouer avec ses lecteurs tout en préservant son indépendance.</p>
+<p>Six ans, c'est le temps qu'il a fallu pour que la parution reprenne. Une durée pendant laquelle les habitants d'Agde et des environs ont dû se passer de ce rendez-vous hebdomadaire avec l'actualité de leur territoire. Le titre revient avec une ambition affichée : celle de retrouver son ancrage et ses lecteurs, dans un contexte où la presse locale continue de se battre pour sa survie.</p>
+<p><a href="https://france3-regions.franceinfo.fr/occitanie/herault/agde/les-gens-etaient-tres-attaches-apres-six-ans-d-absence-ce-journal-historique-retrouve-les-kiosques-et-ses-lecteurs-3460721.html">Les gens étaient très attachés : après six ans d'absence, ce journal historique retrouve les kiosques et ses lecteurs</a></p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/herault/agde/les-gens-etaient-tres-attaches-apres-six-ans-d-absence-ce-journal-historique-retrouve-les-kiosques-et-ses-lecteurs-3460721.html">France 3 Occitanie — "Les gens étaient très attachés" : après six ans d'absence, ce journal historique retrouve les kiosques et ses lecteurs</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Désarmer Bolloré  : des cinémas appellent à la mobilisation</title>
       <link>https://sca64.github.io/news/articles/culture-desarmer-bollore-des-cinemas-appellent-a-la.html</link>

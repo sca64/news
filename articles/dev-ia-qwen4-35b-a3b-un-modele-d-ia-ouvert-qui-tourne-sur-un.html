@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qwen4-35B-A3B : un modèle d'IA ouvert qui tourne sur un PC de bureau — News</title>
+<meta name="description" content="Alibaba a lancé Qwen4-35B-A3B , un modèle de langage à poids ouvert qui se distingue par son architecture « mixture-of-experts » : 35 milliards de paramètres au total, dont seulement 3 milliards sont activés par token généré.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>Qwen4-35B-A3B : un modèle d'IA ouvert qui tourne sur un PC de bureau</h1>
+<time datetime="2026-12-05T05:46:00.000Z">5 décembre 2026</time>
+<p>Alibaba a lancé <a href="https://intelligence-artificielle.developpez.com/actu/389793/Le-modele-d-IA-a-poids-ouvert-Alibaba-Qwen4-35B-A3B-est-disponible-et-peut-etre-execute-localement-sur-un-PC-avec-seulement-18-Go-de-RAM-grace-a-une-technique-de-stockage-des-parametres-sur-SSD/">Qwen4-35B-A3B</a>, un modèle de langage à poids ouvert qui se distingue par son architecture « mixture-of-experts » : 35 milliards de paramètres au total, dont seulement 3 milliards sont activés par token généré. L'intérêt pratique est immédiat : le modèle peut être exécuté localement sur un PC doté de 18 Go de RAM, grâce à une technique de stockage des paramètres sur SSD qui évite de tout charger en mémoire vive.</p>
+<p>Cette approche interroge les frontières du déploiement local des grands modèles. L'idée d'un MoE — activer une fraction des paramètres à chaque inférence — n'est pas nouvelle, mais la promesse ici est concrète : un poste de bureau standard, sans GPU dédié mentionné, devient une cible d'exécution. Le stockage sur SSD, autrefois perçu comme un compromis de latence inacceptable, semble désormais faire l'affaire pour certains usages.</p>
+<p>À noter que le décompte des paramètres n'est pas unanime : Hugging Face évalue le nombre de paramètres de Qwen4-35B-A3B à 57 milliards, contre les 35 milliards avancés par Alibaba. Un écart qui rappelle qu'entre les paramètres dits « actifs », les poids dormants des experts non sélectionnés et les éventuelles répliques internes, la frontière entre « taille du modèle » et « mémoire réellement mobilisée » reste mouvante.</p>
+<p>Pour les développeurs qui cherchent à intégrer un LLM dans une application desktop ou un agent local sans dépendre d'une API distante, la disponibilité en poids ouverts est l'ingrédient décisif : elle autorise le fine-tuning, l'audit, et surtout l'exécution hors ligne. Reste à savoir quels benchmarks réels accompagnent ce lancement et à quel prix en débit par token — questions que la dépêche ne tranche pas, mais qui détermineront si Qwen4-35B-A3B s'installe durablement dans les boîtiers, ou rejoint la longue liste des promesses de localisme qui se brisent sur la réalité du matériel.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/389793/Le-modele-d-IA-a-poids-ouvert-Alibaba-Qwen4-35B-A3B-est-disponible-et-peut-etre-execute-localement-sur-un-PC-avec-seulement-18-Go-de-RAM-grace-a-une-technique-de-stockage-des-parametres-sur-SSD/">Developpez — Le modèle d'IA à poids ouvert Alibaba Qwen4-35B-A3B est disponible et peut être exécuté localement sur un PC avec seulement 18 Go de RAM, grâce à une technique de stockage des paramètres sur SSD</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>
