@@ -5,9 +5,55 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:04:21 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:49:20 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Logements sociaux : 757 communes ne respectent pas la loi SRU</title>
+      <link>https://sca64.github.io/news/articles/national-logements-sociaux-757-communes-ne-respectent-pas-la.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-logements-sociaux-757-communes-ne-respectent-pas-la</guid>
+      <pubDate>Mon, 07 Dec 2026 05:46:00 GMT</pubDate>
+      <description>757 communes françaises ne respectent pas la loi SRU.</description>
+      <content:encoded><![CDATA[<p>757 communes françaises ne respectent pas la loi SRU. C'est le principal enseignement du bilan de la loi Solidarité et renouvellement urbain que publie la Fondation pour le logement, ex-Fondation Abbé Pierre, pour <a href="https://www.lemonde.fr/societe/article/2026/12/07/creation-de-logements-sociaux-757-communes-ne-respectent-pas-la-loi-sru_6819071_3224.html">les années 2023 à 2025</a>.</p>
+<p>Le dispositif vise la création de logements sociaux. Les communes concernées doivent atteindre un taux de 20 à 25 %. Celles qui n'atteignaient pas cet objectif devaient, sur la période considérée, rattraper un tiers de leur retard.</p>
+<p>C'est cette obligation de rattrapage qui n'a pas été honorée partout. Selon <em>Le Monde</em>, il s'agit d'« un effort qu'elles sont loin d'avoir toutes réussi à accomplir ». Le bilan porte ainsi sur trois années, de 2023 à 2025, et dresse l'état des lieux de la création de logements sociaux dans le pays.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/societe/article/2026/12/07/creation-de-logements-sociaux-757-communes-ne-respectent-pas-la-loi-sru_6819071_3224.html">Le Monde — Création de logements sociaux : 757 communes ne respectent pas la loi SRU</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dans l'Aude, une CUMA investit 170 000 euros dans le soja local</title>
+      <link>https://sca64.github.io/news/articles/occitanie-dans-l-aude-une-cuma-investit-170-000-euros-dans-le.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-dans-l-aude-une-cuma-investit-170-000-euros-dans-le</guid>
+      <pubDate>Mon, 07 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Des agriculteurs du département de l'Aude se sont réunis en coopérative d'utilisation de matériel agricole — une CUMA — pour acheter une machine à 170 000 euros, un investissement collectif présenté par France 3 Occitanie comme une « protéine produite chez nous à moindre coût ».</description>
+      <content:encoded><![CDATA[<p>Des agriculteurs du département de l'Aude se sont réunis en coopérative d'utilisation de matériel agricole — une CUMA — pour acheter une machine à 170 000 euros, un investissement collectif présenté par <a href="https://france3-regions.franceinfo.fr/occitanie/aude/castelnaudary/une-proteine-produite-chez-nous-a-moindre-cout-un-toaster-a-170-000-euros-cet-investissement-collectif-permet-aux-agriculteurs-de-nourrir-leurs-betes-avec-du-soja-local-3459521.html">France 3 Occitanie</a> comme une « protéine produite chez nous à moindre coût ».</p>
+<p>La machine sert à chauffer du soja. Le problème qu'elle résout est celui de la digestibilité : le soja est une légumineuse produite localement, mais elle reste indigeste pour le bétail lorsqu'elle est crue. En la chauffant, les exploitants espèrent disposer d'une aliment plus utilisable pour leurs animaux.</p>
+<p>L'enjeu est double, selon la dépêche : nourrir le bétail avec des protéines d'origine locale, et à un coût moindre. D'où la solution choisie par ces agriculteurs, celle de la mutualisation : plutôt que de s'équiper séparément, ils ont préféré mettre l'acquisition à 170 000 euros en commun, au travers de leur CUMA.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/aude/castelnaudary/une-proteine-produite-chez-nous-a-moindre-cout-un-toaster-a-170-000-euros-cet-investissement-collectif-permet-aux-agriculteurs-de-nourrir-leurs-betes-avec-du-soja-local-3459521.html">France 3 Occitanie — "Une protéine produite chez nous à moindre coût" : un toaster à 170 000 euros, cet investissement collectif permet aux agriculteurs de nourrir leurs bêtes avec du soja local</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Un pilote open source veut libérer les cartes graphiques Nvidia</title>
+      <link>https://sca64.github.io/news/articles/techno-un-pilote-open-source-veut-liberer-les-cartes.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-un-pilote-open-source-veut-liberer-les-cartes</guid>
+      <pubDate>Mon, 07 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Les développeurs de nvdriver préparent une version Windows de leur pilote open source destiné aux cartes graphiques Nvidia.</description>
+      <content:encoded><![CDATA[<p>Les développeurs de nvdriver préparent une version Windows de leur pilote open source destiné aux cartes graphiques Nvidia. L'annonce est reprise par <a href="https://www.lesnumeriques.com/ordinateur-de-bureau/un-nouveau-pilote-gratuit-pour-windows-veut-liberer-le-potentiel-des-cartes-graphiques-nvidia-en-supprimant-certaines-restrictions-logicielles-n269282.html">Les Numériques</a>.</p>
+<p>Deux objectifs sont avancés pour ce futur pilote :</p>
+<ul>
+<li>proposer une alternative gratuite pour jouer sur PC ;</li>
+<li>et surtout, faire sauter certaines restrictions imposées par Nvidia via ses logiciels.</li>
+</ul>
+<p>C'est ce second point qui donne son intérêt à l'initiative : l'idée n'est pas seulement d'offrir un pilote libre, mais de retirer des limites que le constructeur intégré à son propres outils. Rien d'autre n'est dit pour l'instant sur l'avancement du projet ni sur les cartes concernées.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/ordinateur-de-bureau/un-nouveau-pilote-gratuit-pour-windows-veut-liberer-le-potentiel-des-cartes-graphiques-nvidia-en-supprimant-certaines-restrictions-logicielles-n269282.html">Les Numériques — Un nouveau pilote gratuit pour Windows veut libérer le potentiel des cartes graphiques Nvidia en supprimant certaines restrictions logicielles</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Netflix, Mrs Bennet : comment donner le beau rôle sans dénaturer</title>
       <link>https://sca64.github.io/news/articles/series-netflix-mrs-bennet-comment-donner-le-beau-role-sans.html</link>
