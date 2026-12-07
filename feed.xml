@@ -5,9 +5,132 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:49:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 20:03:28 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Golden Globes :  L’Odyssée  mène les nominations</title>
+      <link>https://sca64.github.io/news/articles/culture-golden-globes-l-odyssee-mene-les-nominations.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-golden-globes-l-odyssee-mene-les-nominations</guid>
+      <pubDate>Mon, 07 Dec 2026 20:03:00 GMT</pubDate>
+      <description>C’est le film le plus suivi de cette annonce : l’adaptation du poème d’Homère par Christopher Nolan domine les nominations aux Golden Globes, indique Télérama .</description>
+      <content:encoded><![CDATA[<p>C’est le film le plus suivi de cette annonce : l’adaptation du poème d’Homère par Christopher Nolan domine les nominations aux Golden Globes, indique <a href="https://www.telerama.fr/cinema/golden-globes-2027-l-odyssee-domine-les-nominations-7034222.php">Télérama</a>. « L’Odyssée » est nommé à neuf reprises pour la 84ᵉ cérémonie des Golden Globes.</p>
+<p>Neuf nominations pour une seule œuvre, cela place le film de Christopher Nolan au centre d’une cérémonie où tout peut basculer d’un vote à l’autre. Rien d’autre n’est avancé dans l’annonce : pas de détail sur les catégories concernées, pas de liste des concurrents. Disons donc seulement ceci — le film retenu par l’industrie, à quelques semaines de la remise des prix, est celui que les votants ont le plus désigné.</p>
+<p>Le rendez-vous aura lieu le dimanche 10 janvier à Beverly Hills. D’ici là, les nominations annoncées resteront une prediction, et une seule : le reste de la liste, comme d’habitude dans de tels cas, se lit mieux en le suivant qu’en le commentant.</p>
+<p>Pour les amateurs de cinéma et de classiques adaptés, l’intérêt est double. D’un côté, un poème ancien qui se retrouve en course pour la plus importante distinction télévisuelle de l’industrie ; de l’autre, un réalisateur dont le nom est désormais associé à ce type de projet. Deux faits, tous deux simples, et qui méritent leur propre lecture.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/cinema/golden-globes-2027-l-odyssee-domine-les-nominations-7034222.php">Télérama — Golden Globes 2027 : “L’Odyssée” domine les nominations</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fool Night  sur Netflix : la dystopie poussée à la racine</title>
+      <link>https://sca64.github.io/news/articles/series-fool-night-sur-netflix-la-dystopie-poussee-a-la-racine.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-fool-night-sur-netflix-la-dystopie-poussee-a-la-racine</guid>
+      <pubDate>Mon, 07 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Télérama Séries consacre sa critique à Fool Night , un anime disponible sur Netflix, et souligne d'emblée sa particule : il prend la dystopie à la racine .</description>
+      <content:encoded><![CDATA[<p>Télérama Séries consacre sa critique à <em>Fool Night</em>, un anime disponible sur Netflix, et souligne d'emblée sa particule : <a href="https://www.telerama.fr/series-tv/fool-night-sur-netflix-un-anime-qui-prend-la-dystopie-a-la-racine_cri-7047231.php">il prend la dystopie à la racine</a>.</p>
+<p>Le pitch tient en une image. Une Terre privée de soleil, où l'oxygène s'épuise. Dans ce monde, des humains acceptent d'être transformés en plantes contre de l'argent.</p>
+<p>C'est ce marché-là que l'anime regarde, et il ne le regard pas de loin. Selon la critique, l'œuvre est résolument politique et sans concessions : elle ose exposer la violence sociale et physique du sacrifice, plutôt que d'en faire un simple décor apaisé.</p>
+<p>Le dispositif est d'autant plus brutal qu'il est présenté comme un accord consenti. Un salaire contre une transformation. Le genre de transaction que les narratives plus tièdes transformeraient en confort, et que <em>Fool Night</em> laisserait dans sa laideur.</p>
+<p>Voilà pourquoi le mot « racine » du titre de la critique n'est pas galon : la série d'animation ne se contente pas d'un décor post-catastrophe, elle va chercher ce qui, dans son monde, rend l'exploitation acceptable.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/series-tv/fool-night-sur-netflix-un-anime-qui-prend-la-dystopie-a-la-racine_cri-7047231.php">Télérama Séries — “Fool Night”, sur Netflix : un anime qui prend la dystopie à la racine</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>A2UI 1.0 : les agents d'IA renvoient une interface au lieu d'un texte</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-a2ui-1-0-les-agents-d-ia-renvoient-une-interface-au.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-a2ui-1-0-les-agents-d-ia-renvoient-une-interface-au</guid>
+      <pubDate>Mon, 07 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Google a publié la version 1.0 d'A2UI, un protocole ouvert destiné aux agents d'IA.</description>
+      <content:encoded><![CDATA[<p>Google a publié la version 1.0 d'A2UI, un protocole ouvert destiné aux agents d'IA. Son principe tient en une inversion simple : au lieu de renvoyer une réponse à lire, un agent peut renvoyer une interface interactive que l'utilisateur a devant les yeux, selon <a href="https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">la description publiée par InfoQ</a>.</p>
+<p>Trois éléments sont associés à cette version :</p>
+<ul>
+<li>des appels de fonctions bidirectionnels ;</li>
+<li>des catalogues de composants mixtes ;</li>
+<li>l'accessibilité, intégrée au protocole.</li>
+</ul>
+<p>Le versant technique est déjà couvert : des rendeurs existent pour React, Angular, Lit, Flutter et SwiftUI. Un agent qui s'appuie sur A2UI peut donc s'adresser à des interfaces dont l'affichage est assuré côté client, dans des environnements très différents.</p>
+<p>L'article signale aussi une réserve : des critiques soulèvent des questions de sécurité autour du protocole. Le détail de ces objections n'est pas précisé.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>SQLite : la dernière version entièrement écrite par des humains</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-sqlite-la-derniere-version-entierement-ecrite-par-des.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-sqlite-la-derniere-version-entierement-ecrite-par-des</guid>
+      <pubDate>Mon, 07 Dec 2026 20:01:00 GMT</pubDate>
+      <description>SQLite annonce une frontière.</description>
+      <content:encoded><![CDATA[<p>SQLite annonce une frontière. Sa version 3.54.1 sera la dernière à avoir été écrite à 100 % par des humains, selon son créateur, qui l'a indiqué dans un entretien accordé à Hackernoon et relayé par <a href="https://sgbd.developpez.com/actu/389815/SQLite-3-54-1-sera-la-derniere-version-ecrite-a-100-pourcent-par-des-humains-selon-son-createur-qui-annonce-l-integration-de-l-IA-dans-le-processus-de-developpenent-suite-a-une-explosion-des-rapports-de-bogue/">Developpez</a>.</p>
+<p>Au-delà de cette version, l'intelligence artificielle entre dans le processus de développement du projet, et les livraisons suivantes intégreront du code généré. C'est le créateur de l'outil lui-même qui l'annonce, et non un observateur extérieur.</p>
+<p>Le ressort invoqué est explicite : une explosion des rapports de bogue aurait conduit à cette évolution des méthodes de travail. La base de données, jusqu'ici écrite intégralement à la main, passera donc à un mode de fabrication mêlant contributeurs humains et code produit par une IA.</p>
+<p>Ce qui est rapporté ne dit pas comment cette répartition se mettra en place dans les faits : ni quelle place sera exactement réservée au code généré, ni selon quelles vérifications il devra passer avant d'entrer dans une version. Seule la limite est tracée — la 3.54.1 —, pas la suite.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://sgbd.developpez.com/actu/389815/SQLite-3-54-1-sera-la-derniere-version-ecrite-a-100-pourcent-par-des-humains-selon-son-createur-qui-annonce-l-integration-de-l-IA-dans-le-processus-de-developpenent-suite-a-une-explosion-des-rapports-de-bogue/">Developpez — SQLite 3.54.1 sera la dernière version écrite à 100 % par des humains, selon son créateur qui annonce l'intégration de l'IA dans le processus de développenent suite à une explosion des rapports de bogue</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Pays Basque : sécheresse des sols historique et carte des inondations</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-pays-basque-secheresse-des-sols-historique-et-carte.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-pays-basque-secheresse-des-sols-historique-et-carte</guid>
+      <pubDate>Mon, 07 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Le Pays Basque traverse une période marquée par l'eau, dans ses deux extrêmes.</description>
+      <content:encoded><![CDATA[<p>Le Pays Basque traverse une période marquée par l'eau, dans ses deux extrêmes. Météo France a annoncé le 3 décembre le bilan de l'année 2026, <a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/pour-la-deuxieme-annee-consecutive-le-pays-basque-connait-une-secheresse-des-sols-historique-selon-meteo-france-9629379?at_medium=lien_RSS&amp;amp;at_locale=41">année la plus chaude jamais enregistrée en France, avec +2 degrés par rapport à la normale</a>. La sécheresse des sols y est qualifiée d'historique, et c'est la deuxième année consécutive qu'il en est ainsi dans le territoire.</p>
+<p>Sur l'autre versant du sujet, les questions d'eau et d'aménagement du territoire, l'Agglomération du Pays basque a finalisé un outil de consultation grand public : <a href="https://actu.fr/nouvelle-aquitaine/bayonne_64102/au-pays-basque-cette-carte-interactive-inedite-permet-de-voir-si-votre-maison-est-exposee-aux-risques-d-inondations_65140049.html">une carte interactive qui indique si votre habitation est concernée par les inondations</a>. Elle a été réalisée par les techniciens et les géomaticiens de l'établissement.</p>
+<p>Deux informations, deux terrains différents : le premier bilan revient à l'échelle de la France et du sol basque, le second à celle d'une maison précise, celle de whoever l'interroge. Les dépêches disponibles ne disent pas ce que les habitants et les élus basques retiendront de cette juxtaposition.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/pour-la-deuxieme-annee-consecutive-le-pays-basque-connait-une-secheresse-des-sols-historique-selon-meteo-france-9629379?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — Pour la deuxième année consécutive, le Pays Basque connait une sécheresse des sols "historique", selon Météo France</a></li>
+<li><a href="https://actu.fr/nouvelle-aquitaine/bayonne_64102/au-pays-basque-cette-carte-interactive-inedite-permet-de-voir-si-votre-maison-est-exposee-aux-risques-d-inondations_65140049.html">Actu Pays Basque — Au Pays basque, cette carte interactive inédite permet de voir si votre maison est exposée aux risques d’inondations</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Télé Hisense : suivi auditif toutes les 2,7 secondes, même sans pub</title>
+      <link>https://sca64.github.io/news/articles/techno-tele-hisense-suivi-auditif-toutes-les-2-7-secondes.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-tele-hisense-suivi-auditif-toutes-les-2-7-secondes</guid>
+      <pubDate>Mon, 07 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Un téléviseur Hisense fonctionne sous VIDAA, le système de la marque.</description>
+      <content:encoded><![CDATA[<p>Un téléviseur Hisense fonctionne sous VIDAA, le système de la marque. C'est dans cet environnement qu'un module de la régie Nexxen relève l'empreinte du son de ce que regarde le téléspectateur, et ce toutes les 2,7 secondes, selon le constat détaillé dans <a href="https://korben.info/hisense-vidaa-acr-nexxen.html?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=flux-principal">l'article de Korben</a>. Le relevé ne s'interrompt pas lorsque l'utilisateur a coupé la publicité personnalisée : il se poursuit « même pub perso coupée ».</p>
+<p>Ce que l'article établit :</p>
+<ul>
+<li>l'origine du relevé, un module de la régie Nexxen présent dans VIDAA ;</li>
+<li>sa cadence, une prise toutes les 2,7 secondes ;</li>
+<li>sa persistance quand la personnalisation publicitaire est désactivée ;</li>
+<li>l'existence d'une case à décocher pour y mettre fin.</li>
+</ul>
+<p>C'est ce dernier point qui compte au quotidien : le suivi personnalisé refusé n'y change rien, mais le réglage de la télé permet de fermer la porte. Encore faut-il l'avoir trouvé et décoché. L'article le résume sans détour : il y a une case, et il faut la décocher.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://korben.info/hisense-vidaa-acr-nexxen.html?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=flux-principal">Korben — Télé Hisense - Le mouchard qui écoute ce que vous regardez</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Crise lycéenne : 60 000 places et 2 milliards pour l'enseignement</title>
+      <link>https://sca64.github.io/news/articles/national-crise-lyceenne-60-000-places-et-2-milliards-pour-l.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-crise-lyceenne-60-000-places-et-2-milliards-pour-l</guid>
+      <pubDate>Mon, 07 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Face aux blocages de lycées et d'universités, le premier ministre, Sébastien Lecornu, et les ministres de l'Éducation et de l'Enseignement supérieur ont dévoilé lundi une série de mesures destinées à répondre aux attentes des jeunes, écrit Le Figaro .</description>
+      <content:encoded><![CDATA[<p>Face aux blocages de lycées et d'universités, le premier ministre, Sébastien Lecornu, et les ministres de l'Éducation et de l'Enseignement supérieur ont dévoilé lundi une série de mesures destinées à répondre aux attentes des jeunes, écrit <a href="https://www.lefigaro.fr/actualite-france/enseignement-superieur-le-gouvernement-va-creer-60-000-places-supplementaires-pour-les-etudiants-annonce-sebastien-lecornu-20261207">Le Figaro</a>.</p>
+<p>Le premier ministre a déclaré que les budgets de l'éducation et de l'enseignement supérieur allaient ensemble augmenter de 2 milliards d'euros, selon <a href="https://www.lemonde.fr/politique/article/2026/12/07/ce-qu-il-faut-retenir-des-annonces-du-gouvernement-sur-les-lycees-et-l-enseignement-superieur_6819150_823448.html">Le Monde</a>, qui recompile ces annonces consacrées aux lycées et à l'enseignement supérieur.</p>
+<p>Les principales mesures mises en avant :</p>
+<ul>
+<li>60 000 places supplémentaires à l'université ;</li>
+<li>le contrôle continu au lycée ;</li>
+<li>des budgets revus à la hausse.</li>
+</ul>
+<p>Le Figaro présente l'ensemble comme un « prix fort » payé par le gouvernement <a href="https://www.lefigaro.fr/actualite-france/pour-tourner-la-page-de-la-crise-lyceenne-le-gouvernement-paie-le-prix-fort-20261207">pour tourner la page de la crise lycéenne</a>, et souligne que les syndicats de gauche restent mobilisés. Ces mesures sont présentées comme une réponse aux revendications des élèves ; leur mise en œuvre concrète n'est pas détaillée dans les comptes rendus disponibles.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/politique/article/2026/12/07/ce-qu-il-faut-retenir-des-annonces-du-gouvernement-sur-les-lycees-et-l-enseignement-superieur_6819150_823448.html">Le Monde — Ce qu’il faut retenir des annonces du gouvernement sur les lycées et l’enseignement supérieur</a></li>
+<li><a href="https://www.lefigaro.fr/actualite-france/enseignement-superieur-le-gouvernement-va-creer-60-000-places-supplementaires-pour-les-etudiants-annonce-sebastien-lecornu-20261207">Le Figaro — Contrôle continu au lycée, 60 000 places en plus à l’université… Ce qu’il faut retenir des annonces du gouvernement pour les lycéens et étudiants</a></li>
+<li><a href="https://www.lefigaro.fr/actualite-france/pour-tourner-la-page-de-la-crise-lyceenne-le-gouvernement-paie-le-prix-fort-20261207">Le Figaro — Pour tourner la page de la crise lycéenne, le gouvernement paie le prix fort</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Logements sociaux : 757 communes ne respectent pas la loi SRU</title>
       <link>https://sca64.github.io/news/articles/national-logements-sociaux-757-communes-ne-respectent-pas-la.html</link>
