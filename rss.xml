@@ -5,9 +5,122 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:48:51 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 20:05:14 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Harry Potter : la bande-annonce finale tease Voldemort sur HBO Max</title>
+      <link>https://sca64.github.io/news/articles/series-harry-potter-la-bande-annonce-finale-tease-voldemort.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-harry-potter-la-bande-annonce-finale-tease-voldemort</guid>
+      <pubDate>Tue, 08 Dec 2026 20:05:00 GMT</pubDate>
+      <description>HBO Max a dévoilé la bande-annonce finale de la première saison de sa série Harry Potter , dont le lancement est prévu le jour de Noël sur la plateforme.</description>
+      <content:encoded><![CDATA[<p>HBO Max a dévoilé la bande-annonce finale de la première saison de sa série <a href="https://www.numerama.com/pop-culture/2394971-harry-potter-lultime-trailer-de-la-serie-hbo-est-la.html">Harry Potter</a>, dont le lancement est prévu le jour de Noël sur la plateforme. À un peu plus de deux semaines de cette diffusion, le trailer met en scène un moment que les fans attendaient avec une impatience non dissimulée : un très petit bout de Voldemort, avec la présence de sa main.</p>
+<p>C'est peu, mais c'est tout. Pas de visage, pas de réplique, pas de monologue — juste une main qui suffit, semble-t-il, à faire monter la fièvre chez ceux qui ont grandi avec les livres et les huit films Warner. La stratégie de teasing de HBO Max tient dans cette économie : montrer le minimum, suggérer le maximum, laisser l'imagination du public combler les silences.</p>
+<p>L'intérêt de cette saison réside d'ailleurs dans le pari de format. Une série permet ce que le cinéma condensait en deux heures par volet : dérouler l'intrigue au rythme des chapitres, laisser respirer les personnages secondaires, installer le Poudlard du quotidien avant que l'ombre de Voldemort ne s'impose. La main dans le trailer fonctionne comme une promesse — elle dit au spectateur : on ne vous l'a pas encore montré, mais il sera là, et on prendra le temps de l'amener.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.numerama.com/pop-culture/2394971-harry-potter-lultime-trailer-de-la-serie-hbo-est-la.html">Numerama Séries — Harry Potter : l’ultime trailer de la série HBO est là avec le teasing de Voldemort</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Mort de Frank Miller : un totem ambigu des comics</title>
+      <link>https://sca64.github.io/news/articles/culture-mort-de-frank-miller-un-totem-ambigu-des-comics.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-mort-de-frank-miller-un-totem-ambigu-des-comics</guid>
+      <pubDate>Tue, 08 Dec 2026 20:04:00 GMT</pubDate>
+      <description>Le dessinateur américain Frank Miller est décédé le dimanche 6 décembre à l'âge de 69 ans, selon Télérama .</description>
+      <content:encoded><![CDATA[<p>Le dessinateur américain Frank Miller est décédé le dimanche 6 décembre à l'âge de 69 ans, selon <a href="https://www.telerama.fr/livre/mort-de-frank-miller-auteur-de-batman-dark-knight-returns-et-de-sin-city-7034246.php">Télérama</a>. Auteur de <em>The Dark Knight Returns</em> et de <em>Sin City</em>, il avait renouvelé le genre des comic books dans les années 80.</p>
+<p>Mais Miller, également cinéaste, n'était pas une figure consensuelle. Télérama republie à cette occasion un article paru en 2015, lors du premier Comic Con de Paris, qui racontait comment le dessinateur était devenu, après le 11 septembre 2001, <a href="https://www.telerama.fr/sortir/mort-de-frank-miller-au-premier-comic-con-de-paris-en-2015-un-totem-ambigu-pour-les-fans-4600-21951.php">une personnalité controversée pour ses fans</a>. Un « totem ambigu », résume le journal, pour un public partagé entre l'admiration graphique et le malaise face aux prises de position de l'artiste.</p>
+<p>Cette dualité — un créateur dont la griffe a durablement transformé le medium, mais dont la trajectoire publique a divisé ceux-là mêmes qui collectionnaient ses planches — accompagne désormais sa disparition.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/livre/mort-de-frank-miller-auteur-de-batman-dark-knight-returns-et-de-sin-city-7034246.php">Télérama — Mort de Frank Miller, auteur de “The Dark Knight” et de “Sin City”</a></li>
+<li><a href="https://www.telerama.fr/sortir/mort-de-frank-miller-au-premier-comic-con-de-paris-en-2015-un-totem-ambigu-pour-les-fans-4600-21951.php">Télérama — Mort de Frank Miller : au premier Comic Con de Paris en 2015, un totem ambigu pour les fans</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Amazon ouvre les poids d'Ergo, un modèle de raisonnement agentique à 1 100 milliards de pa</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-amazon-ouvre-les-poids-d-ergo-un-modele-de.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-amazon-ouvre-les-poids-d-ergo-un-modele-de</guid>
+      <pubDate>Tue, 08 Dec 2026 20:04:00 GMT</pubDate>
+      <description>Amazon a rendu publics les poids d'Ergo, un modèle de raisonnement agentique open-weight reposant sur une architecture mélange d'experts (MoE), selon InfoQ .</description>
+      <content:encoded><![CDATA[<p>Amazon a rendu publics les poids d'Ergo, un modèle de raisonnement agentique open-weight reposant sur une architecture mélange d'experts (MoE), <a href="https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">selon InfoQ</a>. Le modèle compte 1 100 milliards de paramètres, un chiffre qui en fait l'un des réseaux ouverts les plus volumineux publiés à ce jour.</p>
+<p>Sur les benchmarks de programmation, Ergo surpasse les autres modèles open-weight américains sur sept d'entre eux et se hisse en tête de l'ensemble des modèles open-weight sur quatre, tous pays d'origine confondus.</p>
+<p>Le format open-weight — les poids étant téléchargeables et non pas réservés à une API — permet aux équipes de déployer le modèle en local, d'en adapter les comportements ou de l'intégrer dans des chaînes de traitement sensibles sans dépendre d'un fournisseur tiers. Le qualificatif « agentic reasoning » situe Ergo dans la génération de modèles conçus pour planifier et enchaîner des étapes de raisonnement, plutôt que pour produire une réponse isolée à une question. Pour un développeur, l'enjeu est celui d'un outil capable de décomposer un problème complexe et d'orchestrer sa résolution en plusieurs étapes.</p>
+<p>Ce lancement intervient dans un contexte tarifaire tendu : <a href="https://intelligence-artificielle.developpez.com/actu/389854/Google-double-les-tarifs-de-ses-API-pour-les-modeles-de-codage-Gemini-et-amorce-un-tournant-technologique-et-economique-majeur-dans-l-industrie-de-l-intelligence-artificielle/">Google vient de doubler les tarifs de ses API pour les modèles de codage Gemini 4 Carbon et Argon</a>, en supprimant les remises de lancement de 50 % et en annonçant une hausse supplémentaire pour les modèles Flash. La disponibilité d'un modèle ouvert de cette taille offre aux équipes un arbitrage concret entre l'appel à une API dont le prix progresse et une inférence self-hostée, dont le coût se concentre alors dans la capacité matérielle.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Amazon Releases Ergo, a 1.1T-Parameter Open</a></li>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/389854/Google-double-les-tarifs-de-ses-API-pour-les-modeles-de-codage-Gemini-et-amorce-un-tournant-technologique-et-economique-majeur-dans-l-industrie-de-l-intelligence-artificielle/">Developpez — Google double les tarifs de ses API pour les modèles de codage Gemini et amorce un tournant technologique et économique majeur dans l'industrie de l'intelligence artificielle</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>L'IA au travail : huit technos sur dix disent souffrir davantage</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-l-ia-au-travail-huit-technos-sur-dix-disent-souffrir.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-l-ia-au-travail-huit-technos-sur-dix-disent-souffrir</guid>
+      <pubDate>Tue, 08 Dec 2026 20:04:00 GMT</pubDate>
+      <description>Près de huit travailleurs du secteur des technologies sur dix affirment que l'intelligence artificielle a accru leur stress au travail, selon un rapport de TechEquity, une entreprise basée à Oakland.</description>
+      <content:encoded><![CDATA[<p>Près de huit travailleurs du secteur des technologies sur dix affirment que l'intelligence artificielle a accru leur stress au travail, selon un rapport de TechEquity, une entreprise basée à Oakland. La formule qui résume le malaise circule depuis quelque temps parmi les développeurs : « le temps gagné sans écrire du code est perdu pour corriger l'IA ».</p>
+<p>Ce chiffre de huit sur dix n'est pas une abstraction. Sur Hacker News, un développeur a publié un message sobre, « Ask HN: I'm burned out », qui a recueilli plusieurs centaines de points. Il y écrit, sans détour : « Je suis tout aussi enthousiaste face à tout ce que l'IA, le codage agentique et les modèles de pointe nous permettent de faire. Et en même temps, je ne crois pas avoir été aussi épuisé de toute ma carrière. J'ai l'impression de ne pas pouvoir suivre. Il y a trop à faire, trop de changements, trop d'idées que je veux explorer. »</p>
+<p>Les deux textes se répondent. Le rapport de TechEquity mesure un malaise statistique ; le message sur Hacker News en donne la texture vécue, celle d'un professionnel qui ne peut plus choisir parmi les outils et les pistes ouvertes chaque semaine, et pour qui l'enthousiasme de départ s'est mué en une pression permanente de se maintenir à flot.</p>
+<p>Il n'y a là rien d'une hostilité à l'IA. Le développeur qui a écrit le message parle bien d'excitation, pas de rejet. C'est le volume, la vitesse et l'absence de trêve qui pèsent. Le temps que l'IA fait gagner à la production de code, selon le rapport, se retrouve absorbé par la relecture, la correction, la vérification de ce que la machine a produit à sa place.</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/389858/Les-pros-de-la-Tech-affirment-que-l-IA-est-synonyme-de-plus-de-travail-et-de-plus-de-stress-selon-un-rapport-et-des-avis-de-developpeurs-le-temps-gagne-sans-ecrire-du-code-est-perdu-pour-corriger-l-IA/">Les pros de la Tech affirment que l'IA est synonyme de plus de travail et de plus de stress</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50808749">Ask HN: I'm burned out</a></li>
+</ul>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/389858/Les-pros-de-la-Tech-affirment-que-l-IA-est-synonyme-de-plus-de-travail-et-de-plus-de-stress-selon-un-rapport-et-des-avis-de-developpeurs-le-temps-gagne-sans-ecrire-du-code-est-perdu-pour-corriger-l-IA/">Developpez — Les pros de la Tech affirment que l'IA est synonyme de plus de travail et de plus de stress, selon un rapport et des avis de développeurs : « le temps gagné sans écrire du code est perdu pour corriger l'IA »</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50808749">Hacker News (100 points et plus) — Ask HN: I'm burned out</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Etxola Bibi, bar emblématique de la côte des Basques, baisse le rideau</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-etxola-bibi-bar-emblematique-de-la-cote-des-basques.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-etxola-bibi-bar-emblematique-de-la-cote-des-basques</guid>
+      <pubDate>Tue, 08 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Le célèbre bar Etxola Bibi, perché en haut de la côte des Basques à Biarritz, ferme définitivement ses portes.</description>
+      <content:encoded><![CDATA[<p>Le célèbre bar Etxola Bibi, perché en haut de la côte des Basques à Biarritz, ferme définitivement ses portes. <a href="https://www.ici.fr/emissions/l-invite-d-ici-matin-pays-basque/david-couzinet-revient-sur-la-fermeture-de-l-institution-biarrote-etxola-bibi-3168042?at_medium=lien_RSS&amp;amp;at_locale=41">David Couzinet</a>, ancien joueur du Biarritz Olympique et patron de l'établissement depuis treize étés, doit démonter la cabane. À contrecœur.</p>
+<p>Il a choisi de ne pas remplir le dossier nécessaire au renouvellement de la concession que la mairie exigeait. Le geste est lourd : il abandonne un lieu qu'il a construit et animé pendant treize saisons. « C'est 13 années d'investissement… ça fait mal au cœur », a-t-il confié, résumant ce que beaucoup de Biarrots ressentent à l'idée de voir disparaître l'une des adresses les plus identifiées de la plage.</p>
+<p>Etxola Bibi n'était pas un simple point de vente de boissons. Posé au sommet de la côte des Basques, le spot concentrait surfeurs, marcheurs et habitués de fin de journée, entre les vagues et les couchers de soleil qui font la réputation de cette falaise. Sa cabane, modeste et bricolée, était devenue un repère aussi familier que le phare, un endroit où l'on s'arrêtait presque sans raison, juste parce qu'il était là, avec son comptoir et ses parasols face à l'océan.</p>
+<p>La fermeture intervient après treize étés d'exploitation. Treize saisons de marées, de transats, de musique en fond et de conversations interrompues par les vagues. David Couzinet, qui avait quitté les pelouses du rugby pour investir ce terrain, ne détaille pas les raisons précises de son refus de reconstituer le dossier. Il parle d'un choix, pas d'une victoire, et l'on sent dans sa voix l'épuisement de celui qui a trop donné à un lieu dont l'avenir ne lui appartenait plus tout à fait.</p>
+<p>Le bar, lui, sera démonté. La cabane disparaîtra de la ligne de crête. Il ne restera qu'un trou dans le décor, là où la côte des Basques perdra une de ses ponctuations les plus attachantes.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/emissions/l-invite-d-ici-matin-pays-basque/david-couzinet-revient-sur-la-fermeture-de-l-institution-biarrote-etxola-bibi-3168042?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — "C'est 13 années d'investissement... ça fait mal au cœur" : disparition d'Etxola Bibi, emblématique bar de Biarritz</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>AWS et Azure désignés  gatekeepers  par l'Europe</title>
+      <link>https://sca64.github.io/news/articles/techno-aws-et-azure-designes-gatekeepers-par-l-europe.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-aws-et-azure-designes-gatekeepers-par-l-europe</guid>
+      <pubDate>Tue, 08 Dec 2026 20:03:00 GMT</pubDate>
+      <description>La Commission européenne a désigné, le 8 décembre, Amazon Web Services et Microsoft Azure comme contrôleurs d'accès au titre du Digital Markets Act .</description>
+      <content:encoded><![CDATA[<p>La Commission européenne a désigné, le 8 décembre, Amazon Web Services et Microsoft Azure comme contrôleurs d'accès au titre du <a href="https://next.ink/brief-article/dma-amazon-web-services-et-microsoft-azure-sont-desormais-des-controleurs-dacces/">Digital Markets Act</a>. Les deux plateformes de cloud deviennent ainsi les premiers services d'infrastructure à intégrer la liste des « gatekeepers », avec l'ensemble des obligations que ce statut implique.</p>
+<p>Jusqu'ici, cette étiquette était réservée à des services orientés vers l'utilisateur final — moteurs de recherche, systèmes d'exploitation, messageries, réseaux sociaux. Son extension à des offres de calcul et de stockage à l'échelle industrielle marque un changement d'échelle dans la régulation numérique européenne. AWS et Azure hébergent en effet une part considérable des applications, sites et services numériques sur lesquels s'appuient des millions d'entreprises et d'administrations publiques.</p>
+<p>La particularité de la décision tient aussi à sa base juridique, car ni AWS ni Azure ne correspondaient de prime abord aux critères habituels servant à qualifier un service de porte d'entrée. C'est ce qui rend cette désignation juridiquement notable, au-delà de son volet industriel.</p>
+<p>Les obligations attachées au statut de gatekeeper comprennent notamment l'interdiction de s'auto-préférer dans les résultats ou les classements, la portabilité des données, l'interopérabilité et la transparence en matière de publicité. Le texte fourni par la Commission précise les prochaines étapes de mise en conformité, mais les détails opérationnels de leur application restent à préciser dans les mois à venir.</p>
+<p>Pour les utilisateurs professionnels qui dépendent d'un des deux clouds — souvent sans en être pleinement conscients — cette qualification ouvre la possibilité d'exiger des conditions commerciales et techniques plus équilibrées, en s'appuyant sur un cadre réglementaire qui a déjà montré sa capacité à faire plier d'autres géants.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/brief-article/dma-amazon-web-services-et-microsoft-azure-sont-desormais-des-controleurs-dacces/">Next — ☕️ DMA : Amazon Web Services et Microsoft Azure sont désormais des contrôleurs d’accès</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Deux millions de seniors pauvres et la moitié qui n'ose pas demander</title>
+      <link>https://sca64.github.io/news/articles/national-deux-millions-de-seniors-pauvres-et-la-moitie-qui-n.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-deux-millions-de-seniors-pauvres-et-la-moitie-qui-n</guid>
+      <pubDate>Tue, 08 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Un rapport de l'Assemblée nationale, dont Le Monde rend compte , dresse un constat : la France compte deux millions de seniors pauvres.</description>
+      <content:encoded><![CDATA[<p>Un rapport de l'Assemblée nationale, dont <a href="https://www.lemonde.fr/societe/article/2026/12/08/la-france-compte-deux-millions-de-seniors-pauvres-selon-un-rapport-parlementaire-si-la-famille-nous-invite-on-dit-qu-on-est-pris-offrir-des-cadeaux-on-ne-peut-pas_6819505_3224.html">Le Monde rend compte</a>, dresse un constat : la France compte deux millions de seniors pauvres. Le chiffre, déjà considérable, n'est peut-être pas le plus glaçant.</p>
+<p>Parmi les personnes de 65 ans et plus ayant droit à l'allocation de solidarité aux personnes âgées, la moitié ne la demande pas. Elles existent sur le papier, ouvrent droit à un soutien financier, et vivent sans le toucher. Les auteurs du rapport préconisent de lever les freins à ce recours — ce qui suppose qu'il existe des obstacles, qu'ils soient administratifs ou psychologiques, qui retiennent les intéressés.</p>
+<p>L'autre préconisation porte sur le montant de cette allocation : les auteurs plaident pour une augmentation d'environ 300 euros par mois.</p>
+<p>Le titre du reportage donne à entendre une voix : <em>Si la famille nous invite, on dit qu'on est pris. Offrir des cadeaux, on ne peut pas.</em> Une phrase de deux lignes qui dit tout d'un retrait social qui n'a plus rien de choisi. Quand offrir un cadeau devient hors de portée, on décline les invitations. Quand on décline les invitations, on cesse d'être attendu. Et la pauvreté, qui se vit déjà dans la solitude des fins de mois, s'aggrave dans la solitude des dimanches.</p>
+<p>Deux millions de personnes pauvres. La moitié d'une autre catégorie qui n'ose pas réclamer ce qui lui est dû. Et 300 euros mensuels en suspens, posés sur la table par un rapport qui attendra, comme beaucoup d'autres, qu'on veuille bien s'en saisir.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/societe/article/2026/12/08/la-france-compte-deux-millions-de-seniors-pauvres-selon-un-rapport-parlementaire-si-la-famille-nous-invite-on-dit-qu-on-est-pris-offrir-des-cadeaux-on-ne-peut-pas_6819505_3224.html">Le Monde — La France compte 2 millions de seniors pauvres, selon un rapport parlementaire : « Si la famille nous invite, on dit qu’on est pris. Offrir des cadeaux, on ne peut pas »</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Budget : Lecornu s’achemine vers une nouvelle salve de 49.3</title>
       <link>https://sca64.github.io/news/articles/national-budget-lecornu-s-achemine-vers-une-nouvelle-salve-de.html</link>
