@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PayPal connecte 200 serveurs MCP pour ses agents IA — News</title>
+<meta name="description" content="PayPal a construit une passerelle entreprise autour du protocole Model Context Protocol (MCP), un intermédiaire qui relie près de 200 serveurs et 3 318 outils à ses systèmes d'agents IA.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>PayPal connecte 200 serveurs MCP pour ses agents IA</h1>
+<time datetime="2026-12-09T20:02:00.000Z">9 décembre 2026</time>
+<p>PayPal a construit une passerelle entreprise autour du protocole Model Context Protocol (MCP), un intermédiaire qui relie près de 200 serveurs et 3 318 outils à ses systèmes d'agents IA. L'architecture, décrite sur <a href="https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ</a>, centralise la connectivité, l'identité, l'autorisation et la découverte des outils, tout en préservant les permissions propres à chaque appelant.</p>
+<p>Deux choix de conception méritent l'attention pour les équipes qui déploient des agents à grande échelle. D'abord, la passerelle propose une installation en un clic côté client, ce qui réduit la friction d'intégration quand une organisation doit brancher des dizaines d'équipes sur le même socle MCP. Ensuite, un moteur de recherche sémantique filtre les définitions d'outils exposées à chaque modèle : au lieu d'injecter les 3 318 schémas dans le contexte d'une requête, PayPal ne transmet que ceux qui sont pertinents pour la tâche demandée.</p>
+<p>Ce dernier point est la vraie question d'ingénierie derrière le chiffres. À mesure qu'une entreprise expose davantage de capacités à ses agents, le coût en tokens de « description de soi » explose et la qualité des sélections diminue. La recherche sémantique comme mécanisme de filtrage dynamique semble être la réponse pragmatique, même si les dépêches ne détaillent ni le modèle d'embedding utilisé ni les taux de rappel obtenus.</p>
+<p>Le nombre total d'appels d'outils transités par la passerelle — 3,6 millions — donne une idée de l'échelle opérationnelle atteinte, et place PayPal parmi les premiers déploiements MCP documentés au-delà du cadre d'un petit laboratoire de recherche.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>
