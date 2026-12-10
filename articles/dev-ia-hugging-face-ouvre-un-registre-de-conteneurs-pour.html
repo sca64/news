@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hugging Face ouvre un registre de conteneurs pour accompagner ses modèles — News</title>
+<meta name="description" content="Hugging Face a ajouté une nouvelle brique à son infrastructure : des Container Repos , un registre OCI accessible à l'adresse cr.hf.co, qui vient se placer directement à côté des modèles hébergés sur le Hub.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>Hugging Face ouvre un registre de conteneurs pour accompagner ses modèles</h1>
+<time datetime="2026-12-10T05:46:00.000Z">10 décembre 2026</time>
+<p>Hugging Face a ajouté une nouvelle brique à son infrastructure : des <strong>Container Repos</strong>, un registre OCI accessible à l'adresse cr.hf.co, qui vient se placer directement à côté des modèles hébergés sur le Hub.</p>
+<p>L'idée est simple sur le papier mais structurante dans la pratique. En déployant un modèle, on a souvent besoin d'un conteneur d'application, d'un wrapper d'inférence, d'un environnement de fine-tuning. Jusqu'ici, il fallait chercher ce conteneur ailleurs, sur Docker Hub, GitHub Container Registry ou un registre cloud. Désormais, le conteneur vit dans le même écosystème que le modèle, avec les mêmes logiques de versionnement et de partage.</p>
+<p>Le détail technique qui distingue ce registre est l'utilisation de Xet, le système de déduplication que Hugging Face a développé pour ses dépôts de données. Xet découpe les couches d'images en blocs élémentaires (<em>chunks</em>) et ne stocke qu'une seule fois les blocs identiques d'une version à l'autre. Pour des images conteneurs qui changent peu entre deux builds — un changement de dépendance Python ici, une mise à jour de bibliothèque CUDA là — l'économie en espace et en bande passante lors des pulls peut être significative.</p>
+<blockquote><p>« Hugging Face has added Container Repos, an OCI registry at cr.hf.co that sits next to models on the Hub and uses Xet to deduplicate image layers at the chunk level. » — <a href="https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ, Daniel Dominguez</a></p></blockquote>
+<p>La move est cohérente avec la stratégie de Hugging Face, qui cherche à devenir un point d'entrée unique pour tout le cycle de vie d'un projet IA : données, modèles, espaces de démo, et maintenant images d'exécution. Reste à voir comment l'écosystème d'orchestration (Kubernetes, Docker Compose, pipelines CI) adoptera ce registre natif plutôt que de rester sur les solutions génériques.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Hugging Face Introduces Container Repos to Host OCI Images Alongside Models</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>

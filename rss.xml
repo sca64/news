@@ -5,9 +5,90 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:03:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:46:38 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hugging Face ouvre un registre de conteneurs pour accompagner ses modèles</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-hugging-face-ouvre-un-registre-de-conteneurs-pour.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-hugging-face-ouvre-un-registre-de-conteneurs-pour</guid>
+      <pubDate>Thu, 10 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Hugging Face a ajouté une nouvelle brique à son infrastructure : des Container Repos , un registre OCI accessible à l'adresse cr.hf.co, qui vient se placer directement à côté des modèles hébergés sur le Hub.</description>
+      <content:encoded><![CDATA[<p>Hugging Face a ajouté une nouvelle brique à son infrastructure : des <strong>Container Repos</strong>, un registre OCI accessible à l'adresse cr.hf.co, qui vient se placer directement à côté des modèles hébergés sur le Hub.</p>
+<p>L'idée est simple sur le papier mais structurante dans la pratique. En déployant un modèle, on a souvent besoin d'un conteneur d'application, d'un wrapper d'inférence, d'un environnement de fine-tuning. Jusqu'ici, il fallait chercher ce conteneur ailleurs, sur Docker Hub, GitHub Container Registry ou un registre cloud. Désormais, le conteneur vit dans le même écosystème que le modèle, avec les mêmes logiques de versionnement et de partage.</p>
+<p>Le détail technique qui distingue ce registre est l'utilisation de Xet, le système de déduplication que Hugging Face a développé pour ses dépôts de données. Xet découpe les couches d'images en blocs élémentaires (<em>chunks</em>) et ne stocke qu'une seule fois les blocs identiques d'une version à l'autre. Pour des images conteneurs qui changent peu entre deux builds — un changement de dépendance Python ici, une mise à jour de bibliothèque CUDA là — l'économie en espace et en bande passante lors des pulls peut être significative.</p>
+<blockquote><p>« Hugging Face has added Container Repos, an OCI registry at cr.hf.co that sits next to models on the Hub and uses Xet to deduplicate image layers at the chunk level. » — <a href="https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ, Daniel Dominguez</a></p></blockquote>
+<p>La move est cohérente avec la stratégie de Hugging Face, qui cherche à devenir un point d'entrée unique pour tout le cycle de vie d'un projet IA : données, modèles, espaces de démo, et maintenant images d'exécution. Reste à voir comment l'écosystème d'orchestration (Kubernetes, Docker Compose, pipelines CI) adoptera ce registre natif plutôt que de rester sur les solutions génériques.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Hugging Face Introduces Container Repos to Host OCI Images Alongside Models</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI, Nvidia, Microsoft et Notion lancent un standard de contexte interopérable</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-openai-nvidia-microsoft-et-notion-lancent-un-standard.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-openai-nvidia-microsoft-et-notion-lancent-un-standard</guid>
+      <pubDate>Thu, 10 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Quatre acteurs majeurs de l'industrie technologique — OpenAI, Nvidia, Microsoft et Notion — se sont associés pour créer un groupe de travail baptisé « Interoperable Context ».</description>
+      <content:encoded><![CDATA[<p>Quatre acteurs majeurs de l'industrie technologique — <a href="https://intelligence-artificielle.developpez.com/actu/389899/OpenAI-Nvidia-Microsoft-et-Notion-lancent-une-initiative-de-contexte-interoperable-pour-transferer-instructions-competences-documents-et-bases-de-connaissances-vers-un-autre-agent-d-IA/">OpenAI, Nvidia, Microsoft et Notion</a> — se sont associés pour créer un groupe de travail baptisé « Interoperable Context ». L'objectif affiché est de permettre aux utilisateurs de réutiliser, d'un agent d'IA à l'autre, des instructions, des compétences, des documents et des bases de connaissances.</p>
+<p>Concrètement, l'initiative cherche à rendre transposables les éléments suivants :</p>
+<ul>
+<li>les instructions personnalisées données à un agent ;</li>
+<li>les compétences (skills) installées ou développées sur une plateforme ;</li>
+<li>les documents et bases de connaissances qui alimentent les réponses ;</li>
+<li>les outils intégrés au flux de travail de l'agent.</li>
+</ul>
+<p>Le verrou que ces quatre acteurs tentent d'ouvrir est connu de tout développeur qui a passé du temps à configurer un assistant IA : les instructions, le contexte documentaire et les compétences restent enfermés dans l'écosystème où ils ont été créés. Changer de modèle, de fournisseur ou d'interface implique de tout reconstruire à la main. « Interoperable Context » prétend normaliser ces briques pour qu'elles suivent l'utilisateur.</p>
+<p>La composition du groupe de travail est en soi un signal. OpenAI représente les modèles à grande échelle côté consommateurs ; Microsoft, les intégrations bureautiques et cloud ; Nvidia, l'infrastructure d'exécution ; Notion, les bases de connaissances structurées où logent les prompts et les documents. Couvrir les quatre couches — modèle, orchestration, matériel, données — laisse penser que le standard visé ne se limitera pas à un simple format d'échange de prompts, mais touchera aussi la gestion des bases vectorielles et la description des compétences.</p>
+<p>Reste la question du calendrier et du périmètre : le groupe de travail est annoncé, ses spécifications ne le sont pas. Pour les développeurs qui bâtissent des pipelines d'agents sur des outils hétérogènes, l'initiative mérite d'être suivie de près — elle pourrait, si elle aboutit, réduire durablement la dette de configuration accumulée à chaque migration.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/389899/OpenAI-Nvidia-Microsoft-et-Notion-lancent-une-initiative-de-contexte-interoperable-pour-transferer-instructions-competences-documents-et-bases-de-connaissances-vers-un-autre-agent-d-IA/">Developpez — OpenAI, Nvidia, Microsoft et Notion lancent une initiative de « contexte interopérable » pour transférer instructions, compétences, documents et bases de connaissances vers un autre agent d'IA</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>L'IA Claude débusque un astre glacé qui échappait aux astronomes</title>
+      <link>https://sca64.github.io/news/articles/techno-l-ia-claude-debusque-un-astre-glace-qui-echappait-aux.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-l-ia-claude-debusque-un-astre-glace-qui-echappait-aux</guid>
+      <pubDate>Thu, 10 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Un étudiant a soumis une requête aussi ambitieuse qu'apparemment anodine à l'intelligence artificielle Claude : dénicher la mythique neuvième planète du Système solaire.</description>
+      <content:encoded><![CDATA[<p>Un étudiant a soumis une requête aussi ambitieuse qu'apparemment anodine à l'intelligence artificielle Claude : dénicher la mythique neuvième planète du Système solaire. <a href="https://www.lesnumeriques.com/intelligence-artificielle/trouve-la-planete-9-l-ia-claude-fouille-notre-systeme-solaire-et-repere-un-autre-monde-qui-echappait-aux-astronomes-depuis-16-ans-n269426.html">Cinq heures plus tard</a>, l'IA lui montrait un astre glacé, large comme un tiers de Pluton, dissimulé depuis des années dans des photographies publiques du ciel.</p>
+<p>L'objet, qui échappait aux astronomes depuis 16 ans, n'était donc pas aussi introuvable qu'on le croyait. Il suffisait manifestement de parcourir les archives ouvertes avec une ténacité que peu d'humains acceptent de consacrer à une recherche aussi incertaine. Le fait que Claude ait accompli en quelques heures ce que personne n'avait su faire en plus d'une décennie interroge sur la manière dont l'IA redistribue les cartes de la découverte scientifique : la donnée existait, publique, accessible, mais personne n'avait eu le temps, la patience ou l'angle d'attaque pour la relier correctement.</p>
+<p>Le détail le plus savoureux de cette histoire tient à la coïncidence qui l'accompagne : au même moment, une équipe du MIT tenait le même objet sans le savoir. Les chercheurs l'avaient sous les yeux, peut-être dans un jeu de données trié selon des critères qui l'écartaient automatiquement, et il leur a fallu l'intrusion d'une IA et la curiosité naïve d'un étudiant pour que l'évidence éclate.</p>
+<p>On reste prudent sur la portée réelle de cette trouvaille — le texte ne précise pas si l'objet a été confirmé comme neuvième planète au sens astronomique du terme, ni si l'histoire s'arrête à cette première observation. Mais elle illustre un basculement : la rareté ne se trouve peut-être plus dans la collecte des données, mais dans l'attention qu'on leur porte. Et l'attention, désormais, se délègue.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/trouve-la-planete-9-l-ia-claude-fouille-notre-systeme-solaire-et-repere-un-autre-monde-qui-echappait-aux-astronomes-depuis-16-ans-n269426.html">Les Numériques — “Trouve la planète 9” : l'IA Claude fouille notre Système solaire et repère un autre monde qui échappait aux astronomes depuis 16 ans</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>TF1 ouvre des négociations exclusives pour racheter M6</title>
+      <link>https://sca64.github.io/news/articles/national-tf1-ouvre-des-negociations-exclusives-pour-racheter-m6.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-tf1-ouvre-des-negociations-exclusives-pour-racheter-m6</guid>
+      <pubDate>Thu, 10 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Quatre ans après une première tentative de rapprochement avortée , le groupe TF1 ouvre des négociations exclusives en vue de racheter M6.</description>
+      <content:encoded><![CDATA[<p>Quatre ans après une <a href="https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-tf1-ouvre-des-negociations-exclusives-pour-racheter-m6-quatre-ans-apres-une-premiere-tentative-de-rapprochement-avortee_6819856_3234.html">première tentative de rapprochement avortée</a>, le groupe TF1 ouvre des négociations exclusives en vue de racheter M6. L'opération viserait à créer un géant français de l'audiovisuel et du streaming gratuit, dont le chiffre d'affaires dépasserait 3,5 milliards d'euros, selon <a href="https://www.lefigaro.fr/medias/le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-quatre-ans-apres-une-premiere-tentative-avortee-de-rapprochement-20261209">Le Figaro</a>. Le calendrier annoncé pour concrétiser cette fusion porte sur l'échéance de 2028.</p>
+<p>TF1 se montre toutefois prudent : « Il n'existe aucune certitude quant à la réalisation d'une opération, ni quant à ses conditions », prévient le groupe dans un communiqué.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/economie/article/2026/12/10/le-groupe-tf1-ouvre-des-negociations-exclusives-pour-racheter-m6-quatre-ans-apres-une-premiere-tentative-de-rapprochement-avortee_6819856_3234.html">Le Monde — Le groupe TF1 ouvre des négociations exclusives pour racheter M6, quatre ans après une première tentative de rapprochement avortée</a></li>
+<li><a href="https://www.lefigaro.fr/medias/le-groupe-tf1-lance-un-projet-d-acquisition-de-m6-quatre-ans-apres-une-premiere-tentative-avortee-de-rapprochement-20261209">Le Figaro — Le groupe TF1 lance un projet d’acquisition de M6, quatre ans après une première tentative avortée de rapprochement</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tramontane à plus de 160 km/h : l'Aude placée en vigilance vents violents</title>
+      <link>https://sca64.github.io/news/articles/occitanie-tramontane-a-plus-de-160-km-h-l-aude-placee-en.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-tramontane-a-plus-de-160-km-h-l-aude-placee-en</guid>
+      <pubDate>Thu, 10 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Ce mercredi 9 décembre 2026, la tramontane a fait un retour qualifié de « violent » sur une bonne partie de l'Aude, avec des rafales dépassant déjà les 160 km/h enregistrées sur le territoire, selon un article d'Actu Occitanie .</description>
+      <content:encoded><![CDATA[<p>Ce mercredi 9 décembre 2026, la tramontane a fait un retour qualifié de « violent » sur une bonne partie de l'Aude, avec des rafales dépassant déjà les 160 km/h enregistrées sur le territoire, <a href="https://actu.fr/occitanie/narbonne_11262/des-rafales-de-vent-a-plus-de-160-km-h-deja-enregistrees-la-tramontane-fait-un-retour-violent-dans-l-aude_65156387.html">selon un article d'Actu Occitanie</a>.</p>
+<p>Météo France a déclenché une vigilance « vents violents » sur le département. Le phénomène touche notamment le secteur de Narbonne et les zones littorales et intérieures de l'Aude, régulièrement exposées à ce vent du nord sec et froid qui s'engouffre entre les contreforts de la Montagne Noire et les Pyrénées.</p>
+<p>Pour les habitants comme pour les autorités locales, cette vigilance rappelle l'exigence de prudence : risque de chutes de branches, de projection d'objets, conditions de circulation rendues difficiles sur les axes exposés. Les épisodes de tramontane violente rythment la vie dans cette partie de l'Occitanie, où le vent est un fait climatique quotidien, mais les rafales dépassant largement les 100 km/h restent des événements qui contraignent à une vigilance renforcée.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://actu.fr/occitanie/narbonne_11262/des-rafales-de-vent-a-plus-de-160-km-h-deja-enregistrees-la-tramontane-fait-un-retour-violent-dans-l-aude_65156387.html">Actu Occitanie — Des rafales de vent à plus de 160 km/h déjà enregistrées : la tramontane fait un retour "violent" dans l'Aude</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Notre salut  remporte le prix Louis-Delluc 2026</title>
       <link>https://sca64.github.io/news/articles/culture-notre-salut-remporte-le-prix-louis-delluc-2026.html</link>
