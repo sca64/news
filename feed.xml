@@ -5,9 +5,119 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:52:01 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:06:17 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Fool Night, l'anime qui expose la violence du sacrifice sur Netflix</title>
+      <link>https://sca64.github.io/news/articles/series-fool-night-l-anime-qui-expose-la-violence-du-sacrifice.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-fool-night-l-anime-qui-expose-la-violence-du-sacrifice</guid>
+      <pubDate>Fri, 11 Dec 2026 20:06:00 GMT</pubDate>
+      <description>Il existe un endroit dans le catalogue Netflix où la science-fiction ne se contente pas de décorer une histoire : un anime qui retourne la dystopie comme un gant et y laisse voir le sang.</description>
+      <content:encoded><![CDATA[<p>Il existe un endroit dans le catalogue Netflix où la science-fiction ne se contente pas de décorer une histoire : un anime qui retourne la dystopie comme un gant et y laisse voir le sang.</p>
+<p><a href="https://www.telerama.fr/series-tv/fool-night-sur-netflix-un-anime-qui-prend-la-dystopie-a-la-racine-0214_cri-7047231.php">Fool Night</a> pose un monde simple dans sa mécanique et insoutenable dans sa logique : une Terre privée de soleil, un oxygène qui s'épuise, et des humains qui acceptent d'être transformés en plantes contre de l'argent. Le contrat est clair, le prix est total, et personne ne détourne le regard.</p>
+<p>Ce qui distingue cette série, et ce que Télérama souligne avec justesse, c'est sa refus de l'atténuation. La critique parle d'un anime « résolument politique et sans concessions », qui « ose exposer la violence sociale et physique de ce sacrifice ». Pas de twist salvateur annoncé, pas de héros qui arrête la machine dans un dernier épisode : on est face à une mécanique de dépossession, filmée frontalement.</p>
+<p>L'expression « prendre la dystopie à la racine » résume bien le geste. Là où beaucoup de récits post-apocalyptiques se contentent d'un décor de fin du monde pour lancer une aventure, <em>Fool Night</em> fait de la structure économique du désespoir son sujet entier. L'anime ne demande pas au spectateur de compatir : il l'oblige à regarder le contrat.</p>
+<p>Une entrée franche dans le genre, pour ceux que les mondes fictifs trop confortables agacent.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/series-tv/fool-night-sur-netflix-un-anime-qui-prend-la-dystopie-a-la-racine-0214_cri-7047231.php">Télérama Séries — “Fool Night”, sur Netflix : un anime qui prend la dystopie à la racine</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dale Cooper reprend du service dans un jeu vidéo rétro</title>
+      <link>https://sca64.github.io/news/articles/culture-dale-cooper-reprend-du-service-dans-un-jeu-video-retro.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-dale-cooper-reprend-du-service-dans-un-jeu-video-retro</guid>
+      <pubDate>Fri, 11 Dec 2026 20:05:00 GMT</pubDate>
+      <description>Trente-six ans après sa diffusion, Twin Peaks s'apprête à investir un nouveau médium.</description>
+      <content:encoded><![CDATA[<p>Trente-six ans après sa diffusion, <em>Twin Peaks</em> s'apprête à investir un nouveau médium. La série culte de David Lynch aura bientôt droit à <a href="https://www.telerama.fr/series-tv/twin-peaks-l-agent-dale-cooper-va-reprendre-du-service-dans-un-jeu-video-retro-7034282.php">un jeu vidéo officiel</a>, fidèle à l'univers qui a fait sa réputation.</p>
+<p>L'adaptation prend la forme d'un jeu rétro, et naviguera entre deux registres qui ont précisément fait la singularité de la série : l'enquête policière et le thriller horrifique. L'agent Dale Cooper, personnage central de l'œuvre, y reprendra du service.</p>
+<p>Rien n'est précisé, dans la dépêche publiée par <em>Télérama</em>, sur la date de sortie, la plateforme ou le studio derrière ce projet. L'annonce reste pour l'instant une promesse : celle de retrouver l'atmosphère si particulière de <em>Twin Peaks</em> dans une forme interactive, là où le spectateur n'avait jusqu'ici que la possibilité de revoir les épisodes.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/series-tv/twin-peaks-l-agent-dale-cooper-va-reprendre-du-service-dans-un-jeu-video-retro-7034282.php">Télérama — “Twin Peaks” : l’agent Dale Cooper va reprendre du service dans un jeu vidéo rétro</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>La TRACE Act accusée de vouloir tuer les LLM ouverts</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-la-trace-act-accusee-de-vouloir-tuer-les-llm-ouverts.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-la-trace-act-accusee-de-vouloir-tuer-les-llm-ouverts</guid>
+      <pubDate>Fri, 11 Dec 2026 20:05:00 GMT</pubDate>
+      <description>Deux fils de discussion parmi les plus commentés du jour sur Hacker News portent la même accusation : les laboratoires d'IA de pointe, en partenariat avec le gouvernement américain, œuvreraient pour faire disparaître les modèles de langue à poids ouverts.</description>
+      <content:encoded><![CDATA[<p>Deux fils de discussion parmi les plus commentés du jour sur Hacker News portent la même accusation : les laboratoires d'IA de pointe, en partenariat avec le gouvernement américain, œuvreraient pour faire disparaître les modèles de langue à poids ouverts.</p>
+<p>Le premier fil, qui a rassemblé 1 509 points et 732 commentaires, pointe vers un article du blog Substack d'impidev, dont le titre accuse directement le PDG d'Anthropic, Dario Amodei, de vouloir « détruire les LLM ouverts » par le biais d'une legislation appelée <a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">TRACE Act</a>. Le second fil, soutenu par 894 points et 465 commentaires, relaye un <a href="https://twitter.com/franzbruckhoff/status/2130839147124519241">message de @franzbruckhoff sur X</a> qui parle, textuellement, d'un complot entre « le gouvernement américain et les laboratoires d'IA de pointe pour tuer les modèles d'IA à poids ouverts ».</p>
+<p>Ce qui frappe, à lire les deux fils, ce n'est pas tant la substance du projet de loi — les dépêches n'en détaillent pas le contenu — que l'ampleur de la réaction communautaire. Près de 1 200 commentaires cumulés sur Hacker News témoignent d'un écosystème de développeurs et de chercheurs qui se sentent directement menacés. Les modèles à poids ouverts sont, pour beaucoup, le socle sur lequel ils construisent des outils locaux, des pipelines de fine-tuning ou des systèmes libres de toute dépendance à une API propriétaire.</p>
+<p>Les discussions en ligne, telles qu'elles apparaissent dans ces dépêches, formulent des accusations de collusion entre pouvoir législatif et industriels, sans que les textes législatifs eux-mêmes ne soient cités ou résumés dans les éléments qui nous parviennent. Le ton est celui de l'indignation ; la méthode, celle de la question pointée d'un point d'interrogation dans le titre de l'article original — un signe que l'auteur lui-même place son hypothèse dans le registre de la suspicion autant que de la démonstration.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">Hacker News (100 points et plus) — Dario Amodei wants to destroy open LLMs through the TRACE Act?</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50852005">https://news.ycombinator.com/item?id=50852005</a></li>
+<li><a href="https://twitter.com/franzbruckhoff/status/2130839147124519241">Hacker News (100 points et plus) — US govt and frontier AI labs plotting to kill off open</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50847856">https://news.ycombinator.com/item?id=50847856</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI présente GPT-6.3 Astra, son nouveau modèle phare</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-openai-presente-gpt-6-3-astra-son-nouveau-modele-phare.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-openai-presente-gpt-6-3-astra-son-nouveau-modele-phare</guid>
+      <pubDate>Fri, 11 Dec 2026 20:05:00 GMT</pubDate>
+      <description>OpenAI a dévoilé GPT-6.3 Astra , présenté par l'entreprise comme son nouveau modèle phare destiné aux tâches de travail les plus complexes.</description>
+      <content:encoded><![CDATA[<p>OpenAI a dévoilé <a href="https://openai.com/index/introducing-gpt-6-3-astra">GPT-6.3 Astra</a>, présenté par l'entreprise comme son nouveau modèle phare destiné aux tâches de travail les plus complexes. L'annonce a suscité un accueil massif sur Hacker News, où le fil de discussion a rapidement franchi les 390 points et rassemblé 178 commentaires.</p>
+<p>Le positionnement d'Astra, formulé sobrement en anglais par la formule « our new flagship model for your hardest work », tranche avec le rythme habituel des lancements, qui privilégient d'ordinaire une démonstration chiffrée ou un classement sur un benchmark. La page d'annonce se limite en effet à cette seule phrase de présentation, sans détailler de scores ni de cas d'usage précis.</p>
+<p>Un premier retour d'application concrète est toutefois disponible. <a href="https://openai.com/business/customer-stories/mozilla-firefox-security">Mozilla a rapporté avoir détecté 146 bugs dans Firefox en environ trois semaines de tests avec GPT-6 Cyber</a>. OpenAI précise que les ingénieurs du navigateur évaluent les résultats et relisent les correctifs avant qu'ils n'atteignent les utilisateurs. Ce chiffre, bien que modeste à l'échelle d'un navigateur aussi étendu que Firefox, marque une étape dans l'intégration d'outils d'IA dans un flux de sécurité déjà industrialisé, où chaque rapport doit être trié, reproduit et corrigé par une équipe humaine.</p>
+<p>L'absence, pour l'heure, de données de comparaison détaillées entre Astra et les versions précédentes alimente d'ailleurs les échanges dans les commentaires d'Hacker News, où certains s'interrogent sur la méthode d'évaluation retenue. Le modèle est en tout cas désormais en ligne, et la vraie confrontation avec les besoins réels des équipes de développement ne fait que commencer.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI News — Introducing GPT‑6.3 Astra</a></li>
+<li><a href="https://openai.com/business/customer-stories/mozilla-firefox-security">OpenAI News — How Mozilla used GPT</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50857431">https://news.ycombinator.com/item?id=50857431</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>L'IA générative reste marginale dans les tâches quotidiennes au travail</title>
+      <link>https://sca64.github.io/news/articles/techno-l-ia-generative-reste-marginale-dans-les-taches.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-l-ia-generative-reste-marginale-dans-les-taches</guid>
+      <pubDate>Fri, 11 Dec 2026 20:05:00 GMT</pubDate>
+      <description>L'OCDE, associée à Google et Ipsos, a mené une étude mondiale sur la place réelle de l'IA générative dans le travail.</description>
+      <content:encoded><![CDATA[<p>L'OCDE, associée à Google et Ipsos, a mené une étude mondiale sur la place réelle de l'IA générative dans le travail. Le constat est net : malgré une adoption grand public massive, les outils d'IA générative ne sont pas si utilisés que ça dans les tâches quotidiennes au travail.</p>
+<p>La plupart des personnes actives n'utilisent tout simplement pas ces outils dans leurs tâches professionnelles au quotidien. Le décalage entre le bruit médiatique entourant l'IA générative et sa présence effective dans les routines de travail apparaît, sous la plume de cette étude, comme un écart tangible.</p>
+<p>Ce résultat interroge la façon dont le débat sur l'IA en entreprise est structuré. Les annonces d'intégration, les partenariats entre grands groupes et fournisseurs de modèles, les transformations promises des organisations : tout cela repose sur une adoption que la réalité du terrain ne confirme pas encore au quotidien de la plupart des actifs.</p>
+<p>L'étude ne dit pas que l'IA générative est inutile en entreprise. Elle dit que, pour la majorité des personnes actives, elle ne fait pas encore partie de la journée de travail ordinaire. Cette nuance, souvent gommée dans les présentations optimistes ou alarmistes de la « révolution IA » au bureau, mérite d'être rappelée.</p>
+<p><a href="https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/">La dépêche de Next résume les conclusions de cette étude OCDE-Google-Ipsos</a>.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/">Next — L’IA générative en entreprise : une utilisation pour des tâches superficielles</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Le pont du Génie fermé trois mois à Bayonne pour rénovation</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-le-pont-du-genie-ferme-trois-mois-a-bayonne-pour.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-le-pont-du-genie-ferme-trois-mois-a-bayonne-pour</guid>
+      <pubDate>Fri, 11 Dec 2026 20:04:00 GMT</pubDate>
+      <description>La ville de Bayonne engage un chantier de rénovation du pont du Génie , ouvrage qui enjambe la Nive entre la tour de Sault et le Conseil départemental.</description>
+      <content:encoded><![CDATA[<p>La ville de Bayonne engage un chantier de rénovation du <a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/bayonne-le-pont-du-genie-sera-completement-ferme-pendant-trois-mois-le-temps-de-le-renover-8836984?at_medium=lien_RSS&amp;amp;at_locale=41">pont du Génie</a>, ouvrage qui enjambe la Nive entre la tour de Sault et le Conseil départemental. La fermeture sera totale pour la circulation automobile : le pont sera coupé du 4 janvier au 5 avril 2027, soit trois mois d'interruption.</p>
+<p>C'est un axe structurant du quotidien bayonnais : tous les jours, entre 6 000 et 8 000 véhicules empruntent cette traversée. L'annonce ne manquera pas de peser sur les trajets pendulaires et les dessertes du centre-ville, sans que la dépêche ne précise pour l'heure de plan de circulation alternatif.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/bayonne-le-pont-du-genie-sera-completement-ferme-pendant-trois-mois-le-temps-de-le-renover-8836984?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — Bayonne : le pont du Génie sera complètement fermé pendant trois mois le temps de le rénover</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Budget 2027 : le 49.3 engagé, le RN écarte la censure</title>
+      <link>https://sca64.github.io/news/articles/national-budget-2027-le-49-3-engage-le-rn-ecarte-la-censure.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-budget-2027-le-49-3-engage-le-rn-ecarte-la-censure</guid>
+      <pubDate>Fri, 11 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Le gouvernement a engagé sa responsabilité vendredi sur le projet de budget 2027, en déposant 118 nouveaux amendements avant de recourir à l'article 49.3, selon Le Monde .</description>
+      <content:encoded><![CDATA[<p>Le gouvernement a engagé sa responsabilité vendredi sur le projet de budget 2027, en déposant 118 nouveaux amendements avant de recourir à l'article 49.3, <a href="https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-la-copie-finale-de-sebastien-lecornu-avant-de-faire-adopter-le-texte-par-le-biais-du-49-3_6820729_823448.html">selon Le Monde</a>. Pour tenir le déficit, Sébastien Lecornu compte relever la taxe sur les grandes entreprises et ponctionner lourdement la Caisse des dépôts. Le redressement des comptes viendra surtout des impôts et taxes.</p>
+<p>L'adoption paraît désormais en bonne voie. Le chef de file budgétaire du Rassemblement national, Jean-Philippe Tanguy, a affirmé vendredi que le RN n'avait « pas de raison de censurer » le gouvernement sur le budget de l'État, ouvrant la voie à l'adoption définitive des textes budgétaires d'ici la fin de semaine prochaine. Sébastien Lecornu s'est pour sa part félicité que « la perspective d'une crise financière est, à cette heure, écartée », selon <a href="https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-et-jean-luc-melenchon-attendus-aux-antilles-marine-le-pen-a-la-reunion-et-mayotte-20261211">Le Figaro</a>.</p>
+<p>Ce budget s'appuie sur des hypothèses révisées à la baisse : mercredi 9 décembre, le gouvernement avait déjà abaissé sa prévision de croissance pour 2027, de 1 % à 0,5 %. Bercy étaye par ailleurs ses nouvelles prévisions en matière d'inflation, de taux d'intérêt et de prix de l'énergie, comme le détaille <a href="https://www.lefigaro.fr/conjoncture/inflation-taux-d-interet-prix-de-l-energie-bercy-etaye-ses-nouvelles-previsions-pour-l-annee-2027-20261211">Le Figaro</a>.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-la-copie-finale-de-sebastien-lecornu-avant-de-faire-adopter-le-texte-par-le-biais-du-49-3_6820729_823448.html">Le Monde — Budget 2027 : la copie finale de Sébastien Lecornu avant de faire adopter le texte par le biais du 49.3</a></li>
+<li><a href="https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-emmanuel-macron-et-jean-luc-melenchon-attendus-aux-antilles-marine-le-pen-a-la-reunion-et-mayotte-20261211">Le Figaro — EN DIRECT - Non-censure annoncée du RN : «La perspective d’une crise financière est, à cette heure, écartée», salue Sébastien Lecornu</a></li>
+<li><a href="https://www.lefigaro.fr/conjoncture/inflation-taux-d-interet-prix-de-l-energie-bercy-etaye-ses-nouvelles-previsions-pour-l-annee-2027-20261211">Le Figaro — Inflation, taux d’intérêt, prix de l’énergie : Bercy étaye ses nouvelles prévisions pour l’année 2027</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Couperet judiciaire pour Marine Le Pen avant la présidentielle de 2027</title>
       <link>https://sca64.github.io/news/articles/national-couperet-judiciaire-pour-marine-le-pen-avant-la.html</link>
