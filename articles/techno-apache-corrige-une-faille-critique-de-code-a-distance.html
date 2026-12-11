@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apache corrige une faille critique de code à distance dans HTTP/2 — News</title>
+<meta name="description" content="La fondation Apache a publié le 9 décembre 2026 la version 2.4.72 de son serveur HTTP, une mise à jour qui colmate quatorze vulnérabilités.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>Apache corrige une faille critique de code à distance dans HTTP/2</h1>
+<time datetime="2026-12-11T05:46:00.000Z">11 décembre 2026</time>
+<p>La fondation Apache a publié le 9 décembre 2026 la version 2.4.72 de son serveur HTTP, une mise à jour qui colmate quatorze vulnérabilités. Parmi celles-ci, une est classée critique et quatre sont jugées importantes, mais c'est la plus grave qui mérite une attention immédiate de la part des administrateurs système.</p>
+<p>La faille se niche dans mod_http2, le module qui implémente le protocole HTTP/2 dans Apache. Selon <a href="https://next.ink/273523/apache-corrige-une-nouvelle-faille-critique-dans-son-module-http-2/">le bulletin publié par la fondation</a>, elle peut mener à une exécution de code à distance sans aucune authentification. Autrement dit, un attaquant se trouvant sur le réseau peut prendre le contrôle du serveur sans posséder le moindre identifiant, à une condition près : que la résolution DNS inverse soit activée sur la machine vulnérable.</p>
+<p>Cette condition réduit mécaniquement la surface d'exposition, mais ne doit pas rassurer outre mesure. La résolution DNS inverse reste une pratique courante dans un certain nombre de configurations, notamment pour des besoins de journalisation ou d'authentification par hostname. Pour ces installations, la mise à jour vers la 2.4.72 relève de l'urgence opérationnelle.</p>
+<p>Quatorze vulnérabilités corrigées en une seule version, c'est aussi un signal sur le rythme de travail du projet. Les administrateurs qui repoussent systématiquement les montées de version mineures accumulent un retard qui, dans le cas d'Apache, se traduit par des failles potentiellement exploitées bien avant que la correction n'arrive jusqu'à eux. Si la résolution DNS inverse n'est pas strictement nécessaire sur vos serveurs, la désactiver constitue en attendant un moyen de réduire le risque lié à ce module précis, sans pour autant remplacer la mise à jour.</p>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>
