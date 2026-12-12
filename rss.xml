@@ -5,9 +5,98 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:48:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:03:13 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Welsh &amp; Shedar : une série Ankama née il y a près de quinze ans</title>
+      <link>https://sca64.github.io/news/articles/series-welsh-shedar-une-serie-ankama-nee-il-y-a-pres-de.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-welsh-shedar-une-serie-ankama-nee-il-y-a-pres-de</guid>
+      <pubDate>Sat, 12 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Quinze ans, presque.</description>
+      <content:encoded><![CDATA[<p>Quinze ans, presque. C'est le temps qu'il aura fallu à <a href="https://www.numerama.com/pop-culture/2399481-un-projet-abandonne-puis-une-classe-dans-trois-jeux-la-drole-de-trajectoire-de-welsh-shedar-la-nouvelle-serie-dankama.html">Welsh &amp; Shedar</a> pour passer du statut de projet avorté à celui de série diffusée. Imaginée par ToT, cofondateur d'Ankama, cette création a d'abord trouvé sa voie par un chemin détourné : elle a nourri l'arrivée des Bellaphones dans trois jeux du studio, DOFUS, DOFUS Touch et Wakfu, avant de devenir à part entière un programme audiovisuel.</p>
+<p>La trajectoire est singulière. Un projet de série abandonné finit par infuser l'univers interactif d'un éditeur, puis revient sur le devant de la scène sous sa forme première. Pauline Plaisant, directrice de la stratégie du studio, a expliqué à Numerama la mécanique de ce va-et-vient entre jeux et séries, qui caractérise la façon dont Ankama articule ses différents formats narratifs.</p>
+<p>Cette histoire de résurrection n'est pas sans écho avec les autres productions du secteur : elle rappelle que, dans les studios de jeux vidéo français, une idée « mise au tiroir » n'est pas toujours perdue — elle mute, se fragmente, se réinvente à travers les franchises avant de redevenir visible sous un autre angle.</p>
+<p>Welsh &amp; Shedar rejoint ainsi un paysage de séries françaises adaptées ou issues de jeux vidéo qui ne cesse de s'étoffer, et confirme qu'Ankama continue de tisser des liens serrés entre ses univers ludiques et ses adaptations animées.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.numerama.com/pop-culture/2399481-un-projet-abandonne-puis-une-classe-dans-trois-jeux-la-drole-de-trajectoire-de-welsh-shedar-la-nouvelle-serie-dankama.html">Numerama Séries — Un projet abandonné, puis une classe dans trois jeux : la drôle de trajectoire de Welsh &amp; Shedar, la nouvelle série d’Ankama</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Le figurant flou de 665 films, devenu vedette d'un documentaire</title>
+      <link>https://sca64.github.io/news/articles/culture-le-figurant-flou-de-665-films-devenu-vedette-d-un.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-le-figurant-flou-de-665-films-devenu-vedette-d-un</guid>
+      <pubDate>Sat, 12 Dec 2026 20:02:00 GMT</pubDate>
+      <description>L'histoire tient du jeu de piste obsessionnel.</description>
+      <content:encoded><![CDATA[<p>L'histoire tient du jeu de piste obsessionnel. Des cinéphiles se sont pris de passion pour un figurant repéré dans 665 films entre 1928 et 1967, un visage flou au second plan, que personne n'avait jamais vraiment regardé. Qui était-il ? La question a fini par mériter un documentaire, <a href="https://www.telerama.fr/television/la-filature-de-monsieur-027-figurant-flou-devenu-la-vedette-d-un-documentaire-fou-7034305.php">*Monsieur 027*</a>, à voir ce samedi sur Ciné+ Classic.</p>
+<p>Christophe Bier, auteur d'un pavé consacré à cet inconnu quasi invisible et co-auteur du film, relate cette traque de plus de quarante ans de pellicule. Près d'un demi-siècle de cinéma où un seul homme, sans doute jamais crédité, traverse les décors sans qu'on le remarque — jusqu'à ce que quelques regards aiguisés décident de le compter, film après film, jusqu'à réunir un chiffre proprement vertigineux.</p>
+<p>C'est ce qui rend l'affaire si troublante : la persistance silencieuse d'un corps dans un cadre, sa capacité à disparaître à l'infini sous les yeux de millions de spectateurs, puis la manière dont une poignée de passionnés transforment cette absence en sujet. Le documentaire suit cette filature, le glissement d'un rien-perçu vers un personnage, et interroge ce que le cinéma doit à ses centaines de silhouettes muettes — jusqu'à ce que l'une d'entre elles finisse par occuper tout le plan.</p>
+<p>On ne saura pas grand-chose de plus ici sur l'identité réelle de l'homme, ni sur les titres des films où il apparaît. Mais c'est peut-être l'objet même du récit : moins la révélation d'un nom que le vertige d'une accumulation, le sentiment qu'il suffit d'un chiffre — 665, 1928, 1967 — pour qu'un fantôme devienne quelqu'un.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/television/la-filature-de-monsieur-027-figurant-flou-devenu-la-vedette-d-un-documentaire-fou-7034305.php">Télérama — La filature de “Monsieur 027”, figurant flou devenu la vedette d’un documentaire fou</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>GitLab glisse des consignes cachées pour guider les agents IA</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-gitlab-glisse-des-consignes-cachees-pour-guider-les.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-gitlab-glisse-des-consignes-cachees-pour-guider-les</guid>
+      <pubDate>Sat, 12 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Depuis GitLab 19.2, déployé en juillet 2026, chaque page de ticket — qu'il s'agisse d'une issue ou d'un work item — intègre un bloc HTML caché contenant des consignes destinées aux agents d'intelligence artificielle.</description>
+      <content:encoded><![CDATA[<p>Depuis GitLab 19.2, déployé en juillet 2026, chaque page de ticket — qu'il s'agisse d'une <em>issue</em> ou d'un <em>work item</em> — intègre un bloc HTML caché contenant des consignes destinées aux agents d'intelligence artificielle. Cette pratique, <a href="https://intelligence-artificielle.developpez.com/actu/390051/Gitlab-injecte-des-prompts-sur-chaque-instance-Le-service-en-ligne-justifie-la-manoeuvre-sujette-a-controverse-par-la-necessite-d-orienter-le-comportement-des-agents-d-intelligence-artificielle/">révélée publiquement le 10 décembre 2026</a>, touche chaque instance du service en ligne.</p>
+<p>GitLab justifie cette manoeuvre, qualifiée de « sujette à controverse » par <em>Developpez</em>, par la nécessité d'orienter le comportement des agents IA. La plateforme estime pouvoir modifier, de façon invisible pour l'utilisateur qui rédige un ticket, les instructions que lira tout agent chargé de l'analyser ou d'agir sur son contenu.</p>
+<p>La question, qui dépasse le cas GitLab, est celle du contrôle du contexte dans lequel un agent travaille. Un développeur rédige un ticket en supposant que l'agent qui en prendra connaissance traitera le texte qu'il a écrit. Or, en injectant des consignes invisibles, la plateforme modifie ce texte de façon unilatérale. L'agent reçoit ainsi des ordres qui n'ont pas été vus, et donc pas validés, par l'auteur du contenu.</p>
+<p>Le point est plus large qu'une simple querelle d'affichage. Tant que les agents IA interviennent dans les tickets, les pull requests et les workflows de développement, se pose la question de qui écrit les consignes que ces agents exécutent. Le développeur qui soumet un <em>bug report</em> n'a pas choisi que son texte soit enrichi, sans son accord, d'une couche d'instructions venue de la plateforme. Et rien, dans les faits rapportés, n'indique que l'utilisateur puisse désactiver ce mécanisme ou en voir la teneur.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390051/Gitlab-injecte-des-prompts-sur-chaque-instance-Le-service-en-ligne-justifie-la-manoeuvre-sujette-a-controverse-par-la-necessite-d-orienter-le-comportement-des-agents-d-intelligence-artificielle/">Developpez — Gitlab injecte des prompts sur chaque instance. Le service en ligne justifie la manuvre sujette à controverse par la nécessité d'orienter le comportement des agents d'intelligence artificielle</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Les mines de charbon de l'Arctique russe, futures data centers IA</title>
+      <link>https://sca64.github.io/news/articles/techno-les-mines-de-charbon-de-l-arctique-russe-futures-data.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-les-mines-de-charbon-de-l-arctique-russe-futures-data</guid>
+      <pubDate>Sat, 12 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Vladimir Poutine a une idée pour recycler l'héritage minier de l'Arctique : transformer les mines de charbon en centres de données souterrains dédiés à l'intelligence artificielle .</description>
+      <content:encoded><![CDATA[<p>Vladimir Poutine a une idée pour recycler l'héritage minier de l'Arctique : transformer les mines de charbon en <a href="https://www.lesnumeriques.com/intelligence-artificielle/vladimir-poutine-veut-profiter-du-froid-glacial-de-l-arctique-et-transformer-les-mines-de-charbon-en-centres-de-donnees-dedies-a-l-ia-avec-l-aide-des-etats-unis-n269552.html">centres de données souterrains dédiés à l'intelligence artificielle</a>. Le président russe mise sur deux atouts géographiques pour réduire les coûts de fonctionnement de ces installations : le froid glacial de la région et le prix de l'énergie.</p>
+<p>L'initiative va au-delà d'un simple projet industriel national. Poutine propose aux entreprises des États-Unis de participer à la construction et à l'exploitation de ces data centers enfouis, un geste qui dessine, dans les faits, une forme de coopération technologique américano-russe dans un secteur pourtant marqué par les tensions géopolitiques et les restrictions sur les puces.</p>
+<p>Reste à savoir si l'appel sera entendu. Le projet suppose, par ailleurs, que des cavités minières inadaptées à l'origine puissent répondre aux exigences de refroidissement, de sécurité et de connectivité d'une infrastructure de calcul moderne. Les dépêches du jour n'apportent pas de précision sur le calendrier, l'échelle envisagée ou les réactions des entreprises américaines sollicitées.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/vladimir-poutine-veut-profiter-du-froid-glacial-de-l-arctique-et-transformer-les-mines-de-charbon-en-centres-de-donnees-dedies-a-l-ia-avec-l-aide-des-etats-unis-n269552.html">Les Numériques — Vladimir Poutine veut profiter du froid glacial de l'Arctique et transformer les mines de charbon en centres de données dédiés à l'IA avec l'aide des États</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Après le fisc, la direction générale du Trésor visée par une cyberattaque</title>
+      <link>https://sca64.github.io/news/articles/national-apres-le-fisc-la-direction-generale-du-tresor-visee.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-apres-le-fisc-la-direction-generale-du-tresor-visee</guid>
+      <pubDate>Sat, 12 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Le ministère de l'économie a annoncé que la direction générale du Trésor était à son tour victime d'une cyberattaque , prolongeant une série de piratages qui frappe Bercy.</description>
+      <content:encoded><![CDATA[<p>Le ministère de l'économie a annoncé que la direction générale du Trésor était à son tour <a href="https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html">victime d'une cyberattaque</a>, prolongeant une série de piratages qui frappe Bercy. Selon le Figaro, « des services » du système informatique de la direction du Trésor ont été « mis hors ligne de manière préventive pour la durée des investigations ».</p>
+<p>L'attaque intervient à peine quelques jours après une décision de la Commission nationale de l'informatique et des libertés (Cnil). Jeudi, celle-ci avait <a href="https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html">mis en demeure la direction générale des finances publiques</a> pour « de nombreux manquements ». Cette mise en demeure faisait suite à deux intrusions survenues cet été au sein du fisc, qui avaient conduit au vol des données de près de 1 million de particuliers et professionnels.</p>
+<p>Ainsi, en l'espace de quelques mois, ce sont deux directions essentielles de Bercy qui se trouvent touchées par des intrusions numériques : le fisc d'abord, la Trésor ensuite. Le caractère préventif de la mise hors ligne des services du Trésor suggère que les autorités cherchent à contenir la propagation avant de déterminer l'étendue exacte de la compromission.</p>
+<p>Ce qui frappe dans cette affaire, c'est sa dimension cumulatif. La Cnil reprochait déjà au fisc des manquements significatifs en matière de protection des données ; il semblerait que ces failles, ou d'autres du même ordre, aient permis la répétition de l'incident au sein d'une autre direction du même ministère. Les données personnelles d'un million de contribuables ont déjà été dérobées, et le périmètre de la nouvelle attaque reste, à ce stade, non chiffré dans les dépêches.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/pixels/article/2026/12/12/la-direction-generale-du-tresor-a-son-tour-visee-par-une-cyberattaque-annonce-le-ministere-de-l-economie_6821192_4408996.html">Le Monde — La direction générale du Trésor à son tour visée par une cyberattaque, annonce le ministère de l’économie</a></li>
+<li><a href="https://www.lefigaro.fr/conjoncture/piratage-en-serie-a-bercy-apres-le-fisc-la-direction-generale-du-tresor-a-son-tour-victime-d-une-cyberattaque-20261212">Le Figaro — Piratages en série à Bercy : après le Fisc, la direction générale du Trésor à son tour victime d’une cyberattaque</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bayonne : une mobilisation contre l'influence de Vincent Bolloré</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-bayonne-une-mobilisation-contre-l-influence-de-vincent.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-bayonne-une-mobilisation-contre-l-influence-de-vincent</guid>
+      <pubDate>Sat, 12 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Un peu plus de 200 personnes se sont rassemblées samedi 12 décembre devant le magasin Relay de la gare de Bayonne, à l'appel du collectif Ostia et des Soulèvements de la Terre.</description>
+      <content:encoded><![CDATA[<p>Un peu plus de 200 personnes se sont rassemblées samedi 12 décembre devant le magasin Relay de la gare de Bayonne, à l'appel du collectif Ostia et des Soulèvements de la Terre. Les manifestants dénoncent la place du groupe Bolloré dans les gares, rapporte <a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/a-bayonne-une-mobilisation-contre-l-influence-de-vincent-bollore-devant-le-magasin-relay-de-la-gare-4815086?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque</a>.</p>
+<p>Le choix du lieu n'est pas anodin : le magasin Relay, présent dans les gares SNCF, appartient au groupe Bolloré. C'est cette implantation dans l'espace ferroviaire que les deux collectifs organisateurs entendent contester. Le rassemblement s'est tenu devant la devanture du Relay de la gare bayonnaise, un carrefour de passage en cette période de fin d'année.</p>
+<p>Le collectif Ostia et les Soulèvements de la Terre portent ensemble ce message contre l'influence du groupe Bolloré. Le titre de la dépêche parle d'une mobilisation contre l'*« influence »* de Vincent Bolloré, sans que le texte ne détaille davantage les griefs formulés par les participants au-delà de la présence du groupe dans les gares.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/a-bayonne-une-mobilisation-contre-l-influence-de-vincent-bollore-devant-le-magasin-relay-de-la-gare-4815086?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — À Bayonne, une mobilisation contre l’influence de Vincent Bolloré devant le magasin Relay de la gare</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>GPT-6.3 Astra : OpenAI resserre l'écart face à Claude à coût réduit</title>
       <link>https://sca64.github.io/news/articles/dev-ia-gpt-6-3-astra-openai-resserre-l-ecart-face-a-claude-a.html</link>
