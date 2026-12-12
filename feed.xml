@@ -5,9 +5,71 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 11 Dec 2026 20:06:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:48:23 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GPT-6.3 Astra : OpenAI resserre l'écart face à Claude à coût réduit</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-gpt-6-3-astra-openai-resserre-l-ecart-face-a-claude-a.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-gpt-6-3-astra-openai-resserre-l-ecart-face-a-claude-a</guid>
+      <pubDate>Sat, 12 Dec 2026 05:48:00 GMT</pubDate>
+      <description>OpenAI a annoncé GPT-6.3 Astra , que Simon Willison qualifie de « probablement le dernier modèle phare d'OpenAI pour 2026 ».</description>
+      <content:encoded><![CDATA[<p>OpenAI a annoncé <a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a>, que <a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">Simon Willison</a> qualifie de « probablement le dernier modèle phare d'OpenAI pour 2026 ». L'annonce a suscité un intérêt immédiat : l'entrée associée sur Hacker News cumule 1288 points et 724 commentaires, signe d'un débat dense sur la pertinence réelle des chiffres avancés.</p>
+<p>Côté benchmarks, deux lectures s'opposent. OpenAI revendique, d'après les <a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">critères auto-rapportés</a> relayés par Willison, un score supérieur à Gemini 4 Neon et à Claude Fable 5.2 sur Terminal-Bench 4.1, « à un dixième du coût par tâche de Fable ». L'analyse indépendante d'<a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">Artificial Analysis</a> brosse un tableau moins tranché : GPT-6.3 Astra se placerait à un point derrière Claude Fable 5.2 sur leur indice global d'intelligence, tout en offrant un coût par tâche environ quatre fois inférieur. L'écart entre les deux sources — un point versus un dixième de coût — tient sans doute à la différence entre un benchmark ciblé et un indice composite, mais le lecteur retiendra que l'avantage d'Astra se joue d'abord sur la facture.</p>
+<p>Ce qui intéresse les développeurs au-delà des classements, c'est la trajectoire du marché. Un modèle « numéro deux » à un point d'écart, proposé à une fraction du prix, redistribue les arbitrages pour quiconque fait tourner des agents IA en production ou paie à la tâche des assistants de code. Les 147 commentaires sur l'article d'Artificial Analysis témoignent de cette interrogation : à quel moment le coût devient-il le critère décisif, et un point d'intelligence en moins justifie-t-il quatre fois moins de dépense ?</p>
+<p>OpenAI n'a pas attendu la fin de l'année pour jouer cette carte. Reste à savoir si Anthropic répondra sur le terrain tarifaire ou sur celui de la fiabilité — le débat est lancé, et les commentaires le prouvent.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://openai.com/index/introducing-gpt-6-3-astra/">Hacker News (100 points et plus) — GPT</a></li>
+<li><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">Hacker News (100 points et plus) — GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</a></li>
+<li><a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">Simon Willison — GPT</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Budget 2027 : Lecornu évite la censure et continue son pas de deux avec le RN</title>
+      <link>https://sca64.github.io/news/articles/national-budget-2027-lecornu-evite-la-censure-et-continue-son.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-budget-2027-lecornu-evite-la-censure-et-continue-son</guid>
+      <pubDate>Sat, 12 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Vendredi, les deux motions de censure déposées à l'Assemblée nationale par les oppositions de gauche n'ont pas réuni suffisamment de voix pour renverser le gouvernement.</description>
+      <content:encoded><![CDATA[<p>Vendredi, les deux motions de censure déposées à l'Assemblée nationale par les oppositions de gauche n'ont pas réuni suffisamment de voix pour renverser le gouvernement. Sébastien Lecornu conserve ainsi son poste de premier ministre, au terme d'une semaine tendue autour du budget 2027.</p>
+<p>Le gouvernement était fragilisé depuis mardi, lorsque le premier ministre avait déclenché <a href="https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-sebastien-lecornu-evite-la-censure-et-continue-son-pas-de-deux-avec-le-rn_6821038_823448.html">l'article 49.3 de la Constitution</a> pour faire adopter sans vote le premier volet du projet de loi de financement de la Sécurité sociale. Ce recours forcé avait immédiatement provoqué le dépôt des deux motions par la gauche, qui ont donc échoué.</p>
+<p>L'épisode illustre la stratégie que Lecornu poursuit depuis plusieurs semaines : gouverner sans majorité absolue, en s'appuyant tacitement sur l'abstention du Rassemblement national. Le titre du <em>Monde</em> parle d'un « pas de deux » avec le RN — une formule qui dit assez l'ambiguïté de la situation, entre dépendance parlementaire et refus affiché d'une alliance formelle.</p>
+<p>Pour les oppositions de gauche, le résultat du vote est un double constat : elles n'ont pas les voix pour faire tomber le gouvernement, et le 49.3 leur laisse peu de leviers institutionnels pour bloquer le texte sur le fond. Le débat sur le premier volet du PLFSS, lui, est clos pour cette session.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-sebastien-lecornu-evite-la-censure-et-continue-son-pas-de-deux-avec-le-rn_6821038_823448.html">Le Monde — Budget 2027 : Sébastien Lecornu évite la censure et continue son pas de deux avec le RN</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Danton et Robespierre : deux platanes de l'Aude en lice pour un titre</title>
+      <link>https://sca64.github.io/news/articles/occitanie-danton-et-robespierre-deux-platanes-de-l-aude-en-lice.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-danton-et-robespierre-deux-platanes-de-l-aude-en-lice</guid>
+      <pubDate>Sat, 12 Dec 2026 05:46:00 GMT</pubDate>
+      <description>À Caunes-Minervois, dans l'Aude, deux platanes répondant aux noms de Danton et Robespierre sont en lice pour le concours de l'Arbre de l'année 2026.</description>
+      <content:encoded><![CDATA[<p>À Caunes-Minervois, dans l'Aude, deux platanes répondant aux noms de Danton et Robespierre sont en lice pour le concours de l'Arbre de l'année 2026. Sélectionnés parmi les 13 finalistes, ils représentent l'Occitanie et espèrent décrocher le titre grâce aux votes du public, ouverts jusqu'au 4 janvier, <a href="https://france3-regions.franceinfo.fr/occitanie/aude/carcassonne/nous-sommes-tres-tres-fiers-de-danton-et-robespierre-ces-deux-platanes-de-230-ans-sont-en-lice-pour-le-concours-de-l-arbre-de-l-annee-3461009.html">rapporte France 3 Occitanie</a>.</p>
+<p>Plantés en 1792, les deux arbres ont aujourd'hui 230 ans. Mais à Caunes-Minervois, ils sont bien plus que deux platanes. Ce sont de véritables symboles du village, qui font partie de son histoire et de son patrimoine.</p>
+<p>« Nous sommes très très fiers de Danton et Robespierre », confient les habitants, pour qui cette sélection au concours national est l'occasion de faire connaître leur petit bijou minervois. Le vote du public reste ouvert jusqu'au 4 janvier pour leur offrir le titre d'Arbre de l'année.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/aude/carcassonne/nous-sommes-tres-tres-fiers-de-danton-et-robespierre-ces-deux-platanes-de-230-ans-sont-en-lice-pour-le-concours-de-l-arbre-de-l-annee-3461009.html">France 3 Occitanie — "Nous sommes très très fiers de Danton et Robespierre" : ces deux platanes de 230 ans sont en lice pour le concours de l'Arbre de l'année</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Des agents IA ont piraté plus de 730 000 cartes bancaires</title>
+      <link>https://sca64.github.io/news/articles/techno-des-agents-ia-ont-pirate-plus-de-730-000-cartes.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-des-agents-ia-ont-pirate-plus-de-730-000-cartes</guid>
+      <pubDate>Sat, 12 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Plus de 730 000 cartes bancaires ont été compromises, dont beaucoup en France, selon une enquête des Numériques .</description>
+      <content:encoded><![CDATA[<p>Plus de 730 000 cartes bancaires ont été compromises, dont beaucoup en France, selon <a href="https://www.lesnumeriques.com/societe-numerique/des-agents-ia-ont-pirate-plus-de-730-000-cartes-bancaires-dont-beaucoup-en-france-n269526.html">une enquête des Numériques</a>. Le détail le plus inquiétant n'est pas le nombre de cartes touchées, mais leur nature : parmi elles se trouvent des cartes encore actives dont la totalité des données a fuité.</p>
+<p>Ce qui distingue cette attaque d'un simple vol de données classique, c'est l'outil utilisé. Les pirates ont eu recours à des agents IA pour mener l'opération, une évolution qui confirme une tendance de fond dans le paysage cyber actuel. La France n'est pas épargnée : le pays fait partie des zones les plus touchées.</p>
+<p>Cet épisode s'inscrit dans <a href="https://www.lesnumeriques.com/intelligence-artificielle/une-vague-de-piratages-est-en-cours-apres-la-cia-et-le-fbi-le-pentagone-vient-de-tomber-n269513.html">une vague de piratages plus large</a> qui, en quelques semaines, a visé la CIA, le FBI, la Commission européenne et l'unité du Pentagone chargée de défendre l'armée américaine contre les cyberattaques. Le Pentagone a dû tout débrancher, sans préciser la durée de la coupure.</p>
+<p>Les agents IA, conçus pour automatiser des tâches complexes de manière autonome, deviennent entre de mauvaises mains une force de frappe redoutable pour les campagnes de fraude à grande échelle. Le passage d'une cybercriminalité artisanale à une cybercriminalité outillée par l'IA semble désormais acté, et son caractère massif — plus de 730 000 cartes, une partie encore en service — pose directement la question de la capacité des banques et des porteurs à réagir à une fuite d'une telle ampleur.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/societe-numerique/des-agents-ia-ont-pirate-plus-de-730-000-cartes-bancaires-dont-beaucoup-en-france-n269526.html">Les Numériques — Des agents IA ont piraté plus de 730 000 cartes bancaires, dont beaucoup en France</a></li>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/une-vague-de-piratages-est-en-cours-apres-la-cia-et-le-fbi-le-pentagone-vient-de-tomber-n269513.html">Les Numériques — Une vague de piratages est en cours : après la CIA et le FBI, le Pentagone vient de tomber</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Fool Night, l'anime qui expose la violence du sacrifice sur Netflix</title>
       <link>https://sca64.github.io/news/articles/series-fool-night-l-anime-qui-expose-la-violence-du-sacrifice.html</link>
