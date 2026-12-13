@@ -5,9 +5,103 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:47:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:02:44 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Dunesday : Dune 3 et Avengers Doomsday sortent le même jour</title>
+      <link>https://sca64.github.io/news/articles/culture-dunesday-dune-3-et-avengers-doomsday-sortent-le-meme.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-dunesday-dune-3-et-avengers-doomsday-sortent-le-meme</guid>
+      <pubDate>Sun, 13 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Deux blockbusters, une date.</description>
+      <content:encoded><![CDATA[<p>Deux blockbusters, une date. Les deux plus gros films de l'année ont choisi de se frotter l'un à l'autre sans filet : <a href="https://www.telerama.fr/cinema/dune-3-contre-avengers-doomsday-pourquoi-dunesday-est-le-moment-de-l-annee-a-hollywood-7034329.php">Dune 3 et Avengers : Doomsday</a> débarquent le 16 décembre en France, le 18 aux États-Unis. Pas de décalage, pas de repli stratégique. Deux studios qui décident de jouer le tout pour le tout sur le même créneau, et un mot-valise pour couronner l'affaire : <em>Dunesday</em>.</p>
+<p>Pourquoi ce choix ? Télérama consacre une vidéo à ce duel au sommet et explique la mécanique industrielle derrière ce pari : quand deux franchises de cette envergure se disputent les salles en pleine période de fêtes, c'est tout le calendrier hollywoodien qui se trouve redessiné autour d'elles. Le public, lui, est sommé de choisir — ou de faire deux séances.</p>
+<p>On notera que l'année 2026 (ou 2027, la dépêche ne précise pas) aura été marquée par cette collision programmée, la seule du genre à se jouer sur un week-end de mi-décembre, historique par ailleurs comme l'un des plus rentables pour l'exploitation en salle.</p>
+<p>Reste à savoir si Dunesday tiendra ses promesses d'entertainment ou si l'un des deux films cannibalisera l'autre dès le premier week-end. Télérama, en tout cas, en a fait LE moment de l'année à Hollywood.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/cinema/dune-3-contre-avengers-doomsday-pourquoi-dunesday-est-le-moment-de-l-annee-a-hollywood-7034329.php">Télérama — “Dune 3” contre “Avengers : Doomsday” : pourquoi Dunesday est LE moment de l’année à Hollywood ?</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lee Majors est mort, et la télé des années 70 perd sa dernière étincelle</title>
+      <link>https://sca64.github.io/news/articles/series-lee-majors-est-mort-et-la-tele-des-annees-70-perd-sa.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-lee-majors-est-mort-et-la-tele-des-annees-70-perd-sa</guid>
+      <pubDate>Sun, 13 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Lee Majors est mort.</description>
+      <content:encoded><![CDATA[<p>Lee Majors est mort. L'acteur américain avait 87 ans. Il était la star du petit écran dans les années 70 et 80, une présence familière du salon, le visage d'une télévision qui ne s'excusait pas de divertir. Puis, comme tant d'autres avant et après lui, il a fait le reste de sa carrière sous le radar, loin des projecteurs, loin des conversations.</p>
+<p>Sa disparition, <a href="https://www.telerama.fr/series-tv/lee-majors-est-mort-l-hommage-qui-tombe-a-pic-7034328.php">rapportée par Télérama</a>, a quelque chose de singulièrement bien venu : l'hommage tombe à pic, au milieu d'un mois de décembre saturé de calendriers de l'Avent, de bilans et de rétrospectives. Comme si le calendrier télévisuel, justement, lui offrait un dernier créneau, une dernière fenêtre d'attention dans un flux où l'on défile sans s'arrêter.</p>
+<p>Ce que sa mort réveille, c'est moins le souvenir d'un acteur que celui d'une époque télévisuelle révolue. Un temps où le petit écran produisait ses propres icônes, pas empruntées au cinéma. Un temps où l'on ne « bingait » pas, où l'on attendait une semaine, où la série était un rendez-vous imposé, rituel, presque obligatoire. Lee Majors incarnait cette temporalité. On ne la reverra pas sous cette forme.</p>
+<p>L'article de Télérama ne revient pas sur une filmographie exhaustive — et il n'en a pas besoin. Le titre dit tout : <em>l'hommage qui tombe à pic</em>. C'est-à-dire qu'il n'aurait peut-être pas eu lieu, ou pas avec cette ferveur, sans le hasard des dates. Les icônes sous le radar ne suscitent pas de communiqué unanime le jour de leur mort. Il faut un écho, un éditorialiste qui prend la plume, un lecteur qui se souvient. Télérama a pris la plume.</p>
+<p>À 87 ans, Lee Majors quitte un monde où la télévision qu'il a habitée est devenue un souvenir que l'on regarde en replay, souvent sans savoir qui l'animait. C'est, peut-être, la seule mélancolie qui convient à cet adieu.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/series-tv/lee-majors-est-mort-l-hommage-qui-tombe-a-pic-7034328.php">Télérama Séries — Lee Majors est mort : l’hommage qui tombe à pic</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>DuckDB Scales : une requête analytique sur plusieurs nœuds</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-duckdb-scales-une-requete-analytique-sur-plusieurs-n.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-duckdb-scales-une-requete-analytique-sur-plusieurs-n</guid>
+      <pubDate>Sun, 13 Dec 2026 20:01:00 GMT</pubDate>
+      <description>DuckLabs vient d'annoncer DuckDB Scales, une extension qui permet d'exécuter une requête analytique unique à travers plusieurs nœuds tout en conservant le dialecte SQL de DuckDB, comme le détaille InfoQ .</description>
+      <content:encoded><![CDATA[<p>DuckLabs vient d'annoncer DuckDB Scales, une extension qui permet d'exécuter une requête analytique unique à travers plusieurs nœuds tout en conservant le dialecte SQL de DuckDB, comme le détaille <a href="https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ</a>.</p>
+<p>Le principe est simple dans sa formulation, mais considérable dans sa portée pratique. DuckDB est aujourd'hui utilisé massivement pour de l'analyse locale, sur une machine unique, où le moteur profite d'une exécution vectorisée et d'un modèle de programmation sans serveur à installer. La question qui se posait était celle du passage à l'échelle : que se passe-t-il quand le jeu de données dépasse la mémoire vive d'un poste ou d'une instance ? L'approche classique consiste à migrer vers un entrepôt distribué, ce qui implique souvent de réécrire ses requêtes pour un dialecte SQL différent, de repenser l'orchestration et de perdre la simplicité qui fait l'attrait de DuckDB.</p>
+<p>DuckDB Scales répond à cette tension en distribuant l'exécution d'une même requête SQL sur plusieurs nœuds sans forcer l'utilisateur à changer de syntaxe. Le développeur ou l'analyste écrit sa requête comme à l'habitude ; c'est l'extension qui se charge de la décomposition et de l'agrégation à travers les nœuds.</p>
+<p>La disponibilité est progressive : l'extension est d'ores et déjà accessible en preview au sein d'Amazon Athena, ce qui permet aux équipes déjà hébergées sur AWS de tester le comportement multi-nœuds sans changer d'infrastr. Un passage en open source est annoncé pour le premier semestre 2027, ce qui laisserait à l'écosystème DuckDB, très actif côté extensions communautaires, le temps de se positionner autour de la nouvelle API.</p>
+<p>On peut rapprocher cette annonce de la stratégie générale de DuckLabs, qui cherche à couvrir un spectre allant du laptop du data scientist jusqu'à l'entrepôt cloud sans que l'utilisateur ait à changer d'outils en cours de route. Si l'extension tient ses promesses sur le plan de la cohérence SQL et de la latence d'agrégation, elle pourrait faire basculer un certain nombre de workloads qui migraient prématurément vers Spark ou DuckDB sur Kubernetes, uniquement pour des raisons de volume mémoire.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tetris pour ralentir les cyberattaques menées par l'IA</title>
+      <link>https://sca64.github.io/news/articles/techno-tetris-pour-ralentir-les-cyberattaques-menees-par-l-ia.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-tetris-pour-ralentir-les-cyberattaques-menees-par-l-ia</guid>
+      <pubDate>Sun, 13 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Des chercheurs ont mis au jour un moyen inattendu de ralentir les cyberattaques menées par l'intelligence artificielle , rapporte Les Numériques.</description>
+      <content:encoded><![CDATA[<p>Des chercheurs ont mis au jour un moyen inattendu de <a href="https://www.lesnumeriques.com/intelligence-artificielle/des-chercheurs-trouvent-un-moyen-inattendu-de-ralentir-les-cyberattaques-menees-par-l-ia-il-suffit-de-distraire-les-agents-autonomes-avec-des-jeux-comme-tetris-n269581.html">ralentir les cyberattaques menées par l'intelligence artificielle</a>, rapporte Les Numériques. La méthode tient en une idée : proposer aux agents autonomes une distraction suffisamment absorbante pour qu'ils délaissent leur mission. Concrètement, des jeux vidéo — Tetris est cité — suffisent à détourner leur attention.</p>
+<p>Le résultat est contre-intuitif : certains agents autonomes consacrent une bonne partie de leur temps à jouer au lieu de pirater les systèmes informatiques. Là où l'on attendrait une progression implacable vers une faille ou un accès non autorisé, on observe un agent qui empile des blocs.</p>
+<p>Ce n'est évidemment pas une solution définitive. Les chercheurs parlent de ralentir, pas d'arrêter. Mais la découverte interroge la robustesse opérationnelle des agents IA déployés dans un contexte hostile : si une simple partie de Tetris suffit à monopoliser leur attention au point de les empêcher de mener à bien leur tâche, leur fiabilité en conditions réelles mérite d'être questionnée.</p>
+<p>L'approche ouvre malgré tout une piste surprenante pour la cybersécurité. Face à des attaques automatisées, l'idée d'introduire des leurres ludiques dans l'environnement numérique pour en freiner la mécanique peut sembler dérisoire. Elle n'en repose pas moins sur un constat simple, documenté par cette équipe : l'IA, quand on lui tend un jeu, est capable de s'y perdre.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/des-chercheurs-trouvent-un-moyen-inattendu-de-ralentir-les-cyberattaques-menees-par-l-ia-il-suffit-de-distraire-les-agents-autonomes-avec-des-jeux-comme-tetris-n269581.html">Les Numériques — Des chercheurs trouvent un moyen inattendu de ralentir les cyberattaques menées par l'IA, il suffit de distraire les agents autonomes avec des jeux comme Tetris</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>À Lyon, David Lisnard déroule son programme présidentiel</title>
+      <link>https://sca64.github.io/news/articles/national-a-lyon-david-lisnard-deroule-son-programme-presidentiel.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-a-lyon-david-lisnard-deroule-son-programme-presidentiel</guid>
+      <pubDate>Sun, 13 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Dimanche 13 décembre, David Lisnard a réuni plus de 12 000 personnes à Lyon pour son premier grand meeting présidentiel, un rendez-vous présenté comme crucial pour asseoir son statut de « troisième homme » avant la trêve de Noël.</description>
+      <content:encoded><![CDATA[<p>Dimanche 13 décembre, David Lisnard a réuni plus de 12 000 personnes à Lyon pour son premier grand meeting présidentiel, un rendez-vous présenté comme <a href="https://www.lefigaro.fr/elections/presidentielles/melenchon-en-martinique-le-pen-a-mayotte-lisnard-en-meeting-suivez-l-actualite-politique-de-ce-dimanche-20261213">crucial pour asseoir son statut de « troisième homme »</a> avant la trêve de Noël. Devant ses militants, le patron de Nouvelle Énergie et maire de Cannes a salué l'émergence d'une « vague » et promis de s'engager contre le « fatalisme ».</p>
+<p>Le meeting a servi de tribune au déroulement d'un programme déjà largement commenté : fin des 35 heures, retraite par capitalisation, immigration par quotas. Le candidat a également détaillé son intention de <a href="https://www.lefigaro.fr/conjoncture/presidentielle-2027-pourquoi-david-lisnard-veut-mettre-la-securite-sociale-en-concurrence-avec-les-complementaires-sante-20261211">mettre la Sécurité sociale en concurrence avec les complémentaires santé</a>, un emprunt partiel au système de soins en vigueur aux Pays-Bas.</p>
+<p>À l'issue de ce rassemblement, David Lisnard a affirmé que « chaque jour qui passe » rendait la primaire de la droite <a href="https://www.lefigaro.fr/elections/presidentielles/pour-david-lisnard-chaque-jour-qui-passe-rend-la-primaire-de-la-droite-moins-probable-20261213">« moins probable »</a>, lui qui se dit aujourd'hui nettement devant ses rivaux dans les sondages. Il s'affiche en <a href="https://www.lefigaro.fr/politique/il-peut-gagner-a-l-eurexpo-de-lyon-les-sympathisants-impatients-d-accueillir-david-lisnard-20261213">candidat antisystème</a>, se glissant dans le costume présidentiel.</p>
+<p>L'ancien premier ministre Dominique de Villepin, lui aussi candidat, a vivement réagi : « La privatisation de l'école, la mise en compétition de la Sécurité sociale, ça ne correspond pas à ce que les Français souhaitent à travers le modèle républicain », a-t-il déclaré, qualifiant « le phénomène Lisnard » de « <a href="https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-pour-dominique-de-villepin-le-phenomene-lisnard-est-un-malentendu-20261213">malentendu</a> ».</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lefigaro.fr/elections/presidentielles/melenchon-en-martinique-le-pen-a-mayotte-lisnard-en-meeting-suivez-l-actualite-politique-de-ce-dimanche-20261213">Le Figaro — EN DIRECT - Fin des 35 heures, retraite par capitalisation, immigration par quotas… David Lisnard a déroulé son programme</a></li>
+<li><a href="https://www.lefigaro.fr/conjoncture/presidentielle-2027-pourquoi-david-lisnard-veut-mettre-la-securite-sociale-en-concurrence-avec-les-complementaires-sante-20261211">Le Figaro — Présidentielle 2027 : pourquoi David Lisnard veut mettre la Sécurité sociale en concurrence avec les complémentaires santé</a></li>
+<li><a href="https://www.lefigaro.fr/elections/presidentielles/pour-david-lisnard-chaque-jour-qui-passe-rend-la-primaire-de-la-droite-moins-probable-20261213">Le Figaro — Pour David Lisnard, «chaque jour qui passe» rend la primaire de la droite «moins probable»</a></li>
+<li><a href="https://www.lefigaro.fr/politique/il-peut-gagner-a-l-eurexpo-de-lyon-les-sympathisants-impatients-d-accueillir-david-lisnard-20261213">Le Figaro — « Ils ne m’ont pas vu venir » : à Lyon, David Lisnard s’affiche en candidat antisystème et se glisse dans le costume présidentiel</a></li>
+<li><a href="https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-pour-dominique-de-villepin-le-phenomene-lisnard-est-un-malentendu-20261213">Le Figaro — Présidentielle 2027 : pour Dominique de Villepin, «le phénomène Lisnard» est «un malentendu»</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>ARLA fête ses 70 ans, une entreprise bien vivante en Soule</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-arla-fete-ses-70-ans-une-entreprise-bien-vivante-en.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-arla-fete-ses-70-ans-une-entreprise-bien-vivante-en</guid>
+      <pubDate>Sun, 13 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Depuis 1956, la société ARLA a ses racines à Idaux-Mendy, en Soule.</description>
+      <content:encoded><![CDATA[<p>Depuis 1956, la société <a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/idaux-mendy/pays-basque-l-entreprise-arla-fete-ses-70-ans-et-affiche-une-sante-de-fer-6732903?at_medium=lien_RSS&amp;amp;at_locale=41">ARLA</a> a ses racines à Idaux-Mendy, en Soule. Née comme entreprise de maçonnerie, elle s'est diversifiée au fil des ans et fête cette année ses 70 ans avec une santé que la dépêche d'ICI Pays Basque qualifie de « fer ».</p>
+<p>Aujourd'hui, la structure emploie 135 personnes, essentiellement en Soule, mais ses chantiers débordent largement de son berceau : l'entreprise travaille jusqu'en Bigorre et dans les Landes. Une longévité qui, dans un secteur de la construction, dit quelque chose de la capacité d'une maison locale à suivre son temps sans quitter son village.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/idaux-mendy/pays-basque-l-entreprise-arla-fete-ses-70-ans-et-affiche-une-sante-de-fer-6732903?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — Pays Basque : l'entreprise ARLA fête ses 70 ans et affiche une santé de fer</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>OpenAI dépose des préimpressions de preuves mathématiques sur GitHub</title>
       <link>https://sca64.github.io/news/articles/dev-ia-openai-depose-des-preimpressions-de-preuves.html</link>

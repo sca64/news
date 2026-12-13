@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuckDB Scales : une requête analytique sur plusieurs nœuds — News</title>
+<meta name="description" content="DuckLabs vient d'annoncer DuckDB Scales, une extension qui permet d'exécuter une requête analytique unique à travers plusieurs nœuds tout en conservant le dialecte SQL de DuckDB, comme le détaille InfoQ .">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>DuckDB Scales : une requête analytique sur plusieurs nœuds</h1>
+<time datetime="2026-12-13T20:01:00.000Z">13 décembre 2026</time>
+<p>DuckLabs vient d'annoncer DuckDB Scales, une extension qui permet d'exécuter une requête analytique unique à travers plusieurs nœuds tout en conservant le dialecte SQL de DuckDB, comme le détaille <a href="https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ</a>.</p>
+<p>Le principe est simple dans sa formulation, mais considérable dans sa portée pratique. DuckDB est aujourd'hui utilisé massivement pour de l'analyse locale, sur une machine unique, où le moteur profite d'une exécution vectorisée et d'un modèle de programmation sans serveur à installer. La question qui se posait était celle du passage à l'échelle : que se passe-t-il quand le jeu de données dépasse la mémoire vive d'un poste ou d'une instance ? L'approche classique consiste à migrer vers un entrepôt distribué, ce qui implique souvent de réécrire ses requêtes pour un dialecte SQL différent, de repenser l'orchestration et de perdre la simplicité qui fait l'attrait de DuckDB.</p>
+<p>DuckDB Scales répond à cette tension en distribuant l'exécution d'une même requête SQL sur plusieurs nœuds sans forcer l'utilisateur à changer de syntaxe. Le développeur ou l'analyste écrit sa requête comme à l'habitude ; c'est l'extension qui se charge de la décomposition et de l'agrégation à travers les nœuds.</p>
+<p>La disponibilité est progressive : l'extension est d'ores et déjà accessible en preview au sein d'Amazon Athena, ce qui permet aux équipes déjà hébergées sur AWS de tester le comportement multi-nœuds sans changer d'infrastr. Un passage en open source est annoncé pour le premier semestre 2027, ce qui laisserait à l'écosystème DuckDB, très actif côté extensions communautaires, le temps de se positionner autour de la nouvelle API.</p>
+<p>On peut rapprocher cette annonce de la stratégie générale de DuckLabs, qui cherche à couvrir un spectre allant du laptop du data scientist jusqu'à l'entrepôt cloud sans que l'utilisateur ait à changer d'outils en cours de route. Si l'extension tient ses promesses sur le plan de la cohérence SQL et de la latence d'agrégation, elle pourrait faire basculer un certain nombre de workloads qui migraient prématurément vers Spark ou DuckDB sur Kubernetes, uniquement pour des raisons de volume mémoire.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>
