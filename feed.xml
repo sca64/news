@@ -5,9 +5,84 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 12 Dec 2026 20:03:13 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 05:47:52 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI dépose des préimpressions de preuves mathématiques sur GitHub</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-openai-depose-des-preimpressions-de-preuves.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-openai-depose-des-preimpressions-de-preuves</guid>
+      <pubDate>Sun, 13 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Le dépôt GitHub openai/math héberge désormais plusieurs préimpressions de preuves portant sur des conjectures majeures en théorie des nombres.</description>
+      <content:encoded><![CDATA[<p>Le dépôt GitHub <a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">openai/math</a> héberge désormais plusieurs préimpressions de preuves portant sur des conjectures majeures en théorie des nombres. La plus commentée du jour sur Hacker News est celle consacrée à la <a href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf">conjecture abc</a>, qui a rassemblé 523 points et 495 commentaires.</p>
+<p>Deux autres préimpressions accompagnent celle-ci dans le même répertoire : une preuve <a href="https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf">prétendue</a> de la conjecture de Schanuel, et une preuve de l'hypothèse étendue de Riemann qui, elle, <a href="https://math.mit.edu/~drew/erh/">passe les vérifications Lean</a>, selon le dépôt d'un mathématicien du MIT.</p>
+<p>La différence de traitement éditorial est notable dans les titres eux-mêmes : la conjecture abc est simplement nommée, Schanuel est précédée du verbe « claims », tandis que l'ERH est accompagnée de la mention « passes lean checks ». En termes d'attention communautaire, la conjecture abc écrase les deux autres par son volume de réactions, ce qui suggère que la discussion déborde largement le cadre de la vérification formelle pour toucher à la question plus large de la place d'un modèle d'IA dans la production mathématique.</p>
+<p>Le dépôt openai/math, avec ses fichiers PDF datés du 11 décembre 2026, constitue en soi un signal : OpenAI ne se contente plus de publier des résultats d'inférence, elle dépose des articles au format de la communauté mathématique, dans un espace public et versionné.</p>
+<p>Sources</p>
+<ul>
+<li>[Hacker News (100 points et plus) — The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)</li>
+<li>[Hacker News (100 points et plus) — OpenAI claims a proof of Schanuel's conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf)</li>
+<li><a href="https://math.mit.edu/~drew/erh/">Hacker News (100 points et plus) — OpenAI's proof of the Extended Riemann Hypothesis passes lean checks</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI, un ralentissement majeur de revenus selon le Wall Street Journal</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-openai-un-ralentissement-majeur-de-revenus-selon-le.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-openai-un-ralentissement-majeur-de-revenus-selon-le</guid>
+      <pubDate>Sun, 13 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Le Wall Street Journal rapporte qu'OpenAI connaît un ralentissement significatif de ses revenus.</description>
+      <content:encoded><![CDATA[<p>Le <em>Wall Street Journal</em> rapporte qu'OpenAI connaît un ralentissement significatif de ses revenus. L'article, publié dans la section technologie et IA du quotidien financier, s'appuie sur les <a href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98">documents financiers de l'entreprise</a> pour montrer à quel point la trajectoire d'OpenAI dépend du lancement de ses nouveaux modèles.</p>
+<p>Le titre de l'article du WSJ — « openai-financials-show-just-how-much-it-has-riding-on-new-model-launches » — formule l'enjeu central : la santé financière de la société ne repose pas sur un socle de revenus récurrents stabilisés, mais sur la capacité à enchaîner les sorties de modèles qui relancent l'adhésion et la consommation d'API.</p>
+<p>La discussion sur Hacker News, avec 140 commentaires pour 153 points, reflète l'attention portée à cette publication. C'est un chiffre élevé pour un article dont la lecture est payante derrière le mur du WSJ, signe que le sujet résonne au-delà du cercle restreint des abonnés à la presse financière.</p>
+<p>On peut noter que la prudence du titre — <em>reportedly</em>, « selon des sources » — est conservée par Hacker News dans le libellé du fil. Les chiffres exacts du ralentissement ne sont pas cités dans la dépêche, et il serait malhonnête d'en inventer.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98">Hacker News (100 points et plus) — OpenAI reportedly sees major revenue slowdown</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cyberattaque au Trésor : une faille Microsoft exploitée dans la nuit</title>
+      <link>https://sca64.github.io/news/articles/techno-cyberattaque-au-tresor-une-faille-microsoft-exploitee.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-cyberattaque-au-tresor-une-faille-microsoft-exploitee</guid>
+      <pubDate>Sun, 13 Dec 2026 05:46:00 GMT</pubDate>
+      <description>La direction générale du Trésor est victime d'une cyberattaque, rapporte Next .</description>
+      <content:encoded><![CDATA[<p>La direction générale du Trésor est victime d'une cyberattaque, <a href="https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/">rapporte Next</a>.</p>
+<p>Dans la nuit du 9 au 10 décembre, un acteur malveillant a exploité une faille critique. La vulnérabilité est liée à un logiciel Microsoft servant à accéder au système d'information de la direction. Le logiciel d'accès a ainsi constitué le vecteur par lequel la faille a été activée.</p>
+<p>Face à cette exploitation, la direction générale du Trésor a été forcée de suspendre l'accès à des services. La suspension, décidée de manière préventive, est la réponse directe à la compromission du canal d'accès au système d'information.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/">Next — ☕️ Cyberattaque à la direction générale du Trésor</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Budget 2027 : l'Etat et ses opérateurs porteront la majorité de l'effort de 4 milliards d</title>
+      <link>https://sca64.github.io/news/articles/national-budget-2027-l-etat-et-ses-operateurs-porteront-la.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-budget-2027-l-etat-et-ses-operateurs-porteront-la</guid>
+      <pubDate>Sun, 13 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Le ministre de l'économie, Roland Lescure, a annoncé que l'État et ses opérateurs assumeront « plus de la moitié » de l'effort supplémentaire de 4 milliards d'euros inscrit au budget 2027, dans des propos rapportés par Le Parisien .</description>
+      <content:encoded><![CDATA[<p>Le ministre de l'économie, Roland Lescure, a annoncé que l'État et ses opérateurs assumeront « plus de la moitié » de l'effort supplémentaire de 4 milliards d'euros inscrit au budget 2027, dans des propos rapportés par <a href="https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html">Le Parisien</a>.</p>
+<p>Tous les ministères seront mis à contribution, a précisé le ministre. Il a toutefois posé une exception explicite pour ceux qui ont connu « des crises structurelles cette année » : l'enseignement supérieur, l'éducation nationale et l'agriculture, trois secteurs épargnés par cet effort budgétaire complémentaire.</p>
+<p>L'annonce intervient dans un contexte où, à quelques mois de l'élection présidentielle de 2027, les prétendants à l'Élysée multiplient les déplacements et les prises de position sur les questions de politique intérieure. Le débat sur la répartition de l'effort public, lui, reste ouvert.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html">Le Monde — Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>L'hôpital Marchant de Toulouse abandonne la contention mécanique</title>
+      <link>https://sca64.github.io/news/articles/occitanie-l-hopital-marchant-de-toulouse-abandonne-la-contention.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-l-hopital-marchant-de-toulouse-abandonne-la-contention</guid>
+      <pubDate>Sun, 13 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Le centre hospitalier Gérard Marchant de Toulouse est devenu le premier établissement psychiatrique de la région Occitanie à renoncer définitivement à la contention mécanique.</description>
+      <content:encoded><![CDATA[<p>Le centre hospitalier Gérard Marchant de Toulouse est devenu le premier établissement psychiatrique de la région Occitanie à renoncer définitivement à la contention mécanique. Une convention signée le 8 décembre 2026 avec l'Organisation Mondiale de la Santé officialise la fin de cette pratique, qualifiée par l'hôpital de <a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/une-pratique-d-un-autre-siecle-l-hopital-psychiatrique-g-marchant-de-toulouse-renonce-definitivement-a-la-contention-mecanique-3464738.html">« pratique d'un autre siècle »</a>.</p>
+<p>Jusqu'ici, les patients en crise pouvaient être immobilisés contre leur gré. La nouvelle convention prévoit de supprimer ce geste, jugé indigne par l'établissement. Le CH Gérard Marchant, situé en Haute-Garonne, devient ainsi le pionnier régional d'une pratique que l'OMS encourage à abandonner.</p>
+<p>Le choix des mots retenu par l'hôpital lui-même est révélateur : en parlant d'une pratique d'un autre siècle, l'établissement inscrit cette décision dans une trajectoire de transformation de la prise en charge psychiatrique. Le fait que la première convention régionale soit signée avec l'OMS souligne l'ancrage international de la démarche.</p>
+<p>Ce qui reste en suspens dans la dépêche, c'est l'alternative concrète : quels protocoles remplaceront l'immobilisation pour les patients en crise ? Le texte de France 3 Occitanie ne détaille pas les dispositifs mis en place à la place de la contention. Il se borne à acter la fin de la pratique et le caractère inédit de l'initiative à l'échelle de la région.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/une-pratique-d-un-autre-siecle-l-hopital-psychiatrique-g-marchant-de-toulouse-renonce-definitivement-a-la-contention-mecanique-3464738.html">France 3 Occitanie — "Une pratique d'un autre siècle" l'hôpital psychiatrique G.Marchant de Toulouse renonce définitivement à la contention mécanique</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Welsh &amp; Shedar : une série Ankama née il y a près de quinze ans</title>
       <link>https://sca64.github.io/news/articles/series-welsh-shedar-une-serie-ankama-nee-il-y-a-pres-de.html</link>
