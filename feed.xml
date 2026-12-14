@@ -5,9 +5,70 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:02:44 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:47:34 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic interdit à Claude les techniques de cryptanalyse</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-anthropic-interdit-a-claude-les-techniques-de.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-anthropic-interdit-a-claude-les-techniques-de</guid>
+      <pubDate>Mon, 14 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Anthropic vient de mettre à jour sa politique d'utilisation en interdisant désormais à ses clients de se servir de Claude pour développer des techniques de cassage de code, c'est-à-dire de cryptanalyse.</description>
+      <content:encoded><![CDATA[<p>Anthropic vient de mettre à jour sa politique d'utilisation en interdisant désormais à ses clients de se servir de Claude pour développer des techniques de cassage de code, c'est-à-dire de cryptanalyse. La décision est annoncée en parallèle d'un constat jugé alarmant par l'éditeur : les risques dits « catastrophiques » liés à ses modèles d'intelligence artificielle se sont accrus <a href="https://intelligence-artificielle.developpez.com/actu/390053/Anthropic-affirme-que-les-risques-catastrophiques-lies-a-l-IA-se-sont-accrus-depuis-sa-derniere-evaluation-et-interdit-a-ses-clients-d-utiliser-Claude-pour-developper-des-techniques-de-cryptanalyse/">depuis le mois d'août 2026</a>.</p>
+<p>Le communiqué n'entre pas dans le détail des scénarios qui motivent cette escalade. Il se borne à qualifier l'évolution du risque de « catastrophique » — un terme que l'entreprise réserve, dans ses publications, aux menaces pour lesquelles elle estime que les garde-fous actuels pourraient ne plus suffire. L'interdiction visant la cryptanalyse est, elle, opérationnelle : elle figure désormais dans les conditions d'utilisation que tout client, entreprise ou individu, accepte en accédant à Claude.</p>
+<p><em>Ce que les dépêches ne disent pas :</em> le périmètre exact de l'interdiction (recherche académique ? ingénierie rétroactive de logiciels propriétaires ? usage pédagogique ?), les contre-mesures techniques envisagées pour la faire respecter, ni les éventuelles exceptions.</p>
+<p>Sur Hacker News, un autre fil de discussion montre à quel point l'engouement pour l'IA générative cohabite avec un questionnement plus large : une étude publiée sur <a href="https://www.sid.ai/research/llm-output-vs-human-text">sid.ai</a> affirme que l'IA produit aujourd'hui l'équivalent du volume de l'internet public tous les quinze jours, un chiffre qui a rassemblé 389 points et 252 commentaires dans la communauté technique. Le croisement entre la montée en cadence de la production textuelle automatisée et le durcissement des règles d'usage par les éditeurs de modèles dessine, sans qu'aucun lien de causalité soit encore établi, un paysage où la question de l'usage détourné des modèles devient un sujet de conformité autant que d'éthique.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390053/Anthropic-affirme-que-les-risques-catastrophiques-lies-a-l-IA-se-sont-accrus-depuis-sa-derniere-evaluation-et-interdit-a-ses-clients-d-utiliser-Claude-pour-developper-des-techniques-de-cryptanalyse/">Developpez — Anthropic affirme que les risques "catastrophiques" liés à l'IA se sont accrus depuis sa dernière évaluation, et interdit à ses clients d'utiliser Claude pour développer des techniques de cryptanalyse</a></li>
+<li><a href="https://www.sid.ai/research/llm-output-vs-human-text">Hacker News (100 points et plus) — AI is writing the equivalent of the public internet every 15 days</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Votre routeur MediaTek est-il une passoire Wi-Fi ?</title>
+      <link>https://sca64.github.io/news/articles/techno-votre-routeur-mediatek-est-il-une-passoire-wi-fi.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-votre-routeur-mediatek-est-il-une-passoire-wi-fi</guid>
+      <pubDate>Mon, 14 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Un chercheur a réussi à ouvrir une session WPA3 sur un routeur GL.iNet sans disposer du mot de passe, rapporte Korben .</description>
+      <content:encoded><![CDATA[<p>Un chercheur a réussi à ouvrir une session WPA3 sur un routeur GL.iNet sans disposer du mot de passe, <a href="https://korben.info/mediatek-mt-wifi-faille-wpa3.html?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=flux-principal">rapporte Korben</a>. Le point de rupture n'est pas le protocole de sécurité lui-même, mais le pilote Wi-Fi fermé de MediaTek, le fabricant de la puce réseau embarquée dans le routeur.</p>
+<p>La distinction mérite qu'on s'y attarde. Si une faille dans un pilote permet d'accéder à une session WPA3 sans connaître le mot de passe, la protection attendue de la norme se trouve court-circuitée directement au niveau du composant.</p>
+<p>Le pilote étant un logiciel fermé, la correction ne dépend pas du seul fabricant du routeur : elle relève de MediaTek, dont le code n'est pas soumis à un examen public.</p>
+<p>Le chercheur a parcouru plusieurs firmwares en quête d'un correctif. Aucun des logiciels qu'il a inspectés ne corrige cette faille. Une simple mise à jour du routeur ne suffit donc pas, en l'état, pour se mettre à l'abri.</p>
+<p>Son article détaille comment estimer si votre propre équipement est concerné et quelles mesures adopter.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://korben.info/mediatek-mt-wifi-faille-wpa3.html?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=flux-principal">Korben — Votre routeur MediaTek est-il une passoire Wi</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Budget 2027 : quatre milliards d'efforts ajoutés, le Sénat vent debout</title>
+      <link>https://sca64.github.io/news/articles/national-budget-2027-quatre-milliards-d-efforts-ajoutes-le.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-budget-2027-quatre-milliards-d-efforts-ajoutes-le</guid>
+      <pubDate>Mon, 14 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Le projet de loi de finances pour 2027 aborde sa dernière ligne droite dans un climat de confrontation entre le gouvernement et le Sénat.</description>
+      <content:encoded><![CDATA[<p>Le projet de loi de finances pour 2027 aborde sa dernière ligne droite dans un climat de confrontation entre le gouvernement et le Sénat. Selon <a href="https://www.lefigaro.fr/conjoncture/budget-2027-le-senat-vent-debout-contre-les-derniers-arbitrages-du-gouvernement-20261213">Le Figaro</a>, la rapporteur générale de la commission des finances de la Chambre haute, Christine Lavarde, dénonce un budget « caractérisé par un manque d'ambition, un pilotage à vue et un matraquage fiscal ».</p>
+<p>Le texte a été substantiellement remanié <em>in extremis</em>. Pour maintenir l'objectif d'un déficit à 5 % du PIB en dépit d'une croissance plus faible, le gouvernement fait passer l'effort total de 54 à 58 milliards d'euros dans la dernière version du projet, selon <a href="https://www.lefigaro.fr/conjoncture/postes-supprimes-avoirs-en-desherence-surtaxe-sur-les-grandes-entreprises-ces-4-milliards-d-euros-d-efforts-ajoutes-dans-la-derniere-ligne-droite-du-budget-20261213">une autre analyse du Figaro</a>. Quatre milliards d'euros d'efforts supplémentaires ont été ajoutés dans la dernière ligne droite, reposant notamment sur la suppression de postes, la mobilisation d'avoirs en déshérence et l'instauration d'une surtaxe sur les grandes entreprises.</p>
+<p>Ces derniers arbitrages ne passent pas au Sénat, et le gouvernement entend forcer l'adoption en recourant à l'article 49.3 de la Constitution.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lefigaro.fr/conjoncture/budget-2027-le-senat-vent-debout-contre-les-derniers-arbitrages-du-gouvernement-20261213">Le Figaro — Budget 2027 : le Sénat vent debout contre les derniers arbitrages du gouvernement</a></li>
+<li><a href="https://www.lefigaro.fr/conjoncture/postes-supprimes-avoirs-en-desherence-surtaxe-sur-les-grandes-entreprises-ces-4-milliards-d-euros-d-efforts-ajoutes-dans-la-derniere-ligne-droite-du-budget-20261213">Le Figaro — Postes supprimés, avoirs en déshérence, surtaxe sur les grandes entreprises… Ces 4 milliards d’euros d’efforts ajoutés dans la dernière ligne droite du budget</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ondes Hifu : le CHU de Toulouse traite l'endométriose digestive sans incision</title>
+      <link>https://sca64.github.io/news/articles/occitanie-ondes-hifu-le-chu-de-toulouse-traite-l-endometriose.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-ondes-hifu-le-chu-de-toulouse-traite-l-endometriose</guid>
+      <pubDate>Mon, 14 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Depuis juin 2026, le CHU de Toulouse utilise une technologie présentée comme unique au monde pour traiter l'endométriose digestive : les ondes Hifu, qui permettent une intervention rapide, sans incision.</description>
+      <content:encoded><![CDATA[<p>Depuis juin 2026, le CHU de Toulouse utilise une technologie présentée comme unique au monde pour traiter l'endométriose digestive : les ondes Hifu, qui permettent une intervention rapide, sans incision. <a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/la-quand-meme-je-revis-quelle-est-cette-technologie-revolutionnaire-pour-traiter-l-endometriose-disponible-depuis-cette-annee-au-chu-de-toulouse-3465635.html">Le CHU se positionne ainsi comme acteur majeur de la lutte contre cette maladie très invalidante</a>, dont souffrent de nombreuses femmes.</p>
+<p>Seize patientes ont déjà pu bénéficier de cette technique depuis sa mise en place à l'établissement toulousain. L'absence d'incision distingue cette approche des interventions chirurgicales classiques, ouvrant la voie à une récupération différente pour celles qui y ont recours.</p>
+<p>Pour l'une des patientes, le témoignage recueilli par France 3 Occitanie tient en une phrase : « Là quand même je revis. » Un mot d'espoir pour toutes les femmes concernées par cette pathologie, dont l'impact quotidien peut être profondément handicapant.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/la-quand-meme-je-revis-quelle-est-cette-technologie-revolutionnaire-pour-traiter-l-endometriose-disponible-depuis-cette-annee-au-chu-de-toulouse-3465635.html">France 3 Occitanie — "Là quand même je revis", quelle est cette technologie révolutionnaire pour traiter l'endométriose disponible depuis cette année au CHU de Toulouse ?</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Dunesday : Dune 3 et Avengers Doomsday sortent le même jour</title>
       <link>https://sca64.github.io/news/articles/culture-dunesday-dune-3-et-avengers-doomsday-sortent-le-meme.html</link>
