@@ -5,9 +5,121 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:47:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 20:04:03 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Harry Potter à l'école de la désillusion</title>
+      <link>https://sca64.github.io/news/articles/culture-harry-potter-a-l-ecole-de-la-desillusion.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-harry-potter-a-l-ecole-de-la-desillusion</guid>
+      <pubDate>Mon, 14 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Le 25 décembre, à bientôt 30 ans, la saga de J.K.</description>
+      <content:encoded><![CDATA[<p>Le 25 décembre, à bientôt 30 ans, la saga de J.K. Rowling <a href="https://www.telerama.fr/series-tv/harry-potter-a-l-ecole-des-fans-desenchantes-je-suis-d-avis-qu-il-faut-laisser-tout-ca-dans-le-passe-7034331.php">se décline en série sur HBO</a>. Mais l'arrivée de cette adaptation ne suscite plus l'enthousiasme sans nuage des premières heures.</p>
+<p>Dans les rangs des aficionados, y compris parmi les plus mordus, la désillusion gagne du terrain. Deux causes, identifiées par <em>Télérama</em> : les « outrances » de la créatrice de l'univers, et la surexploitation d'un monde qui, au fil des relectures, des produits dérivés et des nouvelles adaptations, semble s'être vidé de sa substance d'origine.</p>
+<p>L'un des fans interrogés par le magazine résume le sentiment d'une génération qui a grandi avec les livres au cinéma : <em>« Je suis d'avis qu'il faut laisser tout ça dans le passé. »</em> Une phrase qui dit bien plus qu'un simple refus d'une série supplémentaire — elle acte une rupture entre l'attachement sentimental à un monde de fiction et le malaise que provoque, aujourd'hui, sa perpétuation commerciale et la posture publique de son autrice.</p>
+<p>Le rendez-vous du 25 décembre ne sera donc pas celui des nostalgiques en liesse, mais plutôt celui d'un regard neuf, parfois sévère, posé sur un récit que beaucoup croyaient acquis pour toujours. Reste à savoir si la série de HBO saura, malgré tout, proposer autre chose qu'un énième calque — ou si elle ne fera qu'accélérer ce que certains appellent déjà un désenchantement définitif.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/series-tv/harry-potter-a-l-ecole-des-fans-desenchantes-je-suis-d-avis-qu-il-faut-laisser-tout-ca-dans-le-passe-7034331.php">Télérama — “Harry Potter” à l’école des fans désenchantés : “Je suis d’avis qu’il faut laisser tout ça dans le passé”</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>La Californie impose la transparence sur l'IA dans les licenciements</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-la-californie-impose-la-transparence-sur-l-ia-dans-les.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-la-californie-impose-la-transparence-sur-l-ia-dans-les</guid>
+      <pubDate>Mon, 14 Dec 2026 20:03:00 GMT</pubDate>
+      <description>La Californie devient le premier État américain à obliger les employeurs à divulguer publiquement le recours à l'intelligence artificielle dans leurs décisions de suppressions d'emplois.</description>
+      <content:encoded><![CDATA[<p>La Californie devient le premier État américain à obliger les employeurs à divulguer publiquement le recours à l'intelligence artificielle dans leurs décisions de suppressions d'emplois. À compter du 1er janvier 2027, toute entreprise californienne devra signaler les cas où l'IA ou l'automatisation est « entièrement ou en grande partie responsable » de licenciements collectifs, de fermetures d'établissements ou de délocalisations, en précisant la technologie responsable (<a href="https://droit.developpez.com/actu/390057/La-Californie-instaure-une-loi-obligeant-les-employeurs-a-divulguer-le-recours-a-l-IA-lors-de-suppressions-d-emplois-en-precisant-la-technologie-responsable-des-licenciements/">source</a>).</p>
+<p>La loi ne se limite pas à une mention générique : elle impose d'identifier la technologie en cause. Un employeur qui licencierait un service client en raison du déploiement d'un agent conversationnel devra le nommer explicitement dans sa déclaration. De même, une fermeture de site motivée par un système d'automatisation industrielle devra être attribuée à cet outil précis.</p>
+<p>Cette obligation de divulgation intervient dans un contexte où la frontière entre choix stratégique et effet mécanique d'une technologie reste floue. Dire qu'une décision est « en grande partie » due à l'IA plutôt qu'à une restructuration managériale reste une appréciation qui reviendra aux entreprises elles-mêmes, faute de définition normative plus fine dans le texte.</p>
+<p>L'application concrète de cette transparence reste à observer : la loi couvre les licenciements collectifs et les fermetures, mais ne semble pas s'étendre, d'après les informations disponibles, aux ajustements individuels ni aux réorganisations internes qui réduisent des postes sans rupture formelle du contrat.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://droit.developpez.com/actu/390057/La-Californie-instaure-une-loi-obligeant-les-employeurs-a-divulguer-le-recours-a-l-IA-lors-de-suppressions-d-emplois-en-precisant-la-technologie-responsable-des-licenciements/">Developpez — La Californie instaure une loi obligeant les employeurs à divulguer le recours à l'IA lors de suppressions d'emplois, en précisant la technologie responsable des licenciements</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>James Bond : Denis Villeneuve promet un 007  libéré de toute pression</title>
+      <link>https://sca64.github.io/news/articles/series-james-bond-denis-villeneuve-promet-un-007-libere-de.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-james-bond-denis-villeneuve-promet-un-007-libere-de</guid>
+      <pubDate>Mon, 14 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Le cinéaste canadien Denis Villeneuve, dont le troisième volet de Dune sort ce mercredi 16 décembre en France, prépare déjà son prochain monument de la pop culture : le prochain James Bond.</description>
+      <content:encoded><![CDATA[<p>Le cinéaste canadien Denis Villeneuve, dont le troisième volet de <em>Dune</em> sort ce mercredi 16 décembre en France, prépare déjà son prochain monument de la pop culture : le prochain James Bond. Dans une interview publiée dimanche 13 décembre par le journal britannique The Sunday Times, il raconte comment il aborde l'après-Daniel Craig et ne cache pas son enthousiasme à l'idée de diriger Robert Pattinson en smoking, promettant un <a href="https://www.numerama.com/pop-culture/2401447-james-bond-denis-villeneuve-senflamme-pour-robert-pattinson-et-promet-un-007-libere-de-toute-pression.html">007 « libéré de toute pression »</a>.</p>
+<p>L'annonce intervient dans une semaine déjà chargée pour les amateurs de grands récits à l'écran : c'est aussi ce 16 décembre que débarquent <em>Avengers: Doomsday</em> en salle, avec Robert Downey Jr. dans le rôle de Dr Doom, et que <a href="https://www.numerama.com/pop-culture/2401591-voici-le-tout-premier-teaser-de-the-lord-of-the-rings-the-hunt-for-gollum.html">Warner Bros. a diffusé le premier vrai teaser de The Lord of the Rings: The Hunt for Gollum</a>, enchaînant les plans rapides avec les principaux membres du casting.</p>
+<p>Côté petit écran et nouvelles formes, les chaînes françaises s'emparent du phénomène des <a href="https://www.telerama.fr/series-tv/des-micro-dramas-sur-les-chaines-francaises-comment-elle-adaptent-la-tendance-avec-leurs-series-verticales-7034336.php">micro-dramas en format vertical 9/16ᵉ</a>. Inspirées par le succès des soaps ultra courts venus d'Asie, ces fictions conçues pour le smartphone, aux épisodes de quelques minutes, aiguisent désormais l'appétit d'Arte, TF1, M6 et France Télévisions.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.numerama.com/pop-culture/2401447-james-bond-denis-villeneuve-senflamme-pour-robert-pattinson-et-promet-un-007-libere-de-toute-pression.html">Numerama Séries — James Bond : Denis Villeneuve s’enflamme pour Robert Pattinson et promet un 007 « libéré de toute pression »</a></li>
+<li><a href="https://www.numerama.com/pop-culture/2401591-voici-le-tout-premier-teaser-de-the-lord-of-the-rings-the-hunt-for-gollum.html">Numerama Séries — Voici le tout premier teaser de The Lord of the Rings: The Hunt for Gollum</a></li>
+<li><a href="https://www.telerama.fr/series-tv/des-micro-dramas-sur-les-chaines-francaises-comment-elle-adaptent-la-tendance-avec-leurs-series-verticales-7034336.php">Télérama Séries — Des micro-dramas sur les chaînes françaises ? Comment elles s’adaptent à la tendance avec leurs séries “verticales”</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Netflix dévoile  ja , un toolchain Java pour développeurs et agents</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-netflix-devoile-ja-un-toolchain-java-pour-developpeurs.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-netflix-devoile-ja-un-toolchain-java-pour-developpeurs</guid>
+      <pubDate>Mon, 14 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Netflix a présenté en avant-première ja , un ensemble d'outils de ligne de commande fonctionnant avec JDK 25 et supérieur.</description>
+      <content:encoded><![CDATA[<p>Netflix a présenté en avant-première <a href="https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">ja</a>, un ensemble d'outils de ligne de commande fonctionnant avec JDK 25 et supérieur. Le toolchain s'adresse à la fois aux projets Java en modules, Maven et Gradle, et regroupe des utilitaires autonomes couvrant la résolution, le formatage, la recherche de symboles et la consultation de documentation.</p>
+<p>L'originalité du projet tient à son public cible : Netflix le destine explicitement aux développeurs <em>humains</em> mais aussi aux agents de codage. En rassemblant dans une seule interface terminale les opérations les plus fréquentes sur une base Java, l'outil réduit la surface de commande qu'un agent doit maîtriser pour naviguer, comprendre et modifier du code.</p>
+<p>Parallèlement, <a href="https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">Buoyant a annoncé la disponibilité générale de Kinference</a>, un plan de contrôle d'inférence open source pour Kubernetes. Le projet, prononcé « kay-inference », s'appuie sur le moteur vLLM et ajoute routage, équilibrage de charge et contrôle par politiques. Deux briques d'infrastructure, chacune façonnée pour accompagner les agents dans une chaîne de développement.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Netflix Previews ja, a Terminal Development Environment for Java Modules, Maven, and Gradle</a></li>
+<li><a href="https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Kinference Adds Policy</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Le rythme imprudent de l'IA m'alarme  : un ingénieur quitte Google</title>
+      <link>https://sca64.github.io/news/articles/techno-le-rythme-imprudent-de-l-ia-m-alarme-un-ingenieur.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-le-rythme-imprudent-de-l-ia-m-alarme-un-ingenieur</guid>
+      <pubDate>Mon, 14 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Jeff Klingner a passé quatorze ans à perfectionner Google Traduction, l'outil qu'on dégaine pour déchiffrer un menu ou une notice en une seconde .</description>
+      <content:encoded><![CDATA[<p>Jeff Klingner a passé quatorze ans à perfectionner Google Traduction, <a href="https://www.lesnumeriques.com/intelligence-artificielle/le-rythme-imprudent-du-developpement-de-l-ia-m-alarme-apres-14-ans-chez-google-un-ingenieur-claque-la-porte-n269602.html">l'outil qu'on dégaine pour déchiffrer un menu ou une notice en une seconde</a>. Jeudi, il a quitté l'entreprise en publiant une lettre ouverte qui a fait le tour de la presse tech américaine.</p>
+<p>Dans ce texte, il accuse Google d'avoir enterré un engagement solennel pris en 2018 sur les armes autonomes. Il redoute aussi, titre son propre message, un « rythme imprudent du développement de l'IA » et une course effrénée vers des systèmes capables de se perfectionner.</p>
+<p>Ces deux griefs — l'abandon d'un garde-fou éthique sur un usage militaire et l'accélération non maîtrisée du développement — se rejoignent dans le même constat : celui d'un ingénieur qui a vu sa boîte renier une parole donnée et courir vers un horizon qu'il juge dangereux.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/le-rythme-imprudent-du-developpement-de-l-ia-m-alarme-apres-14-ans-chez-google-un-ingenieur-claque-la-porte-n269602.html">Les Numériques — “Le rythme imprudent du développement de l'IA m'alarme” : après 14 ans chez Google, un ingénieur claque la porte</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Attal tourne la page de la primaire et revendique sa liberté</title>
+      <link>https://sca64.github.io/news/articles/national-attal-tourne-la-page-de-la-primaire-et-revendique-sa.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-attal-tourne-la-page-de-la-primaire-et-revendique-sa</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Gabriel Attal n'attendra pas un rendez-vous qui n'aura pas lieu.</description>
+      <content:encoded><![CDATA[<p>Gabriel Attal n'attendra pas un rendez-vous qui n'aura pas lieu. Le candidat Renaissance à l'élection présidentielle a pris acte, lundi, que la primaire de la droite et du centre ne se tiendrait pas, et il maintient sa candidature, selon une déclaration publiée dans <a href="https://www.lefigaro.fr/elections/presidentielles/gabriel-attal-a-l-heure-du-choix-j-ai-toutes-les-raisons-de-me-battre-jusqu-au-bout-pour-notre-projet-20261214">Le Figaro</a>.</p>
+<p>« J'ai toujours œuvré pour trouver un mode de départage. Face au refus des autres, je garde donc ma liberté totale », a déclaré le candidat dans un entretien au Figaro, comme le relate <a href="https://www.lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa-candidature_6821351_823448.html">Le Monde</a>. Faute d'arbitrage par les urnes militantes, il entend donc se présenter sans avoir à se plier à un scrutin interne qu'il n'a pu obtenir.</p>
+<p>Le corollaire de cette décision, exposé dans l'entretien exclusif du Figaro : Attal se déclare désormais libéré de l'accord qui le liait à Édouard Philippe pour nouer une alliance d'ici février. Autrement dit, la fenêtre d'un accord préalable entre leurs deux formations se referme, et le candidat de Renaissance revendique son autonomie de manœuvre dans la campagne qui s'engage.</p>
+<p>« J'ai toutes les raisons de me battre jusqu'au bout pour notre projet », conclut-il, assumant une candidature qu'il entend mener seul, sans le filtre d'une primaire qu'il souhaitait et que les autres formations ont refusée.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/politique/live/2026/12/14/en-direct-presidentielle-2027-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa-candidature_6821351_823448.html">Le Monde — EN DIRECT, présidentielle 2027 : Gabriel Attal prend acte que la primaire n’aura « pas lieu » et maintient sa candidature</a></li>
+<li><a href="https://www.lefigaro.fr/elections/presidentielles/gabriel-attal-a-l-heure-du-choix-j-ai-toutes-les-raisons-de-me-battre-jusqu-au-bout-pour-notre-projet-20261214">Le Figaro — Gabriel Attal à l’heure du choix : « J’ai toutes les raisons de me battre jusqu’au bout pour notre projet »</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Seaska ouvre un nouveau lycée immersif basque à Saint-Palais</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-seaska-ouvre-un-nouveau-lycee-immersif-basque-a-saint.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-seaska-ouvre-un-nouveau-lycee-immersif-basque-a-saint</guid>
+      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Alors que la démographie scolaire est globalement à la baisse, la fédération des écoles immersives en langue basque Seaska s'apprête à achever la construction d'un nouveau lycée à Saint-Palais, en Pays basque .</description>
+      <content:encoded><![CDATA[<p>Alors que la démographie scolaire est globalement à la baisse, la fédération des écoles immersives en langue basque Seaska s'apprête à achever la construction d'un nouveau lycée à Saint-Palais, en <a href="https://www.ici.fr/emissions/l-invite-d-ici-matin-pays-basque/il-faut-rester-confiant-dans-l-avenir-seaska-ouvre-un-nouveau-lycee-immersif-en-langue-basque-a-saint-palais-2115375?at_medium=lien_RSS&amp;amp;at_locale=41">Pays basque</a>. L'établissement accueillera des filières générales et technologiques à partir de la rentrée de septembre 2027.</p>
+<p>Le projet s'inscrit dans une dynamique qui peut surprendre au regard du contexte démographique général. Mais Seaska, qui fédère les écoles immersives en langue basque, fait le pari de la continuité et de la croissance. Dans l'entretien accordé à ICI Pays Basque, la fédération résume sa posture en une phrase : <em>« Il faut rester confiant dans l'avenir. »</em></p>
+<p>Quelques points saillants du projet :</p>
+<ul>
+<li>un lycée entièrement immersif en langue basque, ancré dans le réseau Seaska ;</li>
+<li>des filières générales et technologiques, ce qui élargit l'offre au-delà de l'immersion linguistique proprement dite ;</li>
+<li>une ouverture prévue pour la rentrée de septembre 2027, après l'achèvement des travaux de construction.</li>
+</ul>
+<p>L'implantation à Saint-Palais n'est pas anodine dans le paysage des écoles immersives : elle renforce une présence éducative en langue basque sur le territoire, dans un contexte où la question de la vitalité linguistique et de la transmission scolaire reste au cœur des préoccupations locales.</p>
+<p>Le pari, formulé avec prudence par Seaska, est de montrer qu'une offre éducative en langue minoritaire peut encore attirer des familles et remplir ses classes, même lorsque les effectifs scolaires reculent ailleurs. L'ouverture du lycée sera, à l'automne 2027, un test concret de cette confiance affichée.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/emissions/l-invite-d-ici-matin-pays-basque/il-faut-rester-confiant-dans-l-avenir-seaska-ouvre-un-nouveau-lycee-immersif-en-langue-basque-a-saint-palais-2115375?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — "Il faut rester confiant dans l'avenir" : Seaska ouvre un nouveau lycée immersif en langue Basque à Saint</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Anthropic interdit à Claude les techniques de cryptanalyse</title>
       <link>https://sca64.github.io/news/articles/dev-ia-anthropic-interdit-a-claude-les-techniques-de.html</link>
