@@ -5,9 +5,77 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:04:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:48:02 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>L'IA déjà omniprésente dans les CMS, mais sur un échantillon mince</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-l-ia-deja-omnipresente-dans-les-cms-mais-sur-un.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-l-ia-deja-omnipresente-dans-les-cms-mais-sur-un</guid>
+      <pubDate>Tue, 15 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Un chiffre retient l'attention dans le rapport State of CMS 2026 : 92 % des développeurs web interrogés affirment avoir eu recours à l'IA dans leur travail avec un CMS.</description>
+      <content:encoded><![CDATA[<p>Un chiffre retient l'attention dans le <a href="https://web.developpez.com/actu/390081/92-pourcent-des-developpeurs-web-ont-utilise-l-IA-dans-le-cadre-de-leur-travail-avec-un-CMS-selon-le-rapport-State-of-CMS-2026-qui-fait-l-objet-de-controverse-en-raison-de-son-faible-echantillon-291-developpeurs/">rapport State of CMS 2026</a> : 92 % des développeurs web interrogés affirment avoir eu recours à l'IA dans leur travail avec un CMS. Le chiffre est frappant, et il circule déjà comme preuve d'une bascule généralisée dans les pratiques quotidiennes.</p>
+<p>Sauf que l'enquête a été menée du 2 novembre au 2 décembre 2026 auprès de 291 professionnels du web. Le rapport, accompagnés de ses jeux de données bruts, est consultable en ligne, et c'est précisément cette transparence qui alimente la controverse : avec un échantillon aussi réduit, la marge d'erreur statistique rend le chiffre de 92 % fragile. Le rapport lui-même fait l'objet de critiques sur ce point.</p>
+<p>Ce que l'on peut en retenir malgré tout :</p>
+<ul>
+<li><em>la généralisation semble réelle</em>, même si le pourcentage exact reste discutable,</li>
+<li><em>l'IA n'est plus un outil marginal</em> dans l'écosystème des gestionnaires de contenu, mais un réflexe,</li>
+<li><em>la controverse méthodologique</em> rappelle qu'un chiffre issu de 291 réponses ne décrit pas une profession entière.</li>
+</ul>
+<p>Le rapport a au moins le mérite d'être publié avec ses données brutes, ce qui permet à chacun de juger de la solidité des conclusions. En l'état, le 92 % vaut comme signal fort, pas comme mesure précise.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://web.developpez.com/actu/390081/92-pourcent-des-developpeurs-web-ont-utilise-l-IA-dans-le-cadre-de-leur-travail-avec-un-CMS-selon-le-rapport-State-of-CMS-2026-qui-fait-l-objet-de-controverse-en-raison-de-son-faible-echantillon-291-developpeurs/">Developpez — 92 % des développeurs web ont utilisé l'IA dans le cadre de leur travail avec un CMS, selon le rapport State of CMS 2026, qui fait l'objet de controverse en raison de son faible échantillon (291 développeurs)</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Budget 2027 : l'Assemblée valide une hausse record des impôts</title>
+      <link>https://sca64.github.io/news/articles/national-budget-2027-l-assemblee-valide-une-hausse-record-des.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-budget-2027-l-assemblee-valide-une-hausse-record-des</guid>
+      <pubDate>Tue, 15 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Le budget de la France pour 2027 devrait être adopté vendredi, grâce au soutien de l'extrême droite, après une journée de lundi marquée par le rejet de plusieurs motions de censure.</description>
+      <content:encoded><![CDATA[<p>Le budget de la France pour 2027 devrait être adopté vendredi, grâce au soutien de l'extrême droite, après une journée de lundi marquée par le rejet de plusieurs motions de censure. <a href="https://www.lefigaro.fr/elections/presidentielles/budget-de-la-secu-le-gouvernement-echappe-a-une-nouvelle-motion-de-censure-20261214">Le gouvernement a échappé à quatre motions de censure</a>, tant sur le projet de loi de financement de la Sécurité sociale que sur celui de l'État.</p>
+<p>Dans la copie finale, les prélèvements obligatoires vont monter à leur plus haut niveau depuis 2022, <a href="https://www.lemonde.fr/politique/article/2026/12/14/budget-2027-l-assemblee-valide-une-forte-hausse-des-impots_6821622_823448.html">selon Le Monde</a>. Le Figaro chiffre cette hausse : le taux de prélèvement obligatoire grimpera à 44,4 % du PIB l'an prochain.</p>
+<p>Concrètement, <a href="https://www.lefigaro.fr/conjoncture/impots-retraites-mutuelle-donations-ce-que-le-budget-2027-pourrait-changer-concretement-pour-les-francais-des-le-1er-janvier-20261214">les mesures du budget de l'État et du budget de la Sécurité sociale</a> devraient peser sur les finances de millions de Français dès le 1er janvier, touchant à la fois les impôts, les retraites, la mutuelle et les donations.</p>
+<p>Une adoption rendue possible, donc, par un vote favorable de l'extrême droite — un soutien dont la portée politique dépassera sans doute le seul cadre budgétaire, alors que la campagne présidentielle 2027 entre dans sa phase active.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/politique/article/2026/12/14/budget-2027-l-assemblee-valide-une-forte-hausse-des-impots_6821622_823448.html">Le Monde — Budget 2027 : l’Assemblée nationale valide une forte hausse des impôts</a></li>
+<li><a href="https://www.lefigaro.fr/conjoncture/impots-retraites-mutuelle-donations-ce-que-le-budget-2027-pourrait-changer-concretement-pour-les-francais-des-le-1er-janvier-20261214">Le Figaro — Impôts, retraites, mutuelle, donations… Ce que le budget 2027 pourrait changer concrètement pour les Français dès le 1er janvier</a></li>
+<li><a href="https://www.lefigaro.fr/elections/presidentielles/budget-de-la-secu-le-gouvernement-echappe-a-une-nouvelle-motion-de-censure-20261214">Le Figaro — Le gouvernement échappe à quatre motions de censure, la première partie du budget de l’État adoptée</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ligne POLT coupée : pas de train entre Toulouse et Paris à Noël</title>
+      <link>https://sca64.github.io/news/articles/occitanie-ligne-polt-coupee-pas-de-train-entre-toulouse-et-paris.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-ligne-polt-coupee-pas-de-train-entre-toulouse-et-paris</guid>
+      <pubDate>Tue, 15 Dec 2026 05:46:00 GMT</pubDate>
+      <description>La ligne Paris–Orléans–Limoges–Toulouse, dite POLT, est à l'arrêt depuis le déraillement, il y a quelques jours, d'une rame d'essai du nouvel Intercités.</description>
+      <content:encoded><![CDATA[<p>La ligne Paris–Orléans–Limoges–Toulouse, dite POLT, est à l'arrêt depuis le déraillement, il y a quelques jours, d'une rame d'essai du nouvel Intercités. <a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/noel-sans-train-entre-toulouse-et-cahors-la-ligne-polt-coupee-jusqu-au-29-decembre-apres-le-deraillement-du-nouvel-intercites-en-essai-3466214.html">Les usagers de Toulouse et de Cahors sont privés de train au moins jusqu'au 29 décembre</a>, à l'approche des fêtes de fin d'année. Les personnes qui souhaitent rejoindre Paris depuis Toulouse sont invitées à trouver des moyens alternatifs.</p>
+<p>Sur le tronçon nord, la situation reste tout aussi incertaine : <a href="https://actu.fr/occitanie/montauban_82121/apres-le-deraillement-les-trains-pourraient-ne-revenir-qu-apres-noel-entre-cahors-et-montauban-ce-que-l-on-sait_65175289.html">les trains ne circulent plus entre Montauban et Brive au moins jusqu'au 22 décembre</a>, et des cars prennent le relais. Le retour du rail pourrait, selon les éléments disponibles, n'intervenir qu'après Noël.</p>
+<p>Le timing est cruel pour les habitants du Lot, de l'Aveyron et de la Haute-Garonne qui dépendent de cette ligne pour leurs déplacements longue distance, surtout en période de vacances scolaires et de regroupements familiaux.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/noel-sans-train-entre-toulouse-et-cahors-la-ligne-polt-coupee-jusqu-au-29-decembre-apres-le-deraillement-du-nouvel-intercites-en-essai-3466214.html">France 3 Occitanie — Noël sans train entre Toulouse et Cahors : la ligne POLT coupée jusqu'au 29 décembre après le déraillement du nouvel Intercités en essai</a></li>
+<li><a href="https://actu.fr/occitanie/montauban_82121/apres-le-deraillement-les-trains-pourraient-ne-revenir-qu-apres-noel-entre-cahors-et-montauban-ce-que-l-on-sait_65175289.html">Actu Occitanie — Après le déraillement, les trains pourraient ne revenir qu’après Noël entre Cahors et Montauban : ce que l’on sait</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>IA et cyberattaque : deux pirates forcent 80 administrations américaines</title>
+      <link>https://sca64.github.io/news/articles/techno-ia-et-cyberattaque-deux-pirates-forcent-80.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-ia-et-cyberattaque-deux-pirates-forcent-80</guid>
+      <pubDate>Tue, 15 Dec 2026 05:46:00 GMT</pubDate>
+      <description>La Nasa, un laboratoire nucléaire, des tribunaux fédéraux, des dizaines de mairies américaines : voilà l'étendue des dégâts d'une cyberattaque menée par deux pirates épaulés par l'intelligence artificielle .</description>
+      <content:encoded><![CDATA[<p>La Nasa, un laboratoire nucléaire, des tribunaux fédéraux, des dizaines de mairies américaines : voilà l'étendue des dégâts d'une <a href="https://www.lesnumeriques.com/intelligence-artificielle/cyberattaque-a-la-nasa-et-sur-un-site-nucleaire-l-ia-a-permis-a-deux-pirates-d-infiltrer-80-administrations-americaines-n269613.html">cyberattaque menée par deux pirates épaulés par l'intelligence artificielle</a>. Les assaillants ont forcé les serveurs en quelques heures, en exploitant une faille Microsoft corrigée la veille seulement.</p>
+<p>Le détail qui a fait basculer l'affaire est d'une banalité désarmante : les deux pirates se sont fait prendre en laissant traîner leurs propres carnets de bord sur Internet. L'IA avait accéléré l'intrusion ; l'erreur humaine a fait le reste.</p>
+<p>Ce type d'opération à bas coût et à grande échelle n'est pas isolé dans le paysage actuel. <a href="https://next.ink/273814/inesia-des-agents-ia-permettent-des-attaques-pour-des-prix-modiques/">L'INESIA</a>, l'institut qui réunit depuis 2025 l'ANSSI, Inria et le LNE, vient de publier ses premiers rapports de recherche. Le constat est double : les agents IA rendent des attaques accessibles pour des prix dérisoires, mais restent marqués par un manque de fiabilité. Deux facettes que l'affaire américaine illustre à sa façon — une efficacité redoutable dans la première phase, une négligence qui trahit l'humain dans la seconde.</p>
+<p>L'IA n'est pas ici un scénario de science-fiction : c'est un multiplicateur entre les mains d'individus isolés, à l'efficacité parfois limitée par la maladresse ordinaire. Ce qui ne rend l'affaire que plus troublante, puisque le facteur limitant n'est plus la compétence technique mais le soin qu'on prend à effacer ses traces.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/cyberattaque-a-la-nasa-et-sur-un-site-nucleaire-l-ia-a-permis-a-deux-pirates-d-infiltrer-80-administrations-americaines-n269613.html">Les Numériques — Cyberattaque à la Nasa et sur un site nucléaire : l'IA a permis à deux pirates d'infiltrer 80 administrations américaines</a></li>
+<li><a href="https://next.ink/273814/inesia-des-agents-ia-permettent-des-attaques-pour-des-prix-modiques/">Next — INESIA : des agents IA permettent des attaques pour des prix modiques</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Harry Potter à l'école de la désillusion</title>
       <link>https://sca64.github.io/news/articles/culture-harry-potter-a-l-ecole-de-la-desillusion.html</link>
