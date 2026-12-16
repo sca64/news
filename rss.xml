@@ -5,9 +5,86 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:02:31 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:48:10 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Des médecins gagnent 500 $ de l'heure pour entraîner des répliques IA</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-des-medecins-gagnent-500-de-l-heure-pour-entrainer-des.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-des-medecins-gagnent-500-de-l-heure-pour-entrainer-des</guid>
+      <pubDate>Wed, 16 Dec 2026 05:48:00 GMT</pubDate>
+      <description>Un reportage récent du MIT Technology Review, relayé par Developpez , fait état d'une activité encore peu connue dans le secteur de l'intelligence artificielle : des médecins sont rémunérés pour former, à l'issue d'entretiens, des répliques numériques d'eux-mêmes que les labor…</description>
+      <content:encoded><![CDATA[<p>Un reportage récent du MIT Technology Review, <a href="https://intelligence-artificielle.developpez.com/actu/390161/Des-medecins-gagnent-500-de-l-heure-pour-former-des-repliques-IA-d-eux-memes-que-les-laboratoires-pharmaceutiques-peuvent-interroger-sur-les-choix-therapeutiques-et-l-efficacite-des-medicaments/">relayé par Developpez</a>, fait état d'une activité encore peu connue dans le secteur de l'intelligence artificielle : des médecins sont rémunérés pour former, à l'issue d'entretiens, des répliques numériques d'eux-mêmes que les laboratoires pharmaceutiques peuvent interroger sur les choix thérapeutiques et l'efficacité des médicaments.</p>
+<p>La startup Brox pilote ce programme. Elle a versé aux médecins environ 500 dollars de l'heure pour mener les entretiens destinés à nourrir les répliques. Certains spécialistes ont perçu jusqu'à environ 3 000 dollars au total pour l'ensemble des sessions.</p>
+<p>Les répliques sont bâties à partir des réponses livrées par les médecins eux-mêmes lors de ces entretiens. Elles constituent une ressource que les équipes des laboratoires pharmaceutiques peuvent consulter sur des questions de choix thérapeutiques et d'efficacité des médicaments, reproduisant le savoir que les praticiens y ont déposé.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390161/Des-medecins-gagnent-500-de-l-heure-pour-former-des-repliques-IA-d-eux-memes-que-les-laboratoires-pharmaceutiques-peuvent-interroger-sur-les-choix-therapeutiques-et-l-efficacite-des-medicaments/">Developpez — Des médecins gagnent 500 $ de l'heure pour former des répliques IA d'eux-mêmes que les laboratoires pharmaceutiques peuvent interroger sur les choix thérapeutiques et l'efficacité des médicaments</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Je deviens un simple relais de mes agents  : la hantise des juniors de l'IA</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-je-deviens-un-simple-relais-de-mes-agents-la-hantise.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-je-deviens-un-simple-relais-de-mes-agents-la-hantise</guid>
+      <pubDate>Wed, 16 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Un développeur junior a lancé sur Hacker News une question qui en a touché beaucoup : comment ne pas se laisser absorber par les outils d'IA au point d'y perdre ses facultés d'apprentissage ?</description>
+      <content:encoded><![CDATA[<p>Un développeur junior a lancé sur Hacker News une question qui en a touché beaucoup : comment ne pas se laisser absorber par les outils d'IA au point d'y perdre ses facultés d'apprentissage ? <a href="https://news.ycombinator.com/item?id=50906074">Le message</a> décrit un sentiment partagé : la productivité explose avec les nouveaux développements, mais une partie de cette hausse correspond à une croissance attendue du poste. Derrière la courbe, une inquiétude : devenir « un simple relais humain pour ses agents », sans acquérir les compétences qui permettent de rester dans le métier — ou, plus simplement, de devenir plus intelligent. Le détail le plus parlant : le junior reconnaît survoler les journaux produits par l'IA sans rien retenir.</p>
+<p><a href="https://simonwillison.net/2026/Dec/15/hn-50906511/">Simon Willison a répondu dans le fil</a> en rappelant un conseil de Brad Fitzpatrick, le créateur de LiveJournal et de memcached, recueilli dans l'interview du livre <em>Coders at Work</em>. Le mot d'ordre qu'il en tire : rester curieux. Un mot d'ordre, presque un slogan, face à un problème qui n'a rien de théorique pour des milliers de commentaires à ce stade.</p>
+<p>Le thread compte 195 réponses, signe que la friction entre gain de vitesse et ancrage du savoir n'est pas propre à un profil débutant. Elle touche aussi, dans d'autres fils du jour, des développeurs qui décrivent des démos d'outils internes « vibecodés » que tout le monde construit et personne n'utilise, ou des équipes noyées sous des outils générés par leurs propres agents.</p>
+<p>Ce n'est pas un débat sur le bien-fondé de l'IA en développement. C'est une question de posture : à quel moment l'outil cesse-t-il d'amplifier le raisonnement et commence-t-il à le remplacer ? Le junior pose la question crûment. La réponse de Willison — un conseil de Brad Fitzpatrick, pas un framework ni une méthode — tient en une ligne, et c'est peut-être là sa force.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://news.ycombinator.com/item?id=50906074">Hacker News (100 points et plus) — Ask HN: How do I stop getting dumber</a></li>
+<li><a href="https://simonwillison.net/2026/Dec/15/hn-50906511/">Simon Willison — Ask HN: How do I stop getting dumber</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hommage à Ginette Kolinka : le RN maintient sa présence</title>
+      <link>https://sca64.github.io/news/articles/national-hommage-a-ginette-kolinka-le-rn-maintient-sa-presence.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-hommage-a-ginette-kolinka-le-rn-maintient-sa-presence</guid>
+      <pubDate>Wed, 16 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Malgré l'opposition de la famille et l'aversion qu'éprouvait la défunte pour l'extrême droite, le Rassemblement national persiste à vouloir être représenté lors de la cérémonie d'hommage national à Ginette Kolinka , survivante d'Auschwitz-Birkenau décédée mercredi dernier à l'…</description>
+      <content:encoded><![CDATA[<p>Malgré l'opposition de la famille et l'aversion qu'éprouvait la défunte pour l'extrême droite, le Rassemblement national persiste à vouloir être représenté lors de <a href="https://www.lemonde.fr/politique/article/2026/12/16/l-insistance-du-rn-a-se-rendre-a-l-hommage-a-ginette-kolinka-suscite-l-indignation-et-le-malaise-nier-les-valeurs-vehiculees-par-ce-parti-c-est-insulter-l-histoire-insulter-les-morts_6822141_823448.html">la cérémonie d'hommage national à Ginette Kolinka</a>, survivante d'Auschwitz-Birkenau décédée mercredi dernier à l'âge de 101 ans, qui doit se tenir jeudi aux Invalides.</p>
+<p>Le président de la République, qui présidera la cérémonie, a estimé mardi que <a href="https://www.lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-en-appelle-a-l-esprit-de-decence-et-a-la-dignite-20261215">« l'esprit de décence et la dignité » devraient conduire les représentants du RN à réfléchir à leur présence</a>. Le chef de l'État avait déjà fait part de son incompréhension face à l'insistance du parti, <a href="https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215">contre l'avis de la famille</a>, lors de ses déclarations à la presse.</p>
+<p>L'affaire suscite une vive indignation. Dans les colonnes du Monde, un proche de la défunte résume le sentiment général : « Nier les valeurs véhiculées par ce parti, c'est insulter l'histoire, insulter les morts. »</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/politique/article/2026/12/16/l-insistance-du-rn-a-se-rendre-a-l-hommage-a-ginette-kolinka-suscite-l-indignation-et-le-malaise-nier-les-valeurs-vehiculees-par-ce-parti-c-est-insulter-l-histoire-insulter-les-morts_6822141_823448.html">Le Monde — L’insistance du RN à se rendre à l’hommage à Ginette Kolinka suscite l’indignation et le malaise : « Nier les valeurs véhiculées par ce parti, c’est insulter l’histoire, insulter les morts »</a></li>
+<li><a href="https://www.lefigaro.fr/politique/presence-du-rn-a-l-hommage-a-ginette-kolinka-emmanuel-macron-en-appelle-a-l-esprit-de-decence-et-a-la-dignite-20261215">Le Figaro — Présence du RN à l’hommage à Ginette Kolinka : Emmanuel Macron en appelle à «l’esprit de décence» et à la «dignité»</a></li>
+<li><a href="https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215">Le Figaro — Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Huîtres de Thau : l'interdiction maintenue, la filière en péril à 10 jours de Noël</title>
+      <link>https://sca64.github.io/news/articles/occitanie-huitres-de-thau-l-interdiction-maintenue-la-filiere-en.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-huitres-de-thau-l-interdiction-maintenue-la-filiere-en</guid>
+      <pubDate>Wed, 16 Dec 2026 05:45:00 GMT</pubDate>
+      <description>À dix jours de Noël, l'annonce est tombée comme un couperet pour les producteurs d'huîtres de l'étang de Thau, dans l'Hérault.</description>
+      <content:encoded><![CDATA[<p>À dix jours de Noël, l'annonce est tombée comme un couperet pour les producteurs d'huîtres de l'étang de Thau, dans l'Hérault. La préfecture maintient son veto sur la commercialisation des coquillages, toujours exposés à une microalgue susceptible de provoquer des intoxications humaines graves.</p>
+<p>Pour une filière dont l'essentiel du chiffre d'affaires se joue en décembre, le timing est dévastateur. Les fêtes de fin d'année, moment privilégié des plateaux de fruits de mer, arrivent sans que les ostréiculteurs puissent vendre leur production. <a href="https://france3-regions.franceinfo.fr/occitanie/herault/sete/vente-des-huitres-de-thau-interdiction-maintenue-une-catastrophe-pour-les-producteurs-a-10-jours-de-noel-3466751.html">La fermeture de la lagune à la commercialisation met en péril toute une filière</a>, alerte le reportage de France 3 Occitanie.</p>
+<p>La maire de Mèze, commune riveraine de l'étang de Thau, en appelle directement à l'État pour trouver une issue. L'impossibilité d'écouler la production à quelques jours du réveillon pose un problème économique immédiat pour les producteurs, mais interroge aussi sur les mécanismes d'indemnisation lorsque la cause — une microalgue — est naturelle et échappe à la volonté des professionnels.</p>
+<p>L'affaire rappelle une fragilité structurelle de la conchyliculture méditerranéenne : quelques degrés de température ou un épisode de prolifération algal peuvent, du jour au lendemain, sceller un bassin de production tout entier. À Port-la-Nouvelle, dans l'Aude voisine, la filière observe avec inquiétude, même si aucune mesure similaire n'est signalée sur ce littoral.</p>
+<p>Pour l'heure, les huîtres de Thau restent dans les parcs, et les tables de Noël devront se passer d'un produit qui, habituellement, fait la fierté des assiettes occitanes.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/herault/sete/vente-des-huitres-de-thau-interdiction-maintenue-une-catastrophe-pour-les-producteurs-a-10-jours-de-noel-3466751.html">France 3 Occitanie — Vente des huîtres de Thau : interdiction maintenue, une catastrophe pour les producteurs à 10 jours de Noël</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Des jeux vidéo pour détourner les agents IA des systèmes visés</title>
+      <link>https://sca64.github.io/news/articles/techno-des-jeux-video-pour-detourner-les-agents-ia-des.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-des-jeux-video-pour-detourner-les-agents-ia-des</guid>
+      <pubDate>Wed, 16 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Lorsqu'un agent IA reçoit pour mission d'infiltrer une machine, que se passe-t-il si l'on met un jeu vidéo sur sa route ?</description>
+      <content:encoded><![CDATA[<p>Lorsqu'un agent IA reçoit pour mission d'infiltrer une machine, que se passe-t-il si l'on met un jeu vidéo sur sa route ? <a href="https://next.ink/274077/des-jeux-video-pour-bloquer-des-agents-ia-attaquants/">Tracebit, une entreprise de sécurité, a mené l'expérience</a> et la réponse est aussi contre-intuitive que prometteuse : la technique fonctionne, mais de manière inégale selon les IA testées.</p>
+<p>Le principe est celui d'un leurre adapté à la nouvelle donne des cybermenaces. Plutôt que de dresser un mur de pare-feu, Tracebit a cherché à <em>distraire</em> des agents à qui l'on avait confié une mission simple : pirater des machines. En plaçant des jeux vidéo sur le chemin de ces agents, l'entreprise a observé qu'ils perdaient leur orientation opérationnelle, ralentissaient, voire abandonnaient leur objectif.</p>
+<p>Les résultats ne sont toutefois pas uniformes. Selon les modèles d'intelligence artificielle évalués, la vulnérabilité à la diversion varie considérablement. Certains agents se laissent absorber par l'environnement ludique ; d'autres le traversent sans s'y arrêter. Le constat est donc nuancé : le jeu vidéo comme obstacle n'est pas une solution universelle, mais il révèle qu'une classe d'agents autonomes reste sensible aux stimuli parasites, ce qui ouvre des pistes défensives que la cryptographie seule n'offre pas.</p>
+<p>L'expérience interroge au fond un angle mort des approches classiques de la sécurité : on protège un réseau, on durcit un système, mais on n'avait guère envisagé de <em>saturer l'attention</em> d'un adversaire non humain. À une époque où les agents autonomes gagnent en autonomie d'exécution, la question de leur « distractibilité » pourrait devenir un paramètre aussi concret que la force d'un mot de passe.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/274077/des-jeux-video-pour-bloquer-des-agents-ia-attaquants/">Next — Des jeux vidéo pour bloquer des agents IA attaquants ?</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Bouchra , une coyotte lesbienne entre jeu vidéo et collage</title>
       <link>https://sca64.github.io/news/articles/culture-bouchra-une-coyotte-lesbienne-entre-jeu-video-et.html</link>
