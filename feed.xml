@@ -5,9 +5,89 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 16 Dec 2026 20:04:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:48:22 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>À 80 ans, tailleur et zen, il construit un jeu de sagesse avec Claude sur iPad</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-a-80-ans-tailleur-et-zen-il-construit-un-jeu-de.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-a-80-ans-tailleur-et-zen-il-construit-un-jeu-de</guid>
+      <pubDate>Thu, 17 Dec 2026 05:48:00 GMT</pubDate>
+      <description>Un octogénaire qui n'a jamais programmé vient de publier WisdomTable.ai , un « espace de jeu pour la sagesse » qu'il a conçu en quelques mois, assis avec son iPad, en dialoguant avec Claude.</description>
+      <content:encoded><![CDATA[<p>Un octogénaire qui n'a jamais programmé vient de publier <a href="https://wisdomtable.ai/">WisdomTable.ai</a>, un « espace de jeu pour la sagesse » qu'il a conçu en quelques mois, assis avec son iPad, en dialoguant avec Claude.</p>
+<p>Son parcours, il le raconte lui-même dans un message déposé sur Hacker News : tailleur, co-fondateur de The Farm community dans le Tennessee et de The Book Publishing Company, et soixante ans de pratique zen dans la lignée de Suzuki Roshi. « I'm not a programmer », écrit-il, comme une phrase qui devrait clore le débat sur la légitimité de celui qui publie un produit logiciel. Le débat, manifestement, ne s'y est pas arrêté : le fil de discussion a recueilli 163 points et 70 commentaires.</p>
+<p>Le concept qu'il propose tient en une phrase : amener une vraie question, choisir jusqu'à dix voix parmi soixante-dix-neuf — le Bouddha, Jésus, Marc Aurèle, Hannah Arendt, et d'autres que la dépêche coupe avant la fin de la liste — et laisser ces voix répondre. Pas un chatbot qui reformule, pas un générateur de contenu : une table ronde choisie, un peu à la manière d'un conseil qu'on convoque soi-même.</p>
+<p>Ce qui intéresse ici n'est pas tant la qualité du résultat, que le geste : quelqu'un qui a passé six décennies dans une discipline contemplative et une vie dans des métiers manuels s'assoit devant une tablette et <em>parle</em> à un modèle jusqu'à ce que le produit existe. Pas d'éditeur de code, pas de stack, pas d'équipe. Un dialogue, étalé sur des mois, comme on apprend un kata.</p>
+<p>L'outil est en ligne, gratuit, et n'exige ni compte ni soumission à une boutique d'applications.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://wisdomtable.ai/">Hacker News (100 points et plus) — Show HN: I'm 80 and built a wisdom playground with AI</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Un agent IA décroche un diplôme en ligne, les examens à distance en question</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-un-agent-ia-decroche-un-diplome-en-ligne-les-examens-a.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-un-agent-ia-decroche-un-diplome-en-ligne-les-examens-a</guid>
+      <pubDate>Thu, 17 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Un ingénieur logiciel d'OpenAI, Riley Walz, a révélé avoir utilisé un agent d'intelligence artificielle pour valider à sa place l'intégralité des 22 cours d'un diplôme universitaire en ligne de type Associate degree, soit l'équivalent d'un DEUG français, selon les informations…</description>
+      <content:encoded><![CDATA[<p>Un ingénieur logiciel d'OpenAI, Riley Walz, a révélé avoir utilisé un agent d'intelligence artificielle pour valider à sa place l'intégralité des 22 cours d'un diplôme universitaire en ligne de type Associate degree, soit l'équivalent d'un DEUG français, selon les informations rapportées par <a href="https://intelligence-artificielle.developpez.com/actu/390170/Un-agent-d-intelligence-artificielle-obtient-l-equivalent-d-un-DEUG-au-nom-d-un-etudiant-et-jette-le-doute-sur-les-titres-universitaires-obtenus-via-des-examens-en-ligne/">Developpez</a>.</p>
+<p>L'affaire soulève une question qui dépasse le cas individuel : si un agent IA peut traverser un parcours complet de 22 cours à distance, que reste-t-il de la valeur d'un titre obtenu par examens en ligne ? L'ingénieur ne se contente pas d'avoir triché sur un exercice isolé — il a délégué la totalité d'un cursus, de bout en bout, à un agent autonome.</p>
+<p>Ce n'est pas une simple anecdote de tricherie étudiante. Le fait que l'auteur de l'expérience soit ingénieur chez OpenAI lui-même lui donne une visibilité particulière, et le geste ressemble à une démonstration volontaire : montrer, avec ses propres outils, que la vérification d'identité derrière un écran ne suffit plus à garantir qu'une personne humaine a réellement suivi — et réussi — un parcours de formation.</p>
+<p>Le doute porte sur l'ensemble du secteur des diplômes dématérialisés. Les établissements qui organisent des évaluations à distance, sans supervision physique ni contrôles techniques renforcés, se retrouvent face à un problème structurel : un agent capable de passer un diplôme complet pour quelqu'un d'autre vide de son sens le mécanisme même de certification. Le titre continue d'exister administrativement, mais sa valeur informative s'érode au moment même où l'on découvre qu'il peut être obtenu sans que son titulaire ait ouvert un manuel.</p>
+<p>Cette révélation s'inscrit dans une série de signaux qui, cette même journée, interrogent la place des agents autonomes dans des activités censées certifier des compétences humaines — un ingénieur obtient un diplôme par délégation, tandis qu'ailleurs on débat de la responsabilité du développeur quand « l'IA écrit le code ». Les deux questions se rejoignent : à partir de quel niveau d'autonomie d'un agent l'acte de réussite cesse-t-il d'être l'acte d'une personne ?</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390170/Un-agent-d-intelligence-artificielle-obtient-l-equivalent-d-un-DEUG-au-nom-d-un-etudiant-et-jette-le-doute-sur-les-titres-universitaires-obtenus-via-des-examens-en-ligne/">Developpez — Un agent d'intelligence artificielle obtient l'équivalent d'un DEUG au nom d'un étudiant et jette le doute sur les titres universitaires obtenus via des examens en ligne</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>ADN, ascendance sibérienne : une femme morte il y a 23 000 ans</title>
+      <link>https://sca64.github.io/news/articles/occitanie-adn-ascendance-siberienne-une-femme-morte-il-y-a-23.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-adn-ascendance-siberienne-une-femme-morte-il-y-a-23</guid>
+      <pubDate>Thu, 17 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Dans le Lot, une découverte archéologique exceptionnelle vient d'être réalisée : des ossements humains appartenant à une femme morte il y a 23 000 ans, une époque correspondant à l'ère glaciaire, selon France 3 Occitanie .</description>
+      <content:encoded><![CDATA[<p>Dans le Lot, une découverte archéologique exceptionnelle vient d'être réalisée : des ossements humains appartenant à une femme morte il y a 23 000 ans, une époque correspondant à l'ère glaciaire, selon <a href="https://france3-regions.franceinfo.fr/occitanie/lot/cahors/adn-ere-glaciaire-et-ascendance-siberienne-l-incroyable-decouverte-d-une-femme-morte-il-y-a-23-000-ans-dans-le-lot-3466991.html">France 3 Occitanie</a>.</p>
+<p>L'élément le plus remarquable concerne l'analyse génétique des restes. <em>Son ADN révèle un mélange de racines locales, sud-européennes et sibériennes</em>, une combinaison qui, dans les termes même de la dépêche, mérite la qualification d'« incroyable découverte ».</p>
+<p>Ce qui rend le résultat particulièrement intrigant, c'est la coexistence, chez une seule personne ayant vécu durant la dernière période glaciaire, de filiations que l'on associerait volontiers à des aires géographiques très éloignées les unes des autres. Les archéologues qui ont mis au jour les ossements parlent, sans exagérer, d'une découverte exceptionnelle.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/lot/cahors/adn-ere-glaciaire-et-ascendance-siberienne-l-incroyable-decouverte-d-une-femme-morte-il-y-a-23-000-ans-dans-le-lot-3466991.html">France 3 Occitanie — ADN, ère glaciaire et ascendance sibérienne : l'incroyable découverte d'une femme morte il y a 23 000 ans dans le Lot</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>VirtualBox : une mise à jour minimaliste et un avenir en pointillé</title>
+      <link>https://sca64.github.io/news/articles/techno-virtualbox-une-mise-a-jour-minimaliste-et-un-avenir-en.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-virtualbox-une-mise-a-jour-minimaliste-et-un-avenir-en</guid>
+      <pubDate>Thu, 17 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Oracle a mis en ligne le 15 décembre la version 7.2.24 de son hyperviseur gratuit.</description>
+      <content:encoded><![CDATA[<p>Oracle a mis en ligne le 15 décembre la version 7.2.24 de son hyperviseur gratuit. Les notes de version ne détaillent que des correctifs de sécurité et Oracle se borne à préciser qu'il « s'agit d'une version » sans aller plus loin. Le rythme de publication, devenu bien lent, rend chaque parution notable.</p>
+<p>Ce nouvel envoi devrait pourtant être accueilli avec une certaine inquiétude. Selon <a href="https://korben.info/virtualbox-oracle-fin.html?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=flux-principal">Korben</a>, l'architecte du projet aurait quitté Oracle, et un seul nom signe l'ensemble des commits du dépôt public depuis la mi-octobre. <a href="https://next.ink/brief-article/nouvelle-mouture-pour-virtualbox-mais-un-avenir-incertain/">Next</a> traduit sans détour ces signaux par un « avenir incertain », ajoutant que la joie de voir une nouvelle mouture pointer le bout de son nez « sera de courte durée ».</p>
+<p>La seule certitude pour l'heure est que cette mise à jour corrige des failles. Sur la suite, Oracle reste muet.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/brief-article/nouvelle-mouture-pour-virtualbox-mais-un-avenir-incertain/">Next — ☕️ Nouvelle mouture pour VirtualBox, mais un avenir incertain</a></li>
+<li><a href="https://korben.info/virtualbox-oracle-fin.html?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=flux-principal">Korben — VirtualBox</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Présidentielle : la Cour resserre le calendrier autour de Marine Le Pen</title>
+      <link>https://sca64.github.io/news/articles/national-presidentielle-la-cour-resserre-le-calendrier-autour.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-presidentielle-la-cour-resserre-le-calendrier-autour</guid>
+      <pubDate>Thu, 17 Dec 2026 05:46:00 GMT</pubDate>
+      <description>La Cour de cassation a refusé de transmettre les questions prioritaires de constitutionnalité posées par Marine Le Pen dans le dossier des assistants d'eurodéputés du Rassemblement national.</description>
+      <content:encoded><![CDATA[<p>La Cour de cassation a refusé de transmettre les questions prioritaires de constitutionnalité posées par Marine Le Pen dans le dossier des assistants d'eurodéputés du Rassemblement national. En déboutant la leader du RN, la Cour fait ressurgir la question de l'exécution provisoire de sa peine d'inéligibilité, à quelques mois du premier tour de l'élection présidentielle.</p>
+<p>Selon le calendrier rapporté par <a href="https://www.lefigaro.fr/actualite-france/marine-le-pen-une-etape-judiciaire-decisive-dans-la-course-a-la-presidentielle-20261215">Le Figaro</a>, la Cour devrait tenir l'audience de la recevabilité des pourvois le 4 mars, pour une décision attendue le 1er avril, soit «à 17 jours du premier tour de la présidentielle».</p>
+<p>Marine Le Pen se dit prête à faire «campagne avec un boulet au pied» s'il «s'agit de sauver» la France, dans le cadre d'une <a href="https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-david-lisnard-marine-tondelier-jean-luc-melenchon-20261216">étape judiciaire</a> qui pèse sur sa candidature à l'Élysée.</p>
+<p><a href="https://www.lefigaro.fr/politique/decision-de-la-cour-de-cassation-sur-le-pen-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-20261217">Jean-Luc Mélenchon</a>, le candidat insoumis, s'est dit «très surpris» par ce calendrier judiciaire, estimant mercredi que l'examen du pourvoi en cassation risquait de «peser sur le scrutin présidentiel».</p>
+<p>Ce resserrement intervient alors que, comme le note <a href="https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-malgre-les-critiques-contre-le-49-3-les-candidats-se-projettent-dans-un-exercice-du-pouvoir-sans-compromis_6822496_823448.html">Le Monde</a>, les prétendants à l'Élysée se projettent dans un exercice du pouvoir sans compromis, sans évoquer la possibilité de devoir gouverner sans majorité.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lefigaro.fr/actualite-france/marine-le-pen-une-etape-judiciaire-decisive-dans-la-course-a-la-presidentielle-20261215">Le Figaro — Ce qui attend Marine Le Pen après le rejet des QPC par la Cour de cassation</a></li>
+<li><a href="https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-marine-le-pen-david-lisnard-marine-tondelier-jean-luc-melenchon-20261216">Le Figaro — Présidentielle 2027 : Marine Le Pen prête à faire «campagne avec un boulet au pied» s’il «s’agit de sauver» la France</a></li>
+<li><a href="https://www.lefigaro.fr/politique/decision-de-la-cour-de-cassation-sur-le-pen-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-20261217">Le Figaro — Décision de la Cour de cassation sur Le Pen : Mélenchon se dit «très surpris» par le calendrier judiciaire</a></li>
+<li><a href="https://www.lemonde.fr/politique/article/2026/12/17/presidentielle-2027-malgre-les-critiques-contre-le-49-3-les-candidats-se-projettent-dans-un-exercice-du-pouvoir-sans-compromis_6822496_823448.html">Le Monde — Présidentielle 2027 : malgré les critiques contre le 49.3, les candidats se projettent dans un exercice du pouvoir sans compromis</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Waiting for the Out : Dennis Kelly libère le genre carcéral</title>
       <link>https://sca64.github.io/news/articles/series-waiting-for-the-out-dennis-kelly-libere-le-genre.html</link>
