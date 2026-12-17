@@ -5,9 +5,115 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:48:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:04:06 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Le doublement de la TVA sur Canal+ déclenche la colère du cinéma français</title>
+      <link>https://sca64.github.io/news/articles/culture-le-doublement-de-la-tva-sur-canal-declenche-la-colere.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-le-doublement-de-la-tva-sur-canal-declenche-la-colere</guid>
+      <pubDate>Thu, 17 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Le relèvement du taux de TVA à 20 % sur Canal+, voté lundi à l'Assemblée, ne passe pas.</description>
+      <content:encoded><![CDATA[<p>Le relèvement du taux de TVA à 20 % sur Canal+, voté lundi à l'Assemblée, ne passe pas. La chaîne et les organisations professionnelles du cinéma ont fait part de leur indignation après l'annonce, dans un <a href="https://www.telerama.fr/cinema/canal-et-les-organisations-du-cinema-s-insurgent-apres-l-annonce-du-doublement-de-la-tva-pour-la-chaine-7034383.php">article de Télérama</a>.</p>
+<p>Pour Canal+, que la rédaction de Télérama qualifie de « grand financeur des films français », la mesure représente un coup dur. Les professionnels du cinéma rejoignent la chaîne dans une insurrection commune, dénonçant un choix dicté, selon les termes du papier, par un « exécutif en quête de recettes ».</p>
+<p>Le texte ne précise pas le calendrier d'application du nouveau taux ni le montant en jeu pour la filière. Il ne détaille pas non plus les mesures d'accompagnement qui pourraient être envisagées. Ce que l'on retient, c'est la rapidité de la riposte : lundi entériné, lundi même la grogne s'organise, signe que le secteur perçoit dans cette hausse une menace directe sur son financement.</p>
+<p>Canal+ est en effet, depuis des décennies, l'un des principaux contributeurs à la production cinématographique française via ses obligations d'investissement. Tout assèchement de ses marges pourrait, à terme, se répercuter sur le volume de films financés chaque année — mais Télérama ne va pas au-delà de l'expression « coup dur », et il serait malhonnête d'en inventer davantage.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/cinema/canal-et-les-organisations-du-cinema-s-insurgent-apres-l-annonce-du-doublement-de-la-tva-pour-la-chaine-7034383.php">Télérama — Canal+ et les organisations du cinéma s’insurgent après l’annonce du doublement de la TVA pour la chaîne</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Un GPU Huawei déclenche les garde-fous d'Opus 5.5</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-un-gpu-huawei-declenche-les-garde-fous-d-opus-5-5.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-un-gpu-huawei-declenche-les-garde-fous-d-opus-5-5</guid>
+      <pubDate>Thu, 17 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Un développeur qui interroge Claude sur la façon de faire tourner des modèles en local avec deux cartes Atlas 300i de Huawei, en demandant simplement quelles versions de pilote Linux existent et quelles vitesses sont atteignables, s'est vu bloquer par les protections intégrées…</description>
+      <content:encoded><![CDATA[<p>Un développeur qui interroge Claude sur la façon de faire tourner des modèles en local avec deux cartes Atlas 300i de Huawei, en demandant simplement quelles versions de pilote Linux existent et quelles vitesses sont atteignables, s'est vu bloquer par les protections intégrées du modèle. Sa <a href="https://news.ycombinator.com/item?id=50933107">discussion sur Hacker News</a> a rassemblé 292 points et 310 commentaires, signe que l'épisode touche une corde sensible chez beaucoup de pratiquants.</p>
+<p>Le texte posé à l'IA était on ne peut plus terre-à-terre : monter deux Atlas 300i pour exploiter 192 Go de VRAM en local, connaître les pilotes Linux disponibles, les matériels requis, les débits atteignables, et glisser une question sur l'Atlas 350 déjà sorti. Rien de confidentiel, rien de dangereux. Pourtant, le système de sécurité du modèle a identifié la requête comme relevant de la catégorie « Frontier AI » et a redirigé l'utilisateur vers Opus 5, le niveau supérieur de filtrage.</p>
+<p>L'affaire illustre un point de friction de plus en plus visible pour les développeurs qui travaillent avec des modèles d'IA et du matériel alternatif : les garde-fous conçus pour empêcher des usages à risque appliquent des heuristiques larges qui peuvent capturer des questions légitimes d'ingénierie matérielle. Quand un simple comparatif de cartes graphiques pour un usage personnel déclenche un basculement vers un niveau de prudence renforcé, la confiance dans l'outil de développement s'érode.</p>
+<p>Le nombre de commentaires dépasse le nombre de points, ce qui traduit une conversation dense, probablement nourrie par des expériences similaires. Le sujet se situe exactement là où se croisent deux mondes : celui des infrastructures matérielles, souvent documentées de façon éparse en dehors de l'écosystème Nvidia, et celui des modèles d'IA dont les filtres, eux, ne connaissent pas ces zones grises.</p>
+<p>Pour l'instant, le fil reste ouvert.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://news.ycombinator.com/item?id=50933107">Hacker News (100 points et plus) — Opus5.5 safeguards trigger when asking about Huawei GPU and local models</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Harry Potter : les premières critiques encensent la série HBO Max</title>
+      <link>https://sca64.github.io/news/articles/series-harry-potter-les-premieres-critiques-encensent-la.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-harry-potter-les-premieres-critiques-encensent-la</guid>
+      <pubDate>Thu, 17 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Mercredi 16 décembre, à Londres, le monde magique a eu droit à son avant-première mondiale.</description>
+      <content:encoded><![CDATA[<p>Mercredi 16 décembre, à Londres, le monde magique a eu droit à son avant-première mondiale. Les deux premiers épisodes de la très attendue <a href="https://www.numerama.com/pop-culture/2403469-harry-potter-la-serie-a-surpasse-le-film-les-premieres-critiques-sont-excellentes.html">série Harry Potter</a>, dont la diffusion sur HBO Max est fixée au 25 décembre, y ont été projetés devant la presse et un parterre de spectateurs privilégiés. Et le verdict, à en croire les tout premiers retours, est sans appel : les critiques sont dithyrambiques.</p>
+<p>Une phrase revient parmi ces premières impressions, presque comme un mot d'ordre : « La série a surpassé le film ». De quoi, peut-être, apaiser une partie des fans qui abordaient ce projet avec une méfiance tenace. On connaît l'attachement quasi viscéral des spectateurs aux versions cinéma, ancrées dans la mémoire collective, et l'idée d'y toucher sans filet en refroidissait plus d'un.</p>
+<p>Reste que le pari était risqué : adapter à nouveau une œuvre déjà portée à l'écran par une autre génération d'acteurs et de réalisateurs, neuf ans après le dernier film, sans l'aura du cinéma en salles. L'accueil réservé lors de cette projection londonienne suggère que la série trouve, dès ses deux premiers volets, une identité propre qui ne se contente pas d'égaler l'ancien modèle.</p>
+<p>Il faudra désormais attendre le 25 décembre pour que le public puisse se forger son propre avis, loin des réactions enthousiastes d'une salle triée sur le volet. Les promesses sont grandes. La confirmation à grande échelle reste à faire.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.numerama.com/pop-culture/2403469-harry-potter-la-serie-a-surpasse-le-film-les-premieres-critiques-sont-excellentes.html">Numerama Séries — Harry Potter : « La série a surpassé le film », les premières critiques sont excellentes</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Les agents IA consomment 86 200 jetons par requête</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-les-agents-ia-consomment-86-200-jetons-par-requete.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-les-agents-ia-consomment-86-200-jetons-par-requete</guid>
+      <pubDate>Thu, 17 Dec 2026 20:02:00 GMT</pubDate>
+      <description>OpenRouter a publié un rapport, « État de l'IA en 2026 », qui s'appuie sur l'analyse de 3 100 000 milliards de jetons pour cartographier l'utilisation de l'intelligence artificielle à l'échelle mondiale.</description>
+      <content:encoded><![CDATA[<p>OpenRouter a publié un rapport, « État de l'IA en 2026 », qui s'appuie sur l'analyse de 3 100 000 milliards de jetons pour cartographier l'utilisation de l'intelligence artificielle à l'échelle mondiale. Le principal enseignement de cette étude, <a href="https://intelligence-artificielle.developpez.com/actu/390209/Etat-de-l-IA-en-2026-ce-que-revelent-3-100-000-milliards-de-jetons-sur-l-utilisation-de-l-IA-dans-le-monde-cette-annee-un-rapport-d-openrouter-ai/">rapportée par Developpez</a>, porte sur la nature même des requêtes envoyées aux modèles de langage.</p>
+<p>Les agents autonomes sollicitent ces modèles « d'une manière radicalement différente » d'une personne qui tape dans une fenêtre de chat. En octobre, une requête d'agent comportait en moyenne 86 200 tokens, contre environ 3 500 pour une interaction humaine directe. Un écart de volume qui donne la mesure du décalage entre deux usages n'ayant plus guère de points communs en termes de charge.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390209/Etat-de-l-IA-en-2026-ce-que-revelent-3-100-000-milliards-de-jetons-sur-l-utilisation-de-l-IA-dans-le-monde-cette-annee-un-rapport-d-openrouter-ai/">Developpez — État de l'IA en 2026 : ce que révèlent 3 100 000 milliards de jetons sur l'utilisation de l'IA dans le monde cette année, un rapport d'openrouter.ai</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Govee : 37 millions d'objets connectés ouverts par une clé trop simple</title>
+      <link>https://sca64.github.io/news/articles/techno-govee-37-millions-d-objets-connectes-ouverts-par-une.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-govee-37-millions-d-objets-connectes-ouverts-par-une</guid>
+      <pubDate>Thu, 17 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Bouilloires, ampoules, murs lumineux : 37 millions d'appareils connectés de la marque Govee étaient virtuellement exposés sur Internet .</description>
+      <content:encoded><![CDATA[<p>Bouilloires, ampoules, murs lumineux : <a href="https://next.ink/274287/bouilloire-ampoule-ou-mur-lumineux-une-seule-cle-ouvrait-37-millions-dobjets-govee/">37 millions d'appareils connectés de la marque Govee étaient virtuellement exposés sur Internet</a>. La cause, révélée par un chercheur indépendant, tient en une phrase qui confine à l'absurde : la clé de sécurité unique qui protégeait l'accès à l'application Govee Home… était le nom de l'application.</p>
+<p>Concrètement, cette faille critique permettait à un attaquant de piloter à distance les objets et de connaître l'adresse exacte de leurs propriétaires, selon <a href="https://www.lesnumeriques.com/objet-connecte/govee-une-faille-de-securite-exposait-37-millions-d-objets-connectes-et-votre-adresse-mais-tout-ne-sera-pas-regle-avant-2027-n269770.html">Les Numériques</a>. Le fabricant a réagi, mais tous les correctifs ne seront déployés qu'au-delà de 2027.</p>
+<p>L'histoire rappelle une réalité brutale de l'Internet des objets : la sécurité y est souvent pensée en dernier, ou confiée à des garde-fous symboliques plutôt qu'à de véritables mécanismes cryptographiques. Une clé identique au nom du produit offre un niveau de protection aussi solide qu'un cadenas en papier.</p>
+<p>Le pire, dans cette affaire, est l'échelle. Trente-sept millions d'objets, ce n'est pas un incident isolé touchant un modèle marginal : c'est un pan entier d'un catalogue grand public, vendu dans le monde entier, qui reposait sur un secret connu de quiconque savait lire le nom de l'app sur un store d'applications.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/274287/bouilloire-ampoule-ou-mur-lumineux-une-seule-cle-ouvrait-37-millions-dobjets-govee/">Next — Bouilloire, ampoule ou mur lumineux : une seule clé ouvrait 37 millions d’objets Govee</a></li>
+<li><a href="https://www.lesnumeriques.com/objet-connecte/govee-une-faille-de-securite-exposait-37-millions-d-objets-connectes-et-votre-adresse-mais-tout-ne-sera-pas-regle-avant-2027-n269770.html">Les Numériques — Govee : une faille de sécurité exposait 37 millions d’objets connectés et votre adresse, mais tout ne sera pas réglé avant 2027</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Le Parlement abolit le  devoir conjugal  dans le code civil</title>
+      <link>https://sca64.github.io/news/articles/national-le-parlement-abolit-le-devoir-conjugal-dans-le-code.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-le-parlement-abolit-le-devoir-conjugal-dans-le-code</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Le Parlement a adopté une réforme qui inscrit noir sur blanc, dans le code civil, que le mariage n'implique aucune obligation d'avoir des relations sexuelles.</description>
+      <content:encoded><![CDATA[<p>Le Parlement a adopté une réforme qui inscrit noir sur blanc, dans le code civil, que le mariage n'implique aucune obligation d'avoir des relations sexuelles. <a href="https://www.lemonde.fr/politique/article/2026/12/17/le-parlement-met-fin-au-devoir-conjugal-et-inscrit-dans-le-code-civil-que-le-mariage-n-implique-aucune-obligation-d-avoir-des-relations-sexuelles_6822565_823448.html">Cette modification met fin, juridiquement, à ce que l'on appelait le « devoir conjugal »</a>.</p>
+<p>Le texte trouve son origine dans une condamnation de la France par la Cour européenne des droits de l'homme. C'est cette décision qui a contraint le législateur à intervenir pour clarifier la position du droit français.</p>
+<p>La réforme se présente comme un outil double. D'une part, elle vise la lutte contre les violences sexuelles commises au sein du couple : en supprimant toute base juridique à une prétendue obligation conjugale, elle prive d'argument ceux qui, au nom du mariage, prétendraient un droit sur le corps de leur conjoint. D'autre part, elle se veut une défense de la liberté sexuelle et du droit de chacun à disposer de son corps, sans que l'engagement matrimonial puisse y porter atteinte.</p>
+<p>En pratique, il s'agit d'une inscription législative d'un principe que le droit pénal protégeait déjà sur le fond : aucune relation sexuelle ne peut être imposée, qu'on soit marié ou non. Le code civil, jusqu'ici muet sur la question ou interprété de manière ambiguë, porte désormais la formulation explicite.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/politique/article/2026/12/17/le-parlement-met-fin-au-devoir-conjugal-et-inscrit-dans-le-code-civil-que-le-mariage-n-implique-aucune-obligation-d-avoir-des-relations-sexuelles_6822565_823448.html">Le Monde — Le Parlement met fin au « devoir conjugal » et inscrit dans le code civil que le mariage n’implique aucune obligation d’avoir des relations sexuelles</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Maialen Errotabehere, chanter et courir pour briser le silence</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-maialen-errotabehere-chanter-et-courir-pour-briser-le.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-maialen-errotabehere-chanter-et-courir-pour-briser-le</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Dimanche 20 décembre, à Bayonne, une image inattendue s'imposera sur la ligne de départ de la Course du Bout de l'An : une chanteuse installée dans une joëlette, portée par les voix qui l'entourent .</description>
+      <content:encoded><![CDATA[<p>Dimanche 20 décembre, à Bayonne, une image inattendue s'imposera sur la ligne de départ de la Course du Bout de l'An : <a href="https://www.ici.fr/emissions/ici-ca-marche-le-pays-basque-a-du-talent-avec-juliette-geraud/maialen-errotabehere-une-course-en-joelette-pour-faire-entendre-sa-voix-1720898?at_medium=lien_RSS&amp;amp;at_locale=41">une chanteuse installée dans une joëlette, portée par les voix qui l'entourent</a>. Maialen Errotabehere, atteinte du Syndrome d'Ehlers Danlos, prendra le départ d'une course qu'elle ne peut pas courir seule — ni peut-être d'ailleurs comme les autres. Elle y sera portée par les chanteurs du chœur Haiz'Egoa, transformant un effort collectif en manifeste.</p>
+<p>Le geste est simple et dit beaucoup. Pas de discours théorique, pas de table ronde. Une femme, une chaise à deux roues, des voix qui avancent au rythme de ses pas, et le message passe par le corps autant que par les mots : le handicap est là, visible, présent, et il n'a pas à se cacher dans l'arrière-plan des dimanches de fin d'année. Briser le silence lié au handicap, c'est d'abord être là, au grand jour, dans une foule qui court.</p>
+<p>Ce que propose Maialen Errotabehere, c'est moins une performance sportive qu'une façon d'occuper l'espace public autrement. À Bayonne, un dimanche de décembre, entre les illuminations et les préparatifs de Noël, une joëlette portée par un chœur crée un point de convergence inattendu. Ceux qui courent ralentiront peut-être. Ceux qui regardent se retourneront. Et quelque chose, dans la scène, rendra le handicap moins abstrait qu'une circulaire ou qu'un débat.</p>
+<p>L'histoire est aussi celle d'un collectif. Haiz'Egoa n'est pas là en spectateur bienveillant : ses chanteurs deviennent les jambes de celle dont la voix appartient au groupe depuis toujours. La course devient alors une manière de dire que la solidarité n'est pas une assistance qu'on accorde, mais une façon de porter ensemble, concrètement, dans la rue, devant les autres.</p>
+<p>On ne sait pas encore ce que sera le parcours, ni l'accueil. Mais on sait déjà qu'un départ en joëlette portée par un chœur, un dimanche de décembre, aura une drôle de façon de faire entendre les voix du handicap.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/emissions/ici-ca-marche-le-pays-basque-a-du-talent-avec-juliette-geraud/maialen-errotabehere-une-course-en-joelette-pour-faire-entendre-sa-voix-1720898?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — Maialen Errotabehere, une course en joëlette pour faire entendre les voix du handicap</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>À 80 ans, tailleur et zen, il construit un jeu de sagesse avec Claude sur iPad</title>
       <link>https://sca64.github.io/news/articles/dev-ia-a-80-ans-tailleur-et-zen-il-construit-un-jeu-de.html</link>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un GPU Huawei déclenche les garde-fous d'Opus 5.5 — News</title>
+<meta name="description" content="Un développeur qui interroge Claude sur la façon de faire tourner des modèles en local avec deux cartes Atlas 300i de Huawei, en demandant simplement quelles versions de pilote Linux existent et quelles vitesses sont atteignables, s'est vu bloquer par les protections intégrées…">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>Un GPU Huawei déclenche les garde-fous d'Opus 5.5</h1>
+<time datetime="2026-12-17T20:03:00.000Z">17 décembre 2026</time>
+<p>Un développeur qui interroge Claude sur la façon de faire tourner des modèles en local avec deux cartes Atlas 300i de Huawei, en demandant simplement quelles versions de pilote Linux existent et quelles vitesses sont atteignables, s'est vu bloquer par les protections intégrées du modèle. Sa <a href="https://news.ycombinator.com/item?id=50933107">discussion sur Hacker News</a> a rassemblé 292 points et 310 commentaires, signe que l'épisode touche une corde sensible chez beaucoup de pratiquants.</p>
+<p>Le texte posé à l'IA était on ne peut plus terre-à-terre : monter deux Atlas 300i pour exploiter 192 Go de VRAM en local, connaître les pilotes Linux disponibles, les matériels requis, les débits atteignables, et glisser une question sur l'Atlas 350 déjà sorti. Rien de confidentiel, rien de dangereux. Pourtant, le système de sécurité du modèle a identifié la requête comme relevant de la catégorie « Frontier AI » et a redirigé l'utilisateur vers Opus 5, le niveau supérieur de filtrage.</p>
+<p>L'affaire illustre un point de friction de plus en plus visible pour les développeurs qui travaillent avec des modèles d'IA et du matériel alternatif : les garde-fous conçus pour empêcher des usages à risque appliquent des heuristiques larges qui peuvent capturer des questions légitimes d'ingénierie matérielle. Quand un simple comparatif de cartes graphiques pour un usage personnel déclenche un basculement vers un niveau de prudence renforcé, la confiance dans l'outil de développement s'érode.</p>
+<p>Le nombre de commentaires dépasse le nombre de points, ce qui traduit une conversation dense, probablement nourrie par des expériences similaires. Le sujet se situe exactement là où se croisent deux mondes : celui des infrastructures matérielles, souvent documentées de façon éparse en dehors de l'écosystème Nvidia, et celui des modèles d'IA dont les filtres, eux, ne connaissent pas ces zones grises.</p>
+<p>Pour l'instant, le fil reste ouvert.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://news.ycombinator.com/item?id=50933107">Hacker News (100 points et plus) — Opus5.5 safeguards trigger when asking about Huawei GPU and local models</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>
