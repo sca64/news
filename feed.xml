@@ -5,9 +5,102 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:47:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:02:39 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Le cinéma français sous l'Occupation, entre censure et compromissions</title>
+      <link>https://sca64.github.io/news/articles/culture-le-cinema-francais-sous-l-occupation-entre-censure-et.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-le-cinema-francais-sous-l-occupation-entre-censure-et</guid>
+      <pubDate>Fri, 18 Dec 2026 20:02:00 GMT</pubDate>
+      <description>La Fondation Seydoux consacre à Paris une exposition éclairante à une période trouble que l'histoire du cinéma a parfois tendance à survoler : l'Occupation.</description>
+      <content:encoded><![CDATA[<p>La <a href="https://www.telerama.fr/cinema/le-cinema-en-france-sous-l-occupation-une-expo-eclairante-a-la-fondation-seydoux-pathe-7034409.php">Fondation Seydoux</a> consacre à Paris une exposition éclairante à une période trouble que l'histoire du cinéma a parfois tendance à survoler : l'Occupation. Jusqu'au 10 juillet, le public peut y découvrir un ensemble riche en archives et en films qui donne à voir le quotidien d'un secteur sous contrainte.</p>
+<p>Les thèmes abordés dessinent un paysage contraignant. Censure d'État. Films américains bannis des écrans. Salles de projection réservées aux productions allemandes. Autant de mécanismes qui redessinent, en quelques mois, la géographie culturelle des salles françaises. À ces mesures administratives s'ajoutent les compromissions de certains exploitants, qui ont choisi de composer avec l'ordre nouveau plutôt que de résister.</p>
+<p>C'est peut-être là que réside l'intérêt le plus vif de cette exposition : au-delà des faits de censure, largement documentés par ailleurs, ce sont les comportements individuels — ceux des exploitants, des projectionnistes, du public — que les archives mises en regard tentent de restituer. Le cinéma sous l'Occupation n'est pas seulement une affaire de propagande ou d'interdits ; c'est aussi une question de petits arrangements, de silences et de survie économique dans un secteur entièrement réquisitionné par l'occupant.</p>
+<p>Le format choisi — riche en documents et en projections — laisse entendre que l'exposition ne se limite pas à un discours historique posé en surplomb, mais tente de remettre le spectateur dans la position de celui qui, entre 1940 et 1944, entrait dans une salle et découvrait un programme radicalement différent de celui auquel il était habitué. Pas de films hollywoodiens, pas de liberté éditoriale, des salles partagées entre productions allemandes et ce que le régime de Vichy tolérait.</p>
+<p>Une exposition qui, à en croire <a href="https://www.telerama.fr/cinema/le-cinema-en-france-sous-l-occupation-une-expo-eclairante-a-la-fondation-seydoux-pathe-7034409.php">Télérama</a>, « éclaire » cette période trouble. Le mot est juste : il s'agit moins de porter un jugement que d'éclairer des zones d'ombre encore trop peu fréquentées dans la mémoire cinématographique française.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/cinema/le-cinema-en-france-sous-l-occupation-une-expo-eclairante-a-la-fondation-seydoux-pathe-7034409.php">Télérama — Le cinéma en France sous l’Occupation, une expo éclairante à la Fondation Seydoux</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Opencode Desktop tourne la page Electron au profit d'un rendu natif en Rust</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-opencode-desktop-tourne-la-page-electron-au-profit-d.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-opencode-desktop-tourne-la-page-electron-au-profit-d</guid>
+      <pubDate>Fri, 18 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Le client desktop d'Opencode, outil d'assistance au codage propulsé par l'intelligence artificielle, a franchi un pas symbolique dans sa version 2.6.0 : Electron et SolidJS sont définitivement abandonnés au profit d'une architecture native en Rust, adossée au moteur graphique …</description>
+      <content:encoded><![CDATA[<p>Le client desktop d'Opencode, outil d'assistance au codage propulsé par l'intelligence artificielle, a franchi un pas symbolique dans sa <a href="https://rust.developpez.com/actu/390299/Aurevoir-Electron-Opencode-Desktop-passe-a-une-architecture-native-en-Rust-propulsee-par-le-moteur-graphique-Rune/">version 2.6.0</a> : Electron et SolidJS sont définitivement abandonnés au profit d'une architecture native en Rust, adossée au moteur graphique baptisé Rune. Le rendu s'effectue désormais directement sur le processeur graphique, sans la couche d'abstraction Chromium/Node qui caractérisait jusqu'ici les applications Electron.</p>
+<p>Ce basculement relance, dans la communauté des développeurs, le débat récurrent sur le bien-fondé d'Electron pour des outils dont l'interface reste relativement simple. Opencode rejoint ainsi le camp de ceux qui jugent le poids mémoire et la latence d'un navigateur embarqué disproportionnés pour un éditeur ou un assistant de code, même enrichi de fonctionnalités d'IA.</p>
+<p>Rune, le moteur de rendu choisi pour succéder à SolidJS, promet une exécution native sur GPU depuis Rust — un choix cohérent avec la dynamique de l'écosystème Rust côté systèmes et outils, déjà illustrée ailleurs dans ce flux par des projets comme <a href="https://github.com/tczajka/slow-sort">l'alternative de tri de chaînes</a> qui montre les limites quadratiques des implémentations actuelles de GCC, Clang et Rust.</p>
+<p>Pour les utilisateurs d'Opencode, la question désormais ouverte est celle de la parité fonctionnelle après la migration : le rendu natif en Rust couvrira-t-il l'ensemble des capacités graphiques qu'Electron offrait, notamment pour les rendus interactifs complexes ?</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://rust.developpez.com/actu/390299/Aurevoir-Electron-Opencode-Desktop-passe-a-une-architecture-native-en-Rust-propulsee-par-le-moteur-graphique-Rune/">Developpez — Aurevoir Electron : Opencode Desktop passe à une architecture native en Rust propulsée par le moteur graphique Rune</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>L'Attaque des Titans : J.A. Bayona aux commandes de l'adaptation hollywoodienne</title>
+      <link>https://sca64.github.io/news/articles/series-l-attaque-des-titans-j-a-bayona-aux-commandes-de-l.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-l-attaque-des-titans-j-a-bayona-aux-commandes-de-l</guid>
+      <pubDate>Fri, 18 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Après plusieurs années de développement et un premier changement de réalisateur, l'adaptation en prises de vues réelles de L'Attaque des Titans semble enfin prendre forme.</description>
+      <content:encoded><![CDATA[<p>Après plusieurs années de développement et un premier changement de réalisateur, l'adaptation en prises de vues réelles de <em><a href="https://www.numerama.com/pop-culture/2403961-lattaque-des-titans-ladaptation-hollywoodienne-du-manga-a-trouve-son-nouveau-realisateur-et-il-vous-dit-surement-quelque-chose.html">L'Attaque des Titans</a></em> semble enfin prendre forme. Warner Bros. a confié la réalisation du long-métrage à J.A. Bayona, cinéaste espagnol à qui l'on doit notamment <em>Jurassic World: Fallen Kingdom</em> et <em>Le Cercle des neiges</em>.</p>
+<p>Le choix de Bayona intervient après un long passage à vide pour le projet. La nouvelle n'est pas que le film avance : c'est surtout que le nom du réalisateur évoque quelque chose au spectateur moyen. Ce n'était pas le cas du premier réalisateur annoncé, dont le projet avait fini par s'enliser.</p>
+<p>On notera la cohérence du profil : Bayona a déjà dirigé une superproduction hollywoodienne avec des créatures gigantesques (<em>Fallen Kingdom</em>), et a mené une reconstitution en conditions extrêmes où la tension humaine comptait autant que le spectacle (<em>Le Cercle des neiges</em>). Le cahier des charges de l'adaptation d'un manga où des colosses dévorent une humanité retranchée derrière des murs n'est pas si éloigné.</p>
+<p>Côté manga original, le récit de Hajime Isayama a déjà connu une adaptation en séries animées japonaises. C'est la première fois qu'une version américaine en prises de vues réelles paraît approcher d'un tournage.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.numerama.com/pop-culture/2403961-lattaque-des-titans-ladaptation-hollywoodienne-du-manga-a-trouve-son-nouveau-realisateur-et-il-vous-dit-surement-quelque-chose.html">Numerama Séries — L’Attaque des Titans : l’adaptation hollywoodienne du manga a trouvé son nouveau réalisateur, et il vous dit sûrement quelque chose</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Un réacteur nucléaire alimente un PC Nvidia pour faire tourner une IA</title>
+      <link>https://sca64.github.io/news/articles/techno-un-reacteur-nucleaire-alimente-un-pc-nvidia-pour-faire.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-un-reacteur-nucleaire-alimente-un-pc-nvidia-pour-faire</guid>
+      <pubDate>Fri, 18 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Dans l'Utah, aux États-Unis, une entreprise nommée Valar Atomics vient de réaliser un exercice aussi simple sur le papier qu'inédit dans les faits : alimenter directement un ordinateur de bureau Nvidia avec l'électricité produite par son propre réacteur nucléaire.</description>
+      <content:encoded><![CDATA[<p>Dans l'Utah, aux États-Unis, une entreprise nommée <a href="https://www.lesnumeriques.com/intelligence-artificielle/une-entreprise-alimente-directement-un-ordinateur-nvidia-avec-un-reacteur-nucleaire-pour-faire-fonctionner-une-intelligence-artificielle-sans-connexion-au-reseau-electrique-n269783.html">Valar Atomics</a> vient de réaliser un exercice aussi simple sur le papier qu'inédit dans les faits : alimenter directement un ordinateur de bureau Nvidia avec l'électricité produite par son propre réacteur nucléaire. Le réacteur en question, baptisé Ward 250, fournit l'énergie nécessaire à la machine, sur laquelle tourne un modèle d'intelligence artificielle en local.</p>
+<p>Le détail qui retient l'attention, c'est l'autonomie énergétique complète de l'installation. Pas de câble branché au réseau public, pas de compteur Linky, pas d'abonnement. Le réacteur alimente la carte graphique, la carte graphique fait tourner le modèle, et tout le circuit vit en vase clos, sans aucune connexion au réseau électrique.</p>
+<p>L'exercice peut paraître démesuré pour un simple ordinateur de bureau, et il l'est probablement sur le plan purement énergétique. Mais il pose une question technique concrète, à l'heure où la consommation des infrastructures d'IA devient un sujet de débat public : peut-on découpler entièrement le calcul d'intelligence artificielle des réseaux électriques existants, et jusqu'à quelle échelle ?</p>
+<p>Ce n'est pas une ferme de datacenters alimentée par une centrale entière. C'est un bureau, une carte Nvidia, un modèle qui tourne, et un petit réacteur qui lui fournit sa prise. La démonstration tient dans l'autonomie plus que dans la puissance.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/une-entreprise-alimente-directement-un-ordinateur-nvidia-avec-un-reacteur-nucleaire-pour-faire-fonctionner-une-intelligence-artificielle-sans-connexion-au-reseau-electrique-n269783.html">Les Numériques — Une entreprise alimente directement un ordinateur Nvidia avec un réacteur nucléaire pour faire fonctionner une intelligence artificielle sans connexion au réseau électrique</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Le BHV, 170 ans de grand magasin parisien, sera liquidé en janvier</title>
+      <link>https://sca64.github.io/news/articles/national-le-bhv-170-ans-de-grand-magasin-parisien-sera-liquide.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-le-bhv-170-ans-de-grand-magasin-parisien-sera-liquide</guid>
+      <pubDate>Fri, 18 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Le tribunal des activités économiques de Paris, qui tenait vendredi une audience à huis clos, n'a retenu aucune des offres de reprise du BHV Marais .</description>
+      <content:encoded><![CDATA[<p>Le tribunal des activités économiques de Paris, qui tenait vendredi une audience à huis clos, n'a retenu aucune des offres de reprise du <a href="https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html">BHV Marais</a>. Le grand magasin parisien, <a href="https://www.lefigaro.fr/societes/le-bhv-s-achemine-vers-une-liquidation-judiciaire-apres-170-ans-d-existence-20261218">placé en redressement judiciaire depuis début novembre</a>, s'achemine vers une issue définitive : la liquidation judiciaire sera officiellement annoncée le 11 janvier 2027, selon l'avocat des salariés.</p>
+<p>Près de 660 salariés vont être licenciés à l'issue de cette décision. Fondé il y a 170 ans, le magasin emblématique du boulevard de la Révolution française — entre la rue de Rivoli et la place de l'Hôtel-de-Ville — n'aura donc pas survécu au redressement.</p>
+<p>Le Figaro parle d'un « immense gâchis ». Le Monde détaille le calendrier : c'est l'avocat des salariés qui confirme la date du 11 janvier, le tribunal ayant examiné ce vendredi les projets de reprise sans en retenir aucun.</p>
+<p>Aucun repreneur n'aura donc convaincu la juridiction, malgré plusieurs mois de procédure collective. Les organisations syndicales, qui suivaient l'audience à huis clos, n'ont pour l'heure pas communiqué de plan de sauvegarde alternatif. Le sort des salariés du magasin parisien sera désormais celui des créanciers et de l'assurance chômage.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html">Le Monde — Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés</a></li>
+<li><a href="https://www.lefigaro.fr/societes/le-bhv-s-achemine-vers-une-liquidation-judiciaire-apres-170-ans-d-existence-20261218">Le Figaro — «Un immense gâchis» : le BHV s’achemine vers une liquidation judiciaire, après 170 ans d’existence</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fêtes de Bayonne 2027 : ce sera le jeudi 15 juillet</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-fetes-de-bayonne-2027-ce-sera-le-jeudi-15-juillet.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-fetes-de-bayonne-2027-ce-sera-le-jeudi-15-juillet</guid>
+      <pubDate>Fri, 18 Dec 2026 20:00:00 GMT</pubDate>
+      <description>La mairie de Bayonne l'a confirmé par communiqué ce vendredi après-midi : les Fêtes de Bayonne 2027 débuteront le jeudi 15 juillet , et non le mercredi 14 comme cela était initialement prévu.</description>
+      <content:encoded><![CDATA[<p>La mairie de Bayonne l'a confirmé par communiqué ce vendredi après-midi : <a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/c-est-officiel-les-fetes-de-bayonne-2027-commenceront-le-jeudi-15-juillet-4546193?at_medium=lien_RSS&amp;amp;at_locale=41">les Fêtes de Bayonne 2027 débuteront le jeudi 15 juillet</a>, et non le mercredi 14 comme cela était initialement prévu. Une journée de décalage qui, loin d'être anodine pour une édition très attendue, s'explique par des contraintes nationales de sécurité.</p>
+<p>Comme ICI Pays Basque l'avait révélé, <a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/les-fetes-de-bayonne-2027-pourraient-debuter-le-jeudi-et-non-le-mercredi-pour-des-raisons-de-securite-7257431?at_medium=lien_RSS&amp;amp;at_locale=41">des discussions étaient en cours entre le maire de Bayonne et la préfecture des Pyrénées-Atlantiques</a> pour réévaluer le calendrier. Le problème est simple : le mercredi 14 juillet, les effectifs de maintien de l'ordre seront mobilisés ailleurs pour des raisons de sécurité nationale, et la ville ne pourrait pas compter sur le dispositif habituel pour encadrer une ouverture de fête qui draine des centaines de milliers de personnes dans les rues de la cité labourdine.</p>
+<p>En décalant le lancement de vingt-quatre heures, la municipalité préserve la capacité de la préfecture à assurer la sécurité de l'événement tout en offrant aux festayres quatre journées et demie de célébration, comme à l'accoutumée, du jeudi soir au lundi soir.</p>
+<p>C'est également lors du conseil municipal du même jeudi que les élus ont voté une autre délibération qui touchera directement le quotidien des fêtards : la fin des verres consignés, remplacés par des gobelets réutilisables que chaque festayre devra acheter et conserver, y compris à la Foire au Jambon.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/c-est-officiel-les-fetes-de-bayonne-2027-commenceront-le-jeudi-15-juillet-4546193?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — Les Fêtes de Bayonne 2027 commenceront le jeudi 15 juillet, confirme la mairie</a></li>
+<li><a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/les-fetes-de-bayonne-2027-pourraient-debuter-le-jeudi-et-non-le-mercredi-pour-des-raisons-de-securite-7257431?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — Le début des fêtes de Bayonne 2027 envisagé le jeudi et non le mercredi pour des raisons de sécurité</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>OpenAI revendique la conjecture de Beal, Anthropic lance Claude Conjectures</title>
       <link>https://sca64.github.io/news/articles/dev-ia-openai-revendique-la-conjecture-de-beal-anthropic.html</link>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opencode Desktop tourne la page Electron au profit d'un rendu natif en Rust — News</title>
+<meta name="description" content="Le client desktop d'Opencode, outil d'assistance au codage propulsé par l'intelligence artificielle, a franchi un pas symbolique dans sa version 2.6.0 : Electron et SolidJS sont définitivement abandonnés au profit d'une architecture native en Rust, adossée au moteur graphique …">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>Opencode Desktop tourne la page Electron au profit d'un rendu natif en Rust</h1>
+<time datetime="2026-12-18T20:02:00.000Z">18 décembre 2026</time>
+<p>Le client desktop d'Opencode, outil d'assistance au codage propulsé par l'intelligence artificielle, a franchi un pas symbolique dans sa <a href="https://rust.developpez.com/actu/390299/Aurevoir-Electron-Opencode-Desktop-passe-a-une-architecture-native-en-Rust-propulsee-par-le-moteur-graphique-Rune/">version 2.6.0</a> : Electron et SolidJS sont définitivement abandonnés au profit d'une architecture native en Rust, adossée au moteur graphique baptisé Rune. Le rendu s'effectue désormais directement sur le processeur graphique, sans la couche d'abstraction Chromium/Node qui caractérisait jusqu'ici les applications Electron.</p>
+<p>Ce basculement relance, dans la communauté des développeurs, le débat récurrent sur le bien-fondé d'Electron pour des outils dont l'interface reste relativement simple. Opencode rejoint ainsi le camp de ceux qui jugent le poids mémoire et la latence d'un navigateur embarqué disproportionnés pour un éditeur ou un assistant de code, même enrichi de fonctionnalités d'IA.</p>
+<p>Rune, le moteur de rendu choisi pour succéder à SolidJS, promet une exécution native sur GPU depuis Rust — un choix cohérent avec la dynamique de l'écosystème Rust côté systèmes et outils, déjà illustrée ailleurs dans ce flux par des projets comme <a href="https://github.com/tczajka/slow-sort">l'alternative de tri de chaînes</a> qui montre les limites quadratiques des implémentations actuelles de GCC, Clang et Rust.</p>
+<p>Pour les utilisateurs d'Opencode, la question désormais ouverte est celle de la parité fonctionnelle après la migration : le rendu natif en Rust couvrira-t-il l'ensemble des capacités graphiques qu'Electron offrait, notamment pour les rendus interactifs complexes ?</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://rust.developpez.com/actu/390299/Aurevoir-Electron-Opencode-Desktop-passe-a-une-architecture-native-en-Rust-propulsee-par-le-moteur-graphique-Rune/">Developpez — Aurevoir Electron : Opencode Desktop passe à une architecture native en Rust propulsée par le moteur graphique Rune</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>
