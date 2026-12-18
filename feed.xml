@@ -5,9 +5,92 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:04:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:47:10 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI revendique la conjecture de Beal, Anthropic lance Claude Conjectures</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-openai-revendique-la-conjecture-de-beal-anthropic.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-openai-revendique-la-conjecture-de-beal-anthropic</guid>
+      <pubDate>Fri, 18 Dec 2026 05:47:00 GMT</pubDate>
+      <description>OpenAI a annoncé que l'un de ses modèles d'intelligence artificielle avait résolu la conjecture de Beal , un problème mathématique célèbre assorti d'une récompense d'un million de dollars.</description>
+      <content:encoded><![CDATA[<p>OpenAI a annoncé que l'un de ses modèles d'intelligence artificielle avait résolu la <a href="https://intelligence-artificielle.developpez.com/actu/390218/OpenAI-annonce-que-l-un-de-ses-modeles-d-IA-a-resolu-la-conjecture-de-Beal-un-celebre-probleme-mathematique-dote-d-une-recompense-d-un-million/">conjecture de Beal</a>, un problème mathématique célèbre assorti d'une récompense d'un million de dollars. Pour étayer son annonce, OpenAI a réussi à traduire la démonstration générée par l'IA en langage formel, une étape clé pour la vérification par la communauté mathématique.</p>
+<p>Quelques heures plus tôt, Anthropic publiait de son côté une page intitulée <a href="https://www.anthropic.com/conjectures">Claude Conjectures</a>, qui a immédiatement capté l'attention de la communauté Hacker News avec 548 points et 319 commentaires en tête des discussions. Le titre suffit à situer le projet : il s'agit d'un espace dédié aux conjectures mathématiques abordées par le modèle de Claude. On ignore encore le détail du contenu et les problèmes effectivement résolus.</p>
+<p>Les deux laboratoires convergent donc sur un même créneau, celui de la preuve automatique assistée par l'IA. OpenAI choisit l'angle de l'exploit ponctuel — un problème nommé, un chiffre rond, un million de dollars — tandis qu'Anthropic semble miser sur un format plus continu, une page ouverte, sans annonce d'un résultat unique.</p>
+<p>En marge de ces deux initiatives, un <a href="https://defensesindepth.bio/mathocalypse-tracker/">Mathocalypse Tracker</a> recense les tentatives de résolution de problèmes ouverts par l'IA, avec 107 points sur Hacker News. On ne sait pas encore si les annonces d'OpenAI et d'Anthropic y figurent.</p>
+<p>Pour l'instant, seule la revendication d'OpenAI sur la conjecture de Beal est formulée en termes suffisamment précis pour être soumise à une vérification indépendante. Anthropic, avec sa page ouverte, laisse pour le moment le lecteur découvrir le contenu par lui-même.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390218/OpenAI-annonce-que-l-un-de-ses-modeles-d-IA-a-resolu-la-conjecture-de-Beal-un-celebre-probleme-mathematique-dote-d-une-recompense-d-un-million/">Developpez — OpenAI annonce que l'un de ses modèles d'IA a résolu la conjecture de Beal, un célèbre problème mathématique doté d'une récompense d'un million $</a></li>
+<li><a href="https://www.anthropic.com/conjectures">Hacker News (100 points et plus) — Claude Conjectures</a></li>
+<li><a href="https://defensesindepth.bio/mathocalypse-tracker/">Hacker News (100 points et plus) — Mathocalypse Tracker</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Mistral 5 Nano et Flash : deux modèles à fenêtre d'un million de tokens</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-mistral-5-nano-et-flash-deux-modeles-a-fenetre-d-un.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-mistral-5-nano-et-flash-deux-modeles-a-fenetre-d-un</guid>
+      <pubDate>Fri, 18 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Mistral AI a dévoilé ce que sa page d'annonce baptise Mistral 5 , une nouvelle génération de modèles déclinée en deux variantes — Nano et Flash — qui ont immédiatement déclenché l'engouement de la communauté technique : le fil de discussion Hacker News associé a franchi les mi…</description>
+      <content:encoded><![CDATA[<p>Mistral AI a dévoilé ce que sa page d'annonce baptise <a href="https://mistral.ai/news/mistral-5/">Mistral 5</a>, une nouvelle génération de modèles déclinée en deux variantes — Nano et Flash — qui ont immédiatement déclenché l'engouement de la communauté technique : le fil de discussion Hacker News associé a franchi les mille points en quelques heures.</p>
+<p>Le détail technique le plus marquant, tel que le relaie le titre du <a href="https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7">dépêché Hugging News</a>, concerne la fenêtre de contexte : les deux modèles s'inscrivent dans la catégorie du million de tokens. Sur un marché déjà saturé de modèles « light » et « mini » à vocation embarquée ou à bas coût d'inférence, une telle fenêtre change la donne pour les cas d'usage qui mobilisent de longs documents, de grosses bases de code ou des transcripts étendus.</p>
+<p>Le tweet officiel de <a href="https://twitter.com/MistralAI/status/2133584867233268201">Mistral AI</a> confirme la sortie, sans en détailler les caractéristiques supplémentaires dans la dépêche qui lui est associée.</p>
+<p>Ce qui retient l'attention, au-delà du produit, c'est le rythme. Mistral enchaîne les lancements de modèles — Nano, Flash, les familles précédentes — avec une cadence qui rappelle celle des géants américains, tout en conservant une identité de laboratoire français qui fait la spécificité du positionnement sur un marché dominé par les laboratoires de la côte Pacifique.</p>
+<p>Les 314 commentaires du fil HN témoignent d'une discussion nourrie : benchmarks, choix de contexte, comparaisons avec les modèles concurrents, interrogations sur la disponibilité effective des API. Le chiffre d'engagement suggère que l'annonce touche un public large, au-delà du cercle des développeurs déjà abonnés à l'écosystème Mistral.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://mistral.ai/news/mistral-5/">Hacker News (100 points et plus) — Mistral 5 Nano and Flash</a></li>
+<li><a href="https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7">Hacker News (100 points et plus) — Mistral 5 Flash and Nano</a></li>
+<li><a href="https://twitter.com/MistralAI/status/2133584867233268201">Hacker News (100 points et plus) — New Mistral Model</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anna's Archive perd ses serveurs et annonce sa probable fermeture</title>
+      <link>https://sca64.github.io/news/articles/techno-anna-s-archive-perd-ses-serveurs-et-annonce-sa.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-anna-s-archive-perd-ses-serveurs-et-annonce-sa</guid>
+      <pubDate>Fri, 18 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Depuis mercredi 16 décembre, Anna's Archive ne répond plus .</description>
+      <content:encoded><![CDATA[<p>Depuis mercredi 16 décembre, <a href="https://www.lesnumeriques.com/societe-numerique/anna-s-archive-ferme-la-plus-grande-bibliotheque-pirate-du-web-privee-de-ses-serveurs-n269740.html">Anna's Archive ne répond plus</a>. Le plus vaste catalogue pirate de livres et de publications scientifiques du Web, qui rassemblait des millions de visiteurs venus chercher un roman épuisé, un manuel hors de prix ou une thèse introuvable, n'est plus qu'un message d'adieu de quelques lignes sur son domaine en .gl.</p>
+<p>L'équipe de bénévoles qui anime le projet explique, sur ce même domaine, être « dans l'incapacité de continuer ». La formule est sobre mais sans équivoque : « En raison de ce qui semble être une mesure coercitive, nous n'avons plus accès à nos serveurs ». Les animateurs disent avoir perdu l'accès à leurs serveurs et à presque tous leurs dons, sans savoir qui a agi. Ils assurent « aller bien », tout en précisant que les dons ne seront pas remboursés.</p>
+<p><a href="https://korben.info/annas-archive-fermeture.html?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=flux-principal">Les dons ne seront pas remboursés</a>, et une clé PGP doit désormais authentifier toute annonce officielle — un signal que l'équipe anticipe des communications usurpées dans les jours à venir. Le projet ne parle pas d'une suspension temporaire : c'est une fin probable.</p>
+<p><a href="https://next.ink/brief-article/annas-archive-annonce-sa-fermeture/">Le site ne répond plus depuis le 16 décembre</a>, et le flou sur l'identité de l'acteur à l'origine de la coupure entretient un silence pesant. Pas de communiqué d'une agence, pas de communiqué judiciaire, pas de revendication. Juste une page blanche et une promesse que la clé PGP, elle, fonctionne encore.</p>
+<p>Pour les lecteurs qui utilisaient Anna's Archive comme dernier recours contre des ouvrages épuisés ou des articles scientifiques verrouillés derrière des paywalls de revues universitaires, la fermeture pose une question qui restera sans réponse tant que personne n'aura expliqué ce qui s'est passé : qui a coupé le courant, et au nom de quoi ?</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/brief-article/annas-archive-annonce-sa-fermeture/">Next — ☕️ Anna’s Archive annonce sa fermeture</a></li>
+<li><a href="https://www.lesnumeriques.com/societe-numerique/anna-s-archive-ferme-la-plus-grande-bibliotheque-pirate-du-web-privee-de-ses-serveurs-n269740.html">Les Numériques — Anna's Archive ferme : la plus grande bibliothèque pirate du Web privée de ses serveurs</a></li>
+<li><a href="https://korben.info/annas-archive-fermeture.html?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=flux-principal">Korben — Anna's Archive, coupé de ses serveurs, annonce sa probable fin</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Procès Bolloré : la défense réclame la relaxe</title>
+      <link>https://sca64.github.io/news/articles/national-proces-bollore-la-defense-reclame-la-relaxe.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-proces-bollore-la-defense-reclame-la-relaxe</guid>
+      <pubDate>Fri, 18 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Au dernier jour du procès de Vincent Bolloré à Paris, jeudi 17 décembre, ses conseils ont plaidé en faveur d'un acquittement pur et simple.</description>
+      <content:encoded><![CDATA[<p>Au dernier jour du procès de Vincent Bolloré à Paris, jeudi 17 décembre, ses conseils ont plaidé en faveur d'un acquittement pur et simple. <a href="https://www.lemonde.fr/societe/article/2026/12/18/au-proces-bollore-la-defense-plaide-l-absence-d-offre-corruptrice-et-demande-la-relaxe_6822755_3224.html">L'homme d'affaires</a>, jugé notamment pour « corruption d'agent public étranger » au Togo, comparaissait aux côtés de deux de ses anciens subordonnés.</p>
+<p>Face à la cour, la défense a construit son argumentaire autour d'une double négation : il n'y a pas eu d'« offre corruptrice », affirment les avocats, et « il n'y a pas dans ce dossier de faisceaux d'indices graves et concordants ». Autrement dit, rien ne permettrait, selon eux, d'établir les faits reprochés à l'accusation.</p>
+<p>La plaidoire de la défense clôt ainsi les débats de ce procès parisien, sans que les dépêches ne précisent le calendrier d'éventuelles décisions de justice. La demande de relaxe formulée jeudi 17 décembre est désormais entre les mains de la cour.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/societe/article/2026/12/18/au-proces-bollore-la-defense-plaide-l-absence-d-offre-corruptrice-et-demande-la-relaxe_6822755_3224.html">Le Monde — Au procès Bolloré, la défense plaide « l’absence d’offre corruptrice » et demande la relaxe</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Toulouse dépasse Lyon : le podium des villes françaises bouge</title>
+      <link>https://sca64.github.io/news/articles/occitanie-toulouse-depasse-lyon-le-podium-des-villes-francaises.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-toulouse-depasse-lyon-le-podium-des-villes-francaises</guid>
+      <pubDate>Fri, 18 Dec 2026 05:45:00 GMT</pubDate>
+      <description>C'est une première dans l'histoire de Toulouse : la ville rose devient la troisième commune comptant le plus d'habitants en France, selon les derniers chiffres relayés par France 3 Occitanie .</description>
+      <content:encoded><![CDATA[<p>C'est une première dans l'histoire de Toulouse : la ville rose devient la troisième commune comptant le plus d'habitants en France, <a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/toulouse-depasse-lyon-le-podium-des-villes-francaises-bouge-pour-la-premiere-fois-en-125-ans-3467909.html">selon les derniers chiffres relayés par France 3 Occitanie</a>. Elle devance Lyon d'un peu moins de 5 000 habitants, mais reste toujours loin derrière Marseille et Paris.</p>
+<p>Ce basculement est historique à plus d'un titre : le podium des trois premières villes françaises n'avait pas bougé depuis 125 ans. Une longévité qui rend le renversement d'autant plus marquant.</p>
+<p>À l'échelle régionale, cette dynamique s'inscrit dans une croissance démographique plus large. <a href="https://actu.fr/societe/l-occitanie-gagne-l-equivalent-d-une-ville-de-45-000-habitants-chaque-annee-deux-departements-sortent-du-lot_65191455.html">L'Occitanie compte désormais plus de 6,2 millions d'habitants</a>, gagnant chaque année l'équivalent d'une ville de 45 000 habitants. Deux départements sortent particulièrement du lot dans cette progression.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/toulouse-depasse-lyon-le-podium-des-villes-francaises-bouge-pour-la-premiere-fois-en-125-ans-3467909.html">France 3 Occitanie — Toulouse dépasse Lyon : le podium des villes françaises bouge pour la première fois en 125 ans</a></li>
+<li><a href="https://actu.fr/societe/l-occitanie-gagne-l-equivalent-d-une-ville-de-45-000-habitants-chaque-annee-deux-departements-sortent-du-lot_65191455.html">Actu Occitanie — L’Occitanie gagne l’équivalent d’une ville de 45 000 habitants chaque année, deux départements sortent du lot</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Le doublement de la TVA sur Canal+ déclenche la colère du cinéma français</title>
       <link>https://sca64.github.io/news/articles/culture-le-doublement-de-la-tva-sur-canal-declenche-la-colere.html</link>
