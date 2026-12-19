@@ -5,9 +5,128 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:47:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 20:02:52 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mort de Geneviève Bujold, actrice farouchement indépendante</title>
+      <link>https://sca64.github.io/news/articles/culture-mort-de-genevieve-bujold-actrice-farouchement.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-mort-de-genevieve-bujold-actrice-farouchement</guid>
+      <pubDate>Sat, 19 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Geneviève Bujold est morte à l'âge de 84 ans.</description>
+      <content:encoded><![CDATA[<p>Geneviève Bujold est morte à l'âge de 84 ans. Sa disparition a été annoncée le 18 décembre, et <a href="https://www.telerama.fr/cinema/mort-de-genevieve-bujold-actrice-farouchement-independante-7034427.php">Télérama</a> lui rend hommage sous l'angle qui a sans doute le mieux défini sa carrière : une femme guidée par ses ambitions, farouchement indépendante, qui a refusé les rôles convenus pour n'incarner que des personnages étranges et spectaculaires.</p>
+<p>Sur les plateaux, elle a croisé Louis Malle, Philippe de Broca ou Claude Lelouch. Trois noms, trois univers, un même fil : Bujold se plaçait là où l'on ne l'attendait pas. <em>Télérama</em> insiste sur cette régularité — « toujours brillante dans des rôles étranges et spectaculaires » — comme si l'étrangeté du personnage à l'écran n'était jamais un accident mais le résultat d'un choix, celui d'une actrice qui ne se laissait pas assigner.</p>
+<p>Il n'y a rien à ajouter au-delà de ce que la dépêche contient. Pas de filmographie exhaustive, pas de palmarès, pas de citation tirée d'une autre interview. Juste un nom, une liberté revendiquée, quelques réalisateurs, et une phrase qui dit assez : elle ne jouait que là où ça dérangeait un peu.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/cinema/mort-de-genevieve-bujold-actrice-farouchement-independante-7034427.php">Télérama — Mort de Geneviève Bujold, actrice farouchement indépendante</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>QCon AI : le goulot d'étranglement n'est plus l'écriture du code</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-qcon-ai-le-goulot-d-etranglement-n-est-plus-l-ecriture.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-qcon-ai-le-goulot-d-etranglement-n-est-plus-l-ecriture</guid>
+      <pubDate>Sat, 19 Dec 2026 20:02:00 GMT</pubDate>
+      <description>À QCon AI New York 2026 , Jason Zhou d'OpenAI a décrit la mutation de ce que l'entreprise appelle sa software factory .</description>
+      <content:encoded><![CDATA[<p>À <a href="https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">QCon AI New York 2026</a>, Jason Zhou d'OpenAI a décrit la mutation de ce que l'entreprise appelle sa <em>software factory</em>. Le message central est simple et déstabilisant pour tous les développeurs qui s'imaginent encore au cœur du processus : la rédaction du code n'est plus le goulot d'étranglement.</p>
+<p>Les nouvelles limites, toujours selon Jason Zhou, se sont déplacées vers l'amont et l'aval du pipeline :</p>
+<ul>
+<li>la formulation des exigences ;</li>
+<li>la revue de code ;</li>
+<li>le contrôle de version ;</li>
+<li>les tests.</li>
+</ul>
+<p>Autrement dit, ce ne sont plus les mains qui freinent, mais le cerveau qui doit décider quoi construire et valider ce qui sort.</p>
+<p>Les chiffres cités dans la dépêche résument l'accélération sans besoin de commentaire : OpenAI a mis environ six ans pour atteindre un million de pull requests, et environ six mois pour atteindre le second million. Un facteur douze sur le rythme, qui dit quelque chose du volume de code que la « factory » est capable de produire dès lors que l'écriture n'est plus le point dur.</p>
+<p>On peut lire ce témoignage comme une confirmation tardive d'une intuition déjà partagée dans les équipes qui expérimentent les assistants de code : le métier de développeur ne disparaît pas, mais il se requalifie. La valeur migre du geste d'implémentation vers la capacité à poser un problème correctement, à relire efficacement, à concevoir des tests pertinents et à arbitrer les conflits dans un dépôt.</p>
+<p>Reste une question que la dépêche, dans sa sobriété, ne tranche pas : ces six mois d'intense production ont-ils été absorbés par des revues humaines sérieuses, ou par des revues également automatisées ? Le titre de la conférence parle d'« IA qui redéfinit les organisations ». Peut-être faudrait-il y entendre aussi : qui redéfinit qui relit qui.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — OpenAI at QCon AI NY 2026: How AI Reshapes Organizations</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Phony  sur Disney+ : un teen drama paranoïaque de huit épisodes</title>
+      <link>https://sca64.github.io/news/articles/series-phony-sur-disney-un-teen-drama-paranoiaque-de-huit.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-phony-sur-disney-un-teen-drama-paranoiaque-de-huit</guid>
+      <pubDate>Sat, 19 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Le Monde consacre une critique à « Phony », la nouvelle fiction disponible sur Disney+ , créée par Nick Paley.</description>
+      <content:encoded><![CDATA[<p>Le Monde consacre une critique à <a href="https://www.lemonde.fr/culture/article/2026/12/19/phony-sur-disney-la-crise-d-adolescence-d-un-jeune-garcon-en-mal-de-mere_6823435_3246.html">« Phony », la nouvelle fiction disponible sur Disney+</a>, créée par Nick Paley. La série compte huit épisodes et se situe à la croisée du <em>teen drama</em> et du thriller paranoïaque, autour d'un jeune garçon en mal de mère.</p>
+<p>Le journal la qualifie d'« aussi singulière qu'attachante », deux adjectifs qui résument assez bien ce qu'on attend d'une série qui refuse de choisir un seul genre. La crise d'adolescence n'est pas traitée comme un simple prétexte sentimental : le format paranoïaque suggère que le mal-être du personnage contamine la grammaire même de la fiction, brouillant la frontière entre ce qui arrive réellement au héros et ce qu'il projette.</p>
+<p>Pour compléter cette découverte, Télérama propose également son <a href="https://www.telerama.fr/series-tv/waiting-for-the-out-le-meurtre-de-jonbenet-ramsey-le-conte-de-deux-cites-que-valent-les-series-de-la-semaine-7034430.php">panorama hebdomadaire des arrivées sur les plateformes</a>, où figurent notamment « Waiting for the Out », la nouvelle création de Dennis Kelly (dont on retient <em>Utopia</em>), un cold case baptisé « Le Meurtre de JonBenét Ramsey », et « Le Conte de deux cités » avec François Civil et Kit Harington en pleine Révolution.</p>
+<p><em>Phony</em>, elle, se contente de sa singulière petite musique paranoïaque en huit épisodes — ce qui, dans un paysage saturé de franchises et de calendriers de l'Avent, constitue déjà une forme de courage.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/culture/article/2026/12/19/phony-sur-disney-la-crise-d-adolescence-d-un-jeune-garcon-en-mal-de-mere_6823435_3246.html">Le Monde Séries — « Phony », sur Disney+ : la crise d’adolescence d’un jeune garçon en mal de mère</a></li>
+<li><a href="https://www.telerama.fr/series-tv/waiting-for-the-out-le-meurtre-de-jonbenet-ramsey-le-conte-de-deux-cites-que-valent-les-series-de-la-semaine-7034430.php">Télérama Séries — “Waiting for the Out”, “Le Meurtre de JonBenét Ramsey”, “Le Conte de deux cités”… Que valent les séries de la semaine ?</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anthropic restreint la biologie, les chercheurs s'indignent</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-anthropic-restreint-la-biologie-les-chercheurs-s.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-anthropic-restreint-la-biologie-les-chercheurs-s</guid>
+      <pubDate>Sat, 19 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Un postdoctorant en recherche biomédicale, travaillant sur l'analyse computationnelle de cellules sanguines humaines et l'entraînement de modèles de deep learning, signale qu'Opus 5.5 refuse désormais de travailler sur toute question relevant de la « biologie ».</description>
+      <content:encoded><![CDATA[<p>Un postdoctorant en recherche biomédicale, travaillant sur l'analyse computationnelle de cellules sanguines humaines et l'entraînement de modèles de deep learning, <a href="https://news.ycombinator.com/item?id=50968353">signale</a> qu'Opus 5.5 refuse désormais de travailler sur toute question relevant de la « biologie ». Après deux mois de fonctionnement satisfaisant dans le cadre du programme « Claude For Science » — un abonnement pro à 100 $ à tarif réduit destiné aux équipes scientifiques — les refus se sont multipliés.</p>
+<p>L'affaire a pris une ampleur considérable. Sur Twitter, un compte publie un message affirmant qu'<a href="https://twitter.com/mark_k/status/2134189805395120497">« Anthropic is becoming one of the greatest threats to scientific freedom »</a>, recueillant 1 257 points et 498 commentaires sur Hacker News.</p>
+<p>Anthropic a répondu par un billet intitulé « <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Expanding our safeguards on AI research</a> », lui-même discuté à 671 points et 721 commentaires. Le désaccord est donc frontal : d'un côté un témoignage de praticien qui décrit un outil rendu inutilisable pour son domaine, de l'autre une communication institutionnelle sur l'élargissement des garde-fous.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://news.ycombinator.com/item?id=50968353">Hacker News (100 points et plus) — Tell HN: Opus 5.5 refuses to work on any "biology</a></li>
+<li><a href="https://twitter.com/mark_k/status/2134189805395120497">Hacker News (100 points et plus) — Anthropic is becoming one of the greatest threats to scientific freedom</a></li>
+<li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Hacker News (100 points et plus) — Expanding our safeguards on AI research</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dépression Diane : le littoral basque interdit et les animations annulées</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-depression-diane-le-littoral-basque-interdit-et-les.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-depression-diane-le-littoral-basque-interdit-et-les</guid>
+      <pubDate>Sat, 19 Dec 2026 20:01:00 GMT</pubDate>
+      <description>La dépression Diane arrive sur la côte basque et provoque une nette dégradation des conditions météorologiques.</description>
+      <content:encoded><![CDATA[<p>La dépression Diane arrive sur la côte basque et provoque une nette dégradation des conditions météorologiques. De fortes pluies, des rafales de vent et surtout une houle importante — jusqu'à 10 mètres — sont attendues en particulier <a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/biarritz/depression-diane-au-pays-basque-vagues-et-rafales-de-vent-attendues-des-animations-annulees-le-littoral-interdit-7725139?at_medium=lien_RSS&amp;amp;at_locale=41">dimanche 20 décembre</a>.</p>
+<p>Face à cette situation, le littoral est interdit et plusieurs animations prévues sur le bord de mer ont été annulées. La vigilance jaune, déclenchée sur 52 départements, touche tout l'ouest de la France en lien avec cette dépression.</p>
+<p>À Saint-Jean-de-Luz, c'est le populaire et traditionnel bain de Noël, programmé ce dimanche 20 décembre, qui a été annulé. La municipalité invoque la forte houle attendue sur la côte basque et rappelle que « la sécurité reste notre priorité ». Un coup d'arrêt pour un événement qui attire chaque année de nombreux nageurs et spectateurs sur la plage luzienne.</p>
+<p>Les habitants du littoral sont donc invités à la prudence ce week-end : mer très agitée, vent soutenu et précipitations caractérisent l'épisode, qui concerne l'ensemble de la côte basque, de Biarritz à Saint-Jean-de-Luz.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/biarritz/depression-diane-au-pays-basque-vagues-et-rafales-de-vent-attendues-des-animations-annulees-le-littoral-interdit-7725139?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — Dépression Diane au Pays Basque : vagues et rafales de vent attendues, des animations annulées, le littoral interdit</a></li>
+<li><a href="https://actu.fr/nouvelle-aquitaine/saint-jean-de-luz_64483/la-securite-reste-notre-priorite-la-ville-de-saint-jean-de-luz-est-obligee-d-annuler-son-traditionnel-bain-de-noel_65194190.html">Actu Pays Basque — "La sécurité reste notre priorité" : la ville de Saint-Jean-de-Luz est obligée d'annuler son traditionnel bain de Noël</a></li>
+<li><a href="https://www.ici.fr/infos/meteo/rafales-a-100-km-h-vigilance-jaune-un-coup-de-vent-attendu-cette-fin-de-semaine-sur-le-nord-ouest-de-la-france-4384429?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — Fortes rafales de vent, 52 départements en vigilance jaune : la dépression Diane arrive sur l'ouest de la France</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Noël : des jouets générés par IA qu'on ne trouvera jamais en rayon</title>
+      <link>https://sca64.github.io/news/articles/techno-noel-des-jouets-generes-par-ia-qu-on-ne-trouvera.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-noel-des-jouets-generes-par-ia-qu-on-ne-trouvera</guid>
+      <pubDate>Sat, 19 Dec 2026 20:01:00 GMT</pubDate>
+      <description>À l'approche des fêtes, des parents ont pris le chemin de JouéClub avec une idée précise en tête : acheter le jouet qu'ils avaient aperçu dans une publicité sur les réseaux sociaux, celui dont leur enfant raffole depuis des jours.</description>
+      <content:encoded><![CDATA[<p>À l'approche des fêtes, des parents ont pris le chemin de JouéClub avec une idée précise en tête : acheter le jouet qu'ils avaient aperçu dans une publicité sur les réseaux sociaux, celui dont leur enfant raffole depuis des jours. Le problème, c'est que le jouet n'existe pas. <a href="https://www.lesnumeriques.com/intelligence-artificielle/des-parents-cherchent-chez-joueclub-les-jouets-apercus-sur-les-reseaux-sociaux-qui-font-rever-leurs-enfants-pour-noel-mais-toutes-ces-publicites-etaient-en-realite-generees-par-ia-n269838.html">Ces publicités étaient générées par intelligence artificielle</a>, mettant en scène des produits entièrement inventés ou dotés de fonctionnalités imaginaires, comme le rapporte Les Numériques.</p>
+<p>Le phénomène touche des vendeurs qui créent de toutes pièces des vidéos publicitaires à l'aide d'outils de génération IA. L'enfant voit une animation convaincante, la mémorise, la réclame en boutique. Le parent, lui, ne comprend pas pourquoi le rayon ne correspond pas à ce qu'il a vu sur son fil d'actualité.</p>
+<ul>
+<li>Un jouet peut ne jamais avoir existé physiquement.</li>
+<li>Ses « fonctionnalités » peuvent être purement fictives.</li>
+<li>Le parent arrive en magasin avec une attente concrète, impossible à satisfaire.</li>
+</ul>
+<p>À l'heure où la génération vidéo par IA devient facile et bon marché, le risque de voir proliférer ce type de contenus trompeurs pendant la période la plus lucrative de l'année est réel. La distinction entre une publicité pour un produit existant et une mise en scène entièrement synthétique se réduit comme peau de chagrin pour le consommateur lambda qui ne fait que scroller.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/des-parents-cherchent-chez-joueclub-les-jouets-apercus-sur-les-reseaux-sociaux-qui-font-rever-leurs-enfants-pour-noel-mais-toutes-ces-publicites-etaient-en-realite-generees-par-ia-n269838.html">Les Numériques — Des parents cherchent chez JouéClub les jouets aperçus sur les réseaux sociaux qui font rêver leurs enfants pour Noël, mais toutes ces publicités étaient en réalité générées par IA</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Toulouse dépasse Lyon et devient la troisième ville la plus peuplée de France</title>
+      <link>https://sca64.github.io/news/articles/national-toulouse-depasse-lyon-et-devient-la-troisieme-ville-la.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-toulouse-depasse-lyon-et-devient-la-troisieme-ville-la</guid>
+      <pubDate>Sat, 19 Dec 2026 20:00:00 GMT</pubDate>
+      <description>C'est un basculement symbolique : Toulouse devance désormais Lyon dans le classement des communes les plus peuplées de l'Hexagone, selon les chiffres de l'Insee publiés jeudi.</description>
+      <content:encoded><![CDATA[<p>C'est un basculement symbolique : <a href="https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html">Toulouse</a> devance désormais Lyon dans le classement des communes les plus peuplées de l'Hexagone, selon les chiffres de l'Insee publiés jeudi. La Ville rose compte 523 875 habitants au 1ᵉʳ janvier 2025 et monte sur le podium national.</p>
+<p>Ce résultat consacre un dynamisme démographique qui n'a fait que s'accentuer ces dernières années, porté par un tissu économique et universitaire attractif. Mais il pose aussi une question que les élus toulousains connaissent bien : celle du logement. Croître au point de talonner Paris et Marseille, c'est construire toujours plus de logements, d'écoles, de transports — tout en préservant la qualité de vie et l'identité de quartiers longtemps à taille humaine.</p>
+<p>Le défi n'est pas nouveau, mais il change d'échelle. Trois cent mille, quatre cent mille, puis plus de cinq cent mille habitants : à chaque marche franchie, les infrastructures publiques se tendent un peu plus. Les chiffres de l'Insee, en officialisant ce passage devant Lyon, donnent une mesure institutionnelle à une transformation que les Toulousains, eux, vivaient déjà au quotidien.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html">Le Monde — Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Anthropic offre 100 M$ pour tester des découvertes biologiques de ses agents IA</title>
       <link>https://sca64.github.io/news/articles/dev-ia-anthropic-offre-100-m-pour-tester-des-decouvertes.html</link>
