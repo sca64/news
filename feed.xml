@@ -5,9 +5,98 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:02:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:47:05 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic offre 100 M$ pour tester des découvertes biologiques de ses agents IA</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-anthropic-offre-100-m-pour-tester-des-decouvertes.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-anthropic-offre-100-m-pour-tester-des-decouvertes</guid>
+      <pubDate>Sat, 19 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Anthropic a publié « Claude Conjectures », un catalogue ouvert qui regroupe plusieurs centaines de découvertes biologiques non confirmées, mises au jour par des équipes d'agents d'intelligence artificielle Claude.</description>
+      <content:encoded><![CDATA[<p>Anthropic a publié « Claude Conjectures », un catalogue ouvert qui regroupe plusieurs centaines de découvertes biologiques non confirmées, mises au jour par des équipes d'agents d'intelligence artificielle Claude. Le catalogue repose sur des preuves, mais n'a pas encore été testé. Pour combler ce manque, Anthropic offre 100 millions de dollars destinés à tester ces idées, selon <a href="https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/">Developpez</a>.</p>
+<p>Le modèle mérite qu'on s'y attarde : il ne s'agit pas d'un simple benchmark de performance, mais d'un pipeline qui part de la génération d'hypothèses par des agents autonomes jusqu'à leur validation expérimentale, en passant par un catalogue public ouvert. L'entreprise finance les tests, ce qui évite que les conjectures restent lettre morte faute de ressources.</p>
+<p>Le point de vigilance est celui que le catalogue lui-même affiche : ces découvertes reposent sur des preuves, mais n'ont pas été testées. La frontière entre une piste sérieuse et un artefact statistique produit par un agent reste donc entièrement à trancher, en laboratoire. Anthropic ne prétend pas publier des résultats confirmés, mais des pistes jugées suffisamment solides pour mériter un essai.</p>
+<p>Ce qui distingue « Claude Conjectures » d'autres publications assistées par l'IA, c'est l'échelle : plusieurs centaines d'idées simultanément, avec un financement dédié. On ne teste pas une hypothèse à la fois, mais une série entière. La question pratique devient alors la priorisation : sur quels critères choisir les idées à valider en premier parmi les centaines proposées ?</p>
+<p>L'initiative s'inscrit dans un contexte où les agents IA sont de plus en plus mobilisés sur des tâches de recherche, comme le montre par ailleurs l'intérêt de la communauté pour <a href="https://news.ycombinator.com/item?id=50960937">les façons de contribuer aux modèles ouverts</a> ou la mesure de <a href="https://openai.com/index/human-oversight-of-ai-research">l'encadrement humain des agents</a> chez OpenAI. Reste à voir si, une fois les premières conjectures testées, le taux de confirmation justifiera les 100 millions engagés.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/">Developpez — Anthropic offre 100 millions $ pour tester des centaines d'idées en biologie découvertes par des agents IA Claude, le catalogue "Claude Conjectures" repose sur des preuves, mais n'a pas encore été testé</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Mistral 5 : Nano et Flash, poids ouverts et un seul GPU pour Nano</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-mistral-5-nano-et-flash-poids-ouverts-et-un-seul-gpu.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-mistral-5-nano-et-flash-poids-ouverts-et-un-seul-gpu</guid>
+      <pubDate>Sat, 19 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Mistral AI a dévoilé en avant-première Mistral 5 , une nouvelle famille de modèles à poids ouvert dont les deux premières versions s'appellent Nano et Flash.</description>
+      <content:encoded><![CDATA[<p>Mistral AI a dévoilé en avant-première <a href="https://intelligence-artificielle.developpez.com/actu/390273/La-start-up-francaise-specialisee-dans-l-IA-Mistral-presente-ses-modeles-5-Nano-et-Flash-plus-performants-et-1-11-a-2-5-plus-petits-que-ses-precedents-modeles-phares-Nano-tournant-sur-un-seul-GPU/">Mistral 5</a>, une nouvelle famille de modèles à poids ouvert dont les deux premières versions s'appellent Nano et Flash. L'entreprise française les a développés en collaboration avec NVIDIA, et annonce des modèles plus performants et 1/11 à 2/5 plus petits que ses précédents modèles phares.</p>
+<p>Le détail le plus concret, pour les développeurs locaux, vient du nom et des dimensions : Nano, présenté comme tournant sur un seul GPU, est identifié dans un dépôt GitHub comme un modèle de 95 milliards de paramètres. Un utilisateur y rapporte <a href="https://github.com/V3sr/chonk.cpp">*107,9 tokens par seconde sur une seule RTX 3090*</a> grâce à un moteur d'inférence maison, <em>chonk.cpp</em>. De quoi donner une idée concrète de l'écart entre la fiche marketing (« un seul GPU ») et la réalité d'un GPU grand public de génération précédente.</p>
+<p>Quelques faits à retenir de cette annonce :</p>
+<ul>
+<li>les deux modèles sont à poids ouvert ;</li>
+<li>la réduction de taille annoncée va de 1/11 à 2/5 par rapport aux modèles phares précédents de la maison ;</li>
+<li>Nano est positionné comme exploitable sur un seul GPU ;</li>
+<li>Flash, seconde version de la famille, complète l'offre pour des besoins plus lourds.</li>
+</ul>
+<p>Les dépêches fournies ne détaillent pas les benchmarks officiels ni les tailles exactes de Flash. Elles ne précisent pas non plus le contenu de la collaboration avec NVIDIA au-delà de sa mention. Ce qui est sûr, c'est qu'avec 258 points et 84 commentaires sur Hacker News, le dépôt chonk.cpp montre que l'écosystème d'inférence locale s'organise dès le jour de la sortie, sans attendre les outils officiels de l'éditeur.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390273/La-start-up-francaise-specialisee-dans-l-IA-Mistral-presente-ses-modeles-5-Nano-et-Flash-plus-performants-et-1-11-a-2-5-plus-petits-que-ses-precedents-modeles-phares-Nano-tournant-sur-un-seul-GPU/">Developpez — La start-up française spécialisée dans l'IA Mistral présente ses modèles 5 Nano et Flash, plus performants et 1/11 à 2/5 plus petits que ses précédents modèles phares, Nano tournant sur un seul GPU</a></li>
+<li><a href="https://github.com/V3sr/chonk.cpp">Hacker News (100 points et plus) — Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Budget 2027 : Lecornu survit aux censures, la France aura son budget</title>
+      <link>https://sca64.github.io/news/articles/national-budget-2027-lecornu-survit-aux-censures-la-france-aura.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-budget-2027-lecornu-survit-aux-censures-la-france-aura</guid>
+      <pubDate>Sat, 19 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Les quatre dernières motions de censure déposées sur le projet de loi de finances et le projet de loi de financement de la Sécurité sociale ont été rejetées vendredi soir .</description>
+      <content:encoded><![CDATA[<p>Les quatre dernières motions de censure déposées sur le projet de loi de finances et le projet de loi de financement de la Sécurité sociale ont été <a href="https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html">rejetées vendredi soir</a>. L'Assemblée nationale a ainsi adopté définitivement les textes budgétaires pour 2027 avant les fêtes de fin d'année, une première depuis 2024.</p>
+<p>Après deux mois de blocage parlementaire, Sébastien Lecornu sort enfin du tunnel budgétaire. Le premier ministre a salué un budget « solide, sérieux et sincère », tout en ayant dû composer <a href="https://www.lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218">au prix de tensions avec la droite sénatoriale</a>.</p>
+<p>L'adoption n'a été rendue possible que grâce à la non-censure du Rassemblement national, dont la « bienveillance » — terme employé par Le Monde — aura suffi à faire tomber les motions. Une donne politique inédite, le RN ne formant pas la majorité tout en disposant d'un poids décisif dans le vote.</p>
+<p>Le <a href="https://www.lefigaro.fr/conjoncture/un-assommoir-fiscal-le-marathon-budgetaire-se-solde-par-de-lourdes-hausses-d-impots-pour-2027-20261218">marathon budgétaire se solde par de lourdes hausses d'impôts</a> : les prélèvements obligatoires seront en progression dès le 1er janvier. Pour Le Figaro, la France verra ses comptes publics s'enfoncer dans le rouge de 160 milliards d'euros en 2027, résultat obtenu, selon l'éditorial de Gaëtan de Capèle, en having tondus tous les contribuables.</p>
+<p>Le Conseil constitutionnel devrait se prononcer avant la promulgation des textes, prévue d'ici le 31 décembre. Les députés, eux, peuvent souffler : chaque élu <a href="https://www.lefigaro.fr/politique/budget-2027-votre-depute-a-t-il-vote-les-quatre-dernieres-motions-de-censure-20261218">a pu mesurer</a> comment son voisin de banc s'est positionné sur chacune des quatre motions.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-sebastien-lecornu-survit-a-la-censure-et-fait-adopter-les-textes-grace-a-la-bienveillance-du-rn_6823252_823448.html">Le Monde — Budget 2027 : Sébastien Lecornu survit à la censure et fait adopter les textes grâce à la bienveillance du RN</a></li>
+<li><a href="https://www.lefigaro.fr/conjoncture/en-direct-budget-2027-sebastien-lecornu-article-49-3-impots-mesures-retraites-contrats-indemnites-rupture-20261218">Le Figaro — Le budget 2027 adopté, Sébastien Lecornu salue un budget «solide, sérieux et sincère»</a></li>
+<li><a href="https://www.lefigaro.fr/conjoncture/un-assommoir-fiscal-le-marathon-budgetaire-se-solde-par-de-lourdes-hausses-d-impots-pour-2027-20261218">Le Figaro — « Un assommoir fiscal » : le marathon budgétaire se solde par de lourdes hausses d’impôts pour 2027</a></li>
+<li><a href="https://www.lefigaro.fr/politique/budget-2027-votre-depute-a-t-il-vote-les-quatre-dernieres-motions-de-censure-20261218">Le Figaro — Budget 2027 : votre député a-t-il voté les quatre dernières motions de censure ?</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Étang de Thau : reprise partielle de la récolte d'huîtres dans l'Hérault</title>
+      <link>https://sca64.github.io/news/articles/occitanie-etang-de-thau-reprise-partielle-de-la-recolte-d.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-etang-de-thau-reprise-partielle-de-la-recolte-d</guid>
+      <pubDate>Sat, 19 Dec 2026 05:45:00 GMT</pubDate>
+      <description>La préfecture de l'Hérault a autorisé la récolte des huîtres dans la zone de Marseillan pour les journées de vendredi et samedi.</description>
+      <content:encoded><![CDATA[<p>La préfecture de l'Hérault a autorisé la récolte des huîtres dans la zone de Marseillan pour les journées de vendredi et samedi. <a href="https://france3-regions.franceinfo.fr/occitanie/herault/sete/recolte-des-huitres-de-l-etang-de-thau-partiellement-autorisee-vendredi-et-samedi-une-lueur-d-espoir-pour-les-ostreiculteurs-3468857.html">Cette décision</a> intervient un mois après l'interdiction totale de commercialisation des huîtres de l'étang de Thau, une mesure qui avait plongé toute la filière ostréicole locale dans l'incertitude.</p>
+<p>Pour les producteurs de Marseillan, cette réouverture même temporaire représente une bouffée d'oxygène après un mois sans recette. Les ostréiculteurs saluent la décision, qui leur permet de reprendre, ne serait-ce que deux jours, une activité économique à l'approche des fêtes de fin d'année.</p>
+<p>Mais l'apaisement reste fragile. La reprise ne concerne qu'une zone sur plusieurs qui composent l'étang de Thau. Les professionnels s'inquiètent désormais du sort des entreprises situées dans les secteurs toujours sous le coup de l'interdiction de commercialisation. Une inquiétude d'autant plus vive que la période des fêtes constitue habituellement un temps fort de vente pour les ostréiculteurs de la région.</p>
+<p>Le dossier pose la question de la cohérence d'une levée partielle de l'interdiction dans un écosystème lagunaire unique, où les eaux circulent d'une zone à l'autre. Sans information supplémentaire publiée sur les raisons scientifiques de l'interdiction initiale ou sur les critères de délimitation des zones autorisées, les producteurs du Thau restent dans l'attente.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/herault/sete/recolte-des-huitres-de-l-etang-de-thau-partiellement-autorisee-vendredi-et-samedi-une-lueur-d-espoir-pour-les-ostreiculteurs-3468857.html">France 3 Occitanie — Récolte des huîtres de l'étang de Thau partiellement autorisée vendredi et samedi : une lueur d'espoir pour les ostréiculteurs</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>NVIDIA envisage de louer ses puces IA plutôt que de les vendre</title>
+      <link>https://sca64.github.io/news/articles/techno-nvidia-envisage-de-louer-ses-puces-ia-plutot-que-de.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-nvidia-envisage-de-louer-ses-puces-ia-plutot-que-de</guid>
+      <pubDate>Sat, 19 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Le fabricant de semi-conducteurs NVIDIA évalue un changement de modèle économique qui consisterait à passer de la vente de puces à la location , avec une rémunération sous forme de partage de revenus plutôt qu'un achat unique.</description>
+      <content:encoded><![CDATA[<p>Le fabricant de semi-conducteurs NVIDIA évalue un changement de modèle économique qui consisterait à <a href="https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/">passer de la vente de puces à la location</a>, avec une rémunération sous forme de partage de revenus plutôt qu'un achat unique.</p>
+<p>La mesure a été présentée initialement comme un moyen de limiter le risque de contrebande vers la Chine, un sujet sur lequel NVIDIA est sous le feu des projecteurs. <a href="https://next.ink/274836/affaire-nvidia-le-ministre-americain-du-commerce-sur-le-grill-du-senat/">Lors d'une audition au Sénat américain</a>, le secrétaire au Commerce Howard Lutnick a été interrogé pendant trois heures sur le contrôle des exportations de puces vers ce pays, après les auditions intenses du PDG de NVIDIA Jensen Huang.</p>
+<p>Mais l'initiative pourrait dépasser ce seul cadre. La location ne se limiterait pas aux circuits détournés vers la Chine : elle pourrait s'appliquer plus largement aux principaux fournisseurs de cloud, qui constituent l'essentiel de la clientèle de NVIDIA.</p>
+<p>Pour un acteur dont la domination repose sur la vente de matériel à prix élevé, basculer vers un modèle locatif avec partage de revenus représente une rupture stratégique. Cela signifierait conserver un droit de regard continu sur l'usage qui est fait de chaque accélérateur — un contrôle difficile à exercer une fois la puce vendue et installée dans un centre de données.</p>
+<p>Le projet en est encore à l'état d'évaluation, comme le précise le brief. Rien n'indique que NVIDIA ait déjà arrêté sa décision ni fixé un calendrier de déploiement.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/">Next — NVIDIA envisage de louer ses puces IA pour mieux en contrôler les usages</a></li>
+<li><a href="https://next.ink/274836/affaire-nvidia-le-ministre-americain-du-commerce-sur-le-grill-du-senat/">Next — Affaire NVIDIA : le ministre américain du Commerce sur le grill du Sénat</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Le cinéma français sous l'Occupation, entre censure et compromissions</title>
       <link>https://sca64.github.io/news/articles/culture-le-cinema-francais-sous-l-occupation-entre-censure-et.html</link>
