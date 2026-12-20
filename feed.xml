@@ -5,9 +5,79 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 19 Dec 2026 20:02:52 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:47:50 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>La licence MITNC, un MIT avec une clause anti-Claude</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-la-licence-mitnc-un-mit-avec-une-clause-anti-claude.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-la-licence-mitnc-un-mit-avec-une-clause-anti-claude</guid>
+      <pubDate>Sun, 20 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Sur GitHub, le dépôt the-shop/mitnc publie une variante de la licence MIT intitulée « MIT + NO CLAUDE License ».</description>
+      <content:encoded><![CDATA[<p>Sur GitHub, le dépôt <a href="https://github.com/the-shop/mitnc">the-shop/mitnc</a> publie une variante de la licence MIT intitulée « MIT + NO CLAUDE License ». Avec 1788 points et 427 commentaires sur Hacker News, elle cristallise une revendication simple : poser une exclusion explicite de Claude, là même où l'on appose habituellement sa licence.</p>
+<p>Ce n'est pas un geste isolé. Ce jour, plusieurs fils Hacker News convergent. <a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">« Don't pay Claude API rates »</a> (617 points) avance des alternatives tarifaires. Le site <a href="https://dumpclaude.com/">dumpclaude.com</a> titre « Cancel Claude and Keep AI Research Open » (250 points). Un tweet de Yann LeCun, <a href="https://twitter.com/ylecun/status/2134295429923676256">« It's Time to Declaude »</a>, pèse ses 177 points. Et <a href="https://www.daniellitt.com/research-preview/">Claudnt</a>, un chatbot qui refuse toute requête, complète le spectre par le pastiche (208 points).</p>
+<p>La MITNC a cela de distinct qu'elle n'est ni un billet, ni une pétition, ni un site de campagne : c'est un texte de licence, fait pour être collé en tête d'un dépôt. Sa charge symbolique est proportionnelle à son usage concret — elle ne demande pas au lecteur d'adhérer à une cause, elle lui propose d'ajouter trois lignes à son README.</p>
+<p>Ce qui frappe dans cette accumulation, c'est la vitesse à laquelle un malaise diffus se traduit en artefacts réutilisables : un bot satirique, un site de campagne, un texte juridico-formel. Le développeur qui publie un fichier LICENSE avec une clause nominative ne commente pas l'actualité — il l'inscrit dans la chaîne de dépendances de quelqu'un d'autre.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://github.com/the-shop/mitnc">Hacker News (100 points et plus) — MIT + NO CLAUDE License (MITNC</a></li>
+<li><a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">Hacker News (100 points et plus) — Don't pay Claude API rates</a></li>
+<li><a href="https://dumpclaude.com/">Hacker News (100 points et plus) — Cancel Claude and Keep AI Research Open</a></li>
+<li><a href="https://twitter.com/ylecun/status/2134295429923676256">Hacker News (100 points et plus) — It's Time to Declaude</a></li>
+<li><a href="https://www.daniellitt.com/research-preview/">Hacker News (100 points et plus) — Claudnt: A chatbot that refuses every request</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lisnard et Bayrou échangent des piques sur l'avenir de la droite</title>
+      <link>https://sca64.github.io/news/articles/national-lisnard-et-bayrou-echangent-des-piques-sur-l-avenir-de.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-lisnard-et-bayrou-echangent-des-piques-sur-l-avenir-de</guid>
+      <pubDate>Sun, 20 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Le candidat de Nouvelle Énergie et l'ancien premier ministre se sont livré, samedi, un échange vif à coup de formules tranchantes.</description>
+      <content:encoded><![CDATA[<p>Le candidat de Nouvelle Énergie et l'ancien premier ministre se sont livré, samedi, un échange vif à coup de formules tranchantes. Tout est parti de David Lisnard, qui a sommé François Bayrou de quitter le devant de la scène : « Il faut partir maintenant », a lancé le maire de Cannes samedi matin, selon <a href="https://www.lefigaro.fr/politique/votre-projet-n-est-pas-liberal-francois-bayrou-repond-a-david-lisnard-et-denonce-des-injonctions-meprisantes-20261219">Le Figaro</a>.</p>
+<p>La riposte de l'ancien chef du gouvernement ne s'est pas fait attendre. « Votre projet n'est pas libéral », a rétorqué François Bayrou, dénonçant des « injonctions méprisantes » et ajoutant, à l'adresse de David Lisnard : « On vous voit et entend depuis des décennies et des décennies, ce qui a tendance à devenir fatigant. » Bayrou reproche également au candidat de Nouvelle Énergie d'« ouvrir la porte à une entente avec l'extrême droite ».</p>
+<p>David Lisnard a répliqué avec la même brutalité, demandant à François Bayrou « d'interrompre ses sentences mensongères », dans un échange qui traduit une <a href="https://www.lefigaro.fr/elections/presidentielles/il-faut-partir-maintenant-david-lisnard-repond-a-francois-bayrou-qui-lui-reproche-d-ouvrir-la-porte-a-une-entente-avec-l-extreme-droite-20261219">fracture croissante au sein de la droite et du centre</a> à l'approche de la présidentielle de 2027.</p>
+<p>Cette passe d'armes intervient dans un contexte où, selon un sondage publié par Le Figaro, la victoire de David Lisnard satisferait de plus en plus de Français, seuls Marine Le Pen et Jordan Bardella faisant mieux. La dynamique de Nouvelle Énergie place le candidat des Républicains, Bruno Retailleau, sous la pression d'un rapprochement que les militants de droite réclament, un chantier que les deux camps promettent d'ouvrir dès le mois de janvier.</p>
+<p>François Bayrou, lui, est cité par certains élus du centre comme un possible « recours » dans la course à l'Élysée, aux côtés notamment de François Hollande, qui intensifie sa campagne sans être encore officiellement candidat.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lefigaro.fr/politique/votre-projet-n-est-pas-liberal-francois-bayrou-repond-a-david-lisnard-et-denonce-des-injonctions-meprisantes-20261219">Le Figaro — «Votre projet n’est pas libéral» : François Bayrou répond à David Lisnard et dénonce des «injonctions méprisantes»</a></li>
+<li><a href="https://www.lefigaro.fr/elections/presidentielles/il-faut-partir-maintenant-david-lisnard-repond-a-francois-bayrou-qui-lui-reproche-d-ouvrir-la-porte-a-une-entente-avec-l-extreme-droite-20261219">Le Figaro — «Il faut partir maintenant» : David Lisnard répond à François Bayrou, qui lui reproche d’«ouvrir la porte à une entente avec l’extrême droite»</a></li>
+<li><a href="https://www.lefigaro.fr/elections/presidentielles/david-lisnard-et-bruno-retailleau-apres-la-treve-de-noel-les-enjeux-d-un-rapprochement-attendu-a-droite-20261219">Le Figaro — David Lisnard et Bruno Retailleau : après la trêve de Noël, les enjeux d’un rapprochement attendu à droite</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>17,5 millions d'euros pour sauver le desman des Pyrénées</title>
+      <link>https://sca64.github.io/news/articles/occitanie-17-5-millions-d-euros-pour-sauver-le-desman-des.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-17-5-millions-d-euros-pour-sauver-le-desman-des</guid>
+      <pubDate>Sun, 20 Dec 2026 05:45:00 GMT</pubDate>
+      <description>C'est un petit mammifère que presque personne ne connaît, et qui pourtant porte un surnom évocateur : le « rat trompette ».</description>
+      <content:encoded><![CDATA[<p>C'est un petit mammifère que presque personne ne connaît, et qui pourtant porte un surnom évocateur : le « rat trompette ». Le desman des Pyrénées, habitant discret des cours d'eau de montagne, est aujourd'hui au centre d'un <a href="https://france3-regions.franceinfo.fr/occitanie/hautes-pyrenees/tarbes/qui-est-le-desman-des-pyrenees-17-5-millions-d-euros-pour-sauver-le-discret-rat-trompette-3469139.html">vaste programme européen de conservation</a> doté de 17,5 millions d'euros.</p>
+<p>Baptisé LIFE Save Desman, ce projet entend mobiliser des moyens importants pour tenter d'enrayer le déclin d'une espèce qui se heurte à deux problèmes majeurs : un habitat fragilisé et une population en net recul. L'aire de répartition du desman couvre notamment les Hautes-Pyrénées, autour de Tarbes, où la presse régionale s'est penchée sur ce projet.</p>
+<ul>
+<li><strong>Espèce :</strong> mammifère semi-aquatique, emblématique des cours d'eau de montagne</li>
+<li><strong>Menaces :</strong> fragilisation de l'habitat, population en net recul</li>
+<li><strong>Programme :</strong> LIFE Save Desman, 17,5 millions d'euros, à échelle européenne</li>
+</ul>
+<p>Le caractère « emblématique » de cette espèce, rappelé par le programme lui-même, lui confère une valeur qui dépasse la seule préservation d'une faune locale : le desman agit comme sentinelle de la santé écologique des rivières pyrénéennes. C'est en tout cas le pari d'un programme qui entend inverser la tendance avant qu'il ne soit trop tard.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/hautes-pyrenees/tarbes/qui-est-le-desman-des-pyrenees-17-5-millions-d-euros-pour-sauver-le-discret-rat-trompette-3469139.html">France 3 Occitanie — Qui est le desman des Pyrénées : 17,5 millions d'euros pour sauver le discret "rat trompette"</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Au Texas, quatre centres de données face à des riverains privés d'eau</title>
+      <link>https://sca64.github.io/news/articles/techno-au-texas-quatre-centres-de-donnees-face-a-des.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-au-texas-quatre-centres-de-donnees-face-a-des</guid>
+      <pubDate>Sun, 20 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Dans le comté de Caldwell, au Texas, la sécheresse a contraint les habitants à renoncer à un geste aussi banal que laver leur voiture, sous peine d'amende.</description>
+      <content:encoded><![CDATA[<p>Dans le comté de Caldwell, au Texas, la sécheresse a contraint les habitants à renoncer à un geste aussi banal que laver leur voiture, sous peine d'amende. Cette restriction, vécue comme une injustice par les riverains, prend une saveur d'autant plus amère qu'à quelques encablures de leurs maisons, <a href="https://www.lesnumeriques.com/intelligence-artificielle/les-habitants-n-ont-pas-eu-le-droit-de-laver-leur-voiture-a-cause-de-la-secheresse-quatre-gigantesques-centres-de-donnees-doivent-pourtant-sortir-de-terre-pres-de-chez-eux-n269784.html">quatre immenses centres de données doivent sortir de terre</a>, avec des besoins colossaux en eau et en électricité.</p>
+<p>Le décalage entre la sobriété imposée aux ménages et l'appétit des infrastructures numériques alimente une colère locale déjà vive. La dépêche ne précise pas les entreprises porteuses du projet, la date de mise en service, ni le volume exact d'eau que ces installations mobiliseront. Mais la juxtaposition des deux faits — l'interdiction de laver une carrosserie d'un côté, la construction de quatre complexes géants de l'autre — suffit à résumer un paradoxe que de plus en plus de communautés riveraines de data centers dénoncent.</p>
+<p>On sait que l'entraînement et l'exploitation de modèles d'intelligence artificielle exigent un refroidissement massif, donc une consommation d'eau considérable. Dans une région déjà en tension hydrique, cette réalité industrielle se heurte frontalement aux mesures d'urgence climatique appliquées aux particuliers. Les habitants du comté de Caldwell n'ont pas attendu les rapports pour le constater : la goutte d'eau qui fait déborder le vase, ils l'ont vue passer devant chez eux.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/les-habitants-n-ont-pas-eu-le-droit-de-laver-leur-voiture-a-cause-de-la-secheresse-quatre-gigantesques-centres-de-donnees-doivent-pourtant-sortir-de-terre-pres-de-chez-eux-n269784.html">Les Numériques — Les habitants n'ont pas eu le droit de laver leur voiture à cause de la sécheresse, quatre gigantesques centres de données doivent pourtant sortir de terre près de chez eux</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Mort de Geneviève Bujold, actrice farouchement indépendante</title>
       <link>https://sca64.github.io/news/articles/culture-mort-de-genevieve-bujold-actrice-farouchement.html</link>
