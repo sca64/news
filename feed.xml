@@ -5,9 +5,111 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:47:50 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:04:42 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>La trilogie Dune s'achève, le bilan en six manches</title>
+      <link>https://sca64.github.io/news/articles/culture-la-trilogie-dune-s-acheve-le-bilan-en-six-manches.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-la-trilogie-dune-s-acheve-le-bilan-en-six-manches</guid>
+      <pubDate>Sun, 20 Dec 2026 20:04:00 GMT</pubDate>
+      <description>La boucle est bouclée.</description>
+      <content:encoded><![CDATA[<p>La boucle est bouclée. Avec la sortie de <em>Dune : troisième partie</em>, le réalisateur canadien qui avait entrepris en 2021 son cycle de science-fiction achève son adaptation de l'œuvre de Frank Herbert. Trois films, un arc narratif complet, et déjà un besoin de prendre du recul : <a href="https://www.telerama.fr/cinema/dune-c-est-fini-mechants-bastons-personnages-feminins-on-a-compare-les-trois-films-de-la-trilogie-7034431.php">Télérama s'y colle en comparant les trois volets en six manches</a>.</p>
+<p>Les axes du comparatif sont révélateurs de ce qui distingue un film d'un autre dans une trilogie de cette ampleur : les méchants, les bastons, les personnages féminins. Autrement dit, ce qui tient le spectateur en haleine, ce qui donne du corps à l'action, et ce que la saga laisse advenir à celles et ceux qui n'y étaient peut-être pas destiné·es au départ.</p>
+<p>Le format en six manches promet une lecture rythmée, presque sportive, loin du long développement analytique. On pourrait presque y voir un clin d'œil à la dramaturgie du cycle lui-même : trois films, six manches, un adversaire qui change à chaque fois ou presque.</p>
+<p>Reste à voir si cette trilogie aura la cohérence qu'on lui souhaite. Un cycle commencé en 2021, c'est une génération entière de spectateurs qui a grandi avec ces personnages. Le mot de la fin, désormais, appartient à la troisième partie.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/cinema/dune-c-est-fini-mechants-bastons-personnages-feminins-on-a-compare-les-trois-films-de-la-trilogie-7034431.php">Télérama — “Dune”, c’est fini : méchants, bastons, personnages féminins... On a comparé les trois films de la trilogie</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rivals, le soap opera british qui impose ses codes sur Disney+</title>
+      <link>https://sca64.github.io/news/articles/series-rivals-le-soap-opera-british-qui-impose-ses-codes-sur.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-rivals-le-soap-opera-british-qui-impose-ses-codes-sur</guid>
+      <pubDate>Sun, 20 Dec 2026 20:04:00 GMT</pubDate>
+      <description>Dans un paysage sériel où le prestige dramatique règne en maître, Rivals assume une autre voie.</description>
+      <content:encoded><![CDATA[<p>Dans un paysage sériel où le prestige dramatique règne en maître, <em>Rivals</em> assume une autre voie. Télérama <a href="https://www.telerama.fr/series-tv/pourquoi-rivals-soap-opera-british-et-fier-de-l-etre-cartonne-sur-disney-7034443.php">s'intéresse</a> à cette série devenue « incontournable outre-Manche » et qui cartonne sur Disney+, en dépit — ou grâce à — son statut de soap opera revendiqué.</p>
+<p>La recette, telle que la revue la résume, tient en quelques ingrédients assumés :</p>
+<ul>
+<li>L'Angleterre dure en affaires des années 80 comme terrain de jeu.</li>
+<li>Des hommes sexy qui montrent leur corps, sans état d'âme.</li>
+<li>Des rebondissements en pagaille, en série comme en lot.</li>
+</ul>
+<p>Pas de prétention auteuriste, pas de filtres : le plaisir du mélodrame télévisé, réinjecté dans une production qui a conquis le public britannique au point de s'imposer comme un rendez-vous incontournable. Télérama propose un tour d'horizon de ces ingrédients qui font mouche.</p>
+<p>Ce qui frappe dans l'angle choisi par le journal, c'est le mot d'ordre de la série elle-même : <em>fier de l'être</em>. Dans un contexte où Disney+ cherche des ancrages locaux forts, <em>Rivals</em> montre que la fidélité aux codes du soap opera — ses excès, sa générosité, son absence de complexes — peut constituer une stratégie de programmation à part entière.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/series-tv/pourquoi-rivals-soap-opera-british-et-fier-de-l-etre-cartonne-sur-disney-7034443.php">Télérama Séries — Pourquoi “Rivals”, soap opera british et fier de l’être, cartonne sur Disney+</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Copilot Fusion : GitHub optimise le coût des agents de code</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-copilot-fusion-github-optimise-le-cout-des-agents-de.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-copilot-fusion-github-optimise-le-cout-des-agents-de</guid>
+      <pubDate>Sun, 20 Dec 2026 20:02:00 GMT</pubDate>
+      <description>GitHub présente Copilot Fusion , une approche d'orchestration qui vise un objectif précis : rendre les agents de codage plus performants à un coût sensiblement inférieur.</description>
+      <content:encoded><![CDATA[<p>GitHub présente <a href="https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">Copilot Fusion</a>, une approche d'orchestration qui vise un objectif précis : rendre les agents de codage plus performants à un coût sensiblement inférieur. L'éditeur l'annonce sans détour dans l'article d'InfoQ qui couvre l'annonce.</p>
+<p>Le système repose sur quatre mécanismes combinés :</p>
+<ul>
+<li>une orchestration multi-modèles, qui ne confine pas la tâche à un seul modèle d'IA ;</li>
+<li>un effort de raisonnement adaptatif, ajusté tour par tour au fil de la tâche agentique ;</li>
+<li>un routage intelligent des requêtes vers le modèle le plus pertinent à chaque étape ;</li>
+<li>une optimisation du cache de prompt, pour éviter de repayer les mêmes contextes à chaque itération.</li>
+</ul>
+<p>L'idée directrice est celle d'un agent qui ne traite pas chaque tour de manière uniforme : là où une action triviale demande peu de raisonnement, Copilot Fusion réduit l'effort déployé ; là où la tâche se corse, il le renvoie. Le routage intelligent décide ensuite quel modèle prend la main. L'ensemble, présenté par GitHub, promet un gain qui ne vient pas d'un modèle unique plus efficace mais de l'agencement de plusieurs.</p>
+<p>La démarche s'inscrit dans une question qui traverse le développement assisté par IA : les agents de code consomment beaucoup de tokens, et chaque interaction multi-tours alourdit la facture. Traiter l'agent comme un système à optimiser sur son coût par tour — plutôt que comme un appel monolithique à un modèle — semble devenir un axe structurant de l'outillage, au-delà de la seule performance brute.</p>
+<p>Le détail d'implémentation et les chiffres d'économie annoncés par GitHub ne figurent pas dans le résumé disponible ici ; l'article d'InfoQ, signé Sergio De Simone, en rend compte.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Un immeuble pour loger les saisonniers de l'Hôtel du Palais</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-un-immeuble-pour-loger-les-saisonniers-de-l-hotel-du.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-un-immeuble-pour-loger-les-saisonniers-de-l-hotel-du</guid>
+      <pubDate>Sun, 20 Dec 2026 20:01:00 GMT</pubDate>
+      <description>À Biarritz, un bâtiment de la rue Lamandé trouve une vocation nouvelle.</description>
+      <content:encoded><![CDATA[<p>À Biarritz, un bâtiment de la rue Lamandé trouve une vocation nouvelle. <a href="https://actu.fr/nouvelle-aquitaine/biarritz_64122/a-biarritz-serge-blanco-inaugure-l-immeuble-touron-inaugure-pour-les-saisonniers-de-l-hotel-du-palais_65197538.html">L'immeuble Touron</a> accueille désormais une partie des saisonniers de l'<a href="https://actu.fr/nouvelle-aquitaine/biarritz_64122/a-biarritz-serge-blanco-inaugure-l-immeuble-touron-inaugure-pour-les-saisonniers-de-l-hotel-du-palais_65197538.html">Hôtel du Palais</a>, l'établissement emblématique de la ville.</p>
+<p>L'inauguration a été portée par Serge Blanco, comme l'indique le titre de l'annonce. Le maire de Biarritz y est également associé dans le compte rendu, ce qui donne à l'événement un relief institutionnel. Le bâtiment, situé en plein centre-ville, répond à une difficulté bien connue des stations balnéaires et de leurs hôtels à forte saisonnalité : loger, sur place ou à proximité, le personnel qui anime ces établissements le temps d'une saison.</p>
+<p>Rien dans la dépêche ne précise le nombre de logements ou de saisonniers concernés, ni le coût de l'opération. On sait seulement qu'il s'agit d'une partie des saisonniers de l'Hôtel du Palais, et que le bâtiment porte le nom de Touron.</p>
+<p>Dans une commune où la pression immobilière et le prix des loyers rendent chaque nouveau logement de travailleurs saisonniers notable, cette réouverture d'un immeuble de la rue Lamandé marque un pas concret. La dépêche ne dit pas si d'autres établissements de la ville pourraient bénéficier d'un dispositif comparable, ni si l'initiative s'inscrit dans un plan plus large de la mairie.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://actu.fr/nouvelle-aquitaine/biarritz_64122/a-biarritz-serge-blanco-inaugure-l-immeuble-touron-inaugure-pour-les-saisonniers-de-l-hotel-du-palais_65197538.html">Actu Pays Basque — À Biarritz, Serge Blanco inaugure l’immeuble Touron pour les saisonniers de l’Hôtel du Palais</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>L'IA exhume 120 lignes perdues d'un texte babylonien et rebat les cartes</title>
+      <link>https://sca64.github.io/news/articles/techno-l-ia-exhume-120-lignes-perdues-d-un-texte-babylonien.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-l-ia-exhume-120-lignes-perdues-d-un-texte-babylonien</guid>
+      <pubDate>Sun, 20 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Et si une intelligence artificielle pouvait réécrire l'histoire des religions mésopotamiennes ?</description>
+      <content:encoded><![CDATA[<p>Et si une intelligence artificielle pouvait réécrire l'histoire des religions mésopotamiennes ? C'est la proposition, assez spectaculaire, d'une équipe de chercheurs qui a retrouvé <a href="https://www.lesnumeriques.com/intelligence-artificielle/l-intelligence-artificielle-aide-des-chercheurs-a-retrouver-120-lignes-perdues-d-un-texte-babylonien-vieux-de-plusieurs-millenaires-et-bouleverse-son-interpretation-n269844.html">120 lignes perdues de l'Épopée d'Erra</a>, un texte babylonien vieux de près de trois millénaires, grâce à l'aide de l'IA.</p>
+<p>Le résultat n'est pas anecdotique. Les passages déchiffrés bouleversent l'interprétation du récit, puisqu'ils révèlent que Marduk, le dieu protecteur de Babylone, ordonne lui-même la destruction de son pays. De quoi relire un texte millénaire sous un tout autre angle, là où les tablettes endommagées et la fragmentation des manuscrits avaient longtemps laissé un vide dans le récit.</p>
+<p>Ce qui frappe dans cette histoire, c'est la rencontre entre deux temporalités extrêmes : un poème épique rédigé il y a trois mille ans et un outil d'intelligence artificielle, né dans les années 2020, qui vient combler les trous d'un texte que l'érosion, les guerres et le temps avaient lacérés. L'IA ne se substitue pas au chercheur : elle lui rend des lignes que l'œil humain, confronté à des fragments épars, ne parvenait plus à assembler.</p>
+<p>Il reste à voir comment la communauté assyriologique accueillera ces nouvelles lectures. Un texte dont on vient de modifier l'interprétation en profondeur, parce qu'un modèle linguistique a su recoller des bouts de cunéiforme, soulève forcément des questions sur la méthode et la fiabilité du déchiffrement. Mais les lignes sont là, et le dieu protecteur qui commandite la destruction de Babylone n'était pas écrit sur les tablettes avant ce travail.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/l-intelligence-artificielle-aide-des-chercheurs-a-retrouver-120-lignes-perdues-d-un-texte-babylonien-vieux-de-plusieurs-millenaires-et-bouleverse-son-interpretation-n269844.html">Les Numériques — L'intelligence artificielle aide des chercheurs à retrouver 120 lignes perdues d'un texte babylonien vieux de plusieurs millénaires et bouleverse son interprétation</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Pigasse renonce et appelle à une coalition derrière Mélenchon</title>
+      <link>https://sca64.github.io/news/articles/national-pigasse-renonce-et-appelle-a-une-coalition-derriere.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-pigasse-renonce-et-appelle-a-une-coalition-derriere</guid>
+      <pubDate>Sun, 20 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Matthieu Pigasse a mis fin ce dimanche à un « faux suspense » en renonçant à sa candidature à l'élection présidentielle.</description>
+      <content:encoded><![CDATA[<p>Matthieu Pigasse a mis fin ce dimanche à un « faux suspense » en renonçant à sa candidature à l'élection présidentielle. Le banquier d'affaires explique ne pas vouloir « ajouter une candidature » supplémentaire à un scrutin devenu, selon ses mots, « une sorte de carnaval des fous ». « Je ne cherche pas la lumière », <a href="https://www.lefigaro.fr/elections/presidentielles/je-ne-cherche-pas-la-lumiere-matthieu-pigasse-renonce-a-sa-candidature-et-appelle-a-une-coalition-derriere-melenchon-20261220">a-t-il déclaré</a>, justifiant un choix qu'il présente comme désintéressé.</p>
+<p>L'annonce ne se réduit pas à un retrait personnel. Matthieu Pigasse appelle à une coalition derrière Jean-Luc Mélenchon. Ce geste prend relief dans un paysage électoral que vient de cartographier une enquête Toluna Harris Interactive pour M6, RTL et L'Express : <a href="https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-et-lisnard-au-coude-a-coude-pour-la-deuxieme-place-derriere-le-pen-selon-un-nouveau-sondage-20261220">le candidat de La France insoumise et David Lisnard, qui porte le mouvement Nouvelle Énergie, y figurent au coude-à-coude</a> pour la deuxième place derrière Marine Le Pen. La dynamique serait favorable aux deux hommes, tandis que la leader nationaliste se tasserait légèrement.</p>
+<p>Le retrait de Pigasse et l'appel qu'il y joint interviennent donc dans une séquence où la course à la présidentielle semble encore ouverte à plusieurs postes. Le candidat qui renonce décrit lui-même la situation en termes de confusion — « carnaval des fous » — et propose, en contrepartie, une logique de rassemblement derrière une figure déjà en lice. Reste à savoir quel écho trouvera cet appel dans un scrutin où, quelques heures plus tard, un autre candidat, David Lisnard, doit de son côté affronter les critiques internes d'une droite dont il cherche à incarner le renouvellement.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lefigaro.fr/elections/presidentielles/je-ne-cherche-pas-la-lumiere-matthieu-pigasse-renonce-a-sa-candidature-et-appelle-a-une-coalition-derriere-melenchon-20261220">Le Figaro — «Je ne cherche pas la lumière» : Matthieu Pigasse renonce à sa candidature et appelle à une coalition derrière Mélenchon</a></li>
+<li><a href="https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-melenchon-et-lisnard-au-coude-a-coude-pour-la-deuxieme-place-derriere-le-pen-selon-un-nouveau-sondage-20261220">Le Figaro — Présidentielle 2027 : Mélenchon et Lisnard au coude-à-coude pour la deuxième place derrière Le Pen, selon un nouveau sondage</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>La licence MITNC, un MIT avec une clause anti-Claude</title>
       <link>https://sca64.github.io/news/articles/dev-ia-la-licence-mitnc-un-mit-avec-une-clause-anti-claude.html</link>
