@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un LLM sans multiplication matricielle consomme 96 % d'énergie en moins — News</title>
+<meta name="description" content="Des chercheurs de l'Université de Californie à Santa Cruz, en collaboration avec Intel Labs, ont mis au point un modèle de langage qui réduit sa consommation d'énergie de 96 %, atteignant 2,5 watts pour un débit de 100 mots par seconde.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>Un LLM sans multiplication matricielle consomme 96 % d'énergie en moins</h1>
+<time datetime="2026-12-21T20:01:00.000Z">21 décembre 2026</time>
+<p>Des chercheurs de l'Université de Californie à Santa Cruz, en collaboration avec Intel Labs, ont mis au point un modèle de langage qui réduit sa consommation d'énergie de 96 %, atteignant 2,5 watts pour un débit de 100 mots par seconde.</p>
+<p>La performance repose sur une rupture architecturale : l'abandon des multiplications matricielles, qui constituent le cœur du calcul dans les transformers classiques. <a href="https://intelligence-artificielle.developpez.com/actu/390327/Des-chercheurs-creent-un-LLM-qui-consomme-96-pourcent-d-energie-en-moins-soit-2-5-W-pour-100-mots-s-Ces-perfs-obtenues-via-une-approche-sans-multiplication-matricielle-dependent-d-une-architecture-materielle/">Selon les travaux rapportés</a>, cette approche « sans multiplication matricielle » a été déployée sur des puces spécifiques, ce qui signifie que les gains obtenus dépendent étroitement d'une architecture matérielle dédiée et ne se transposent pas telle quelle au silicium généraliste du marché.</p>
+<p>Cette contrainte est centrale : elle rappelle que l'efficacité d'un modèle n'est pas qu'une affaire d'algorithmique. Un LLM « léger » sur le papier peut rester gourmand s'il tourne sur un GPU conçu pour les opérations matricielles denses. En repensant la structure de calcul et le matériel en tandem, ces chercheurs montrent qu'un gain d'ordres de grandeur reste atteignable sans sacrifier le débit de génération.</p>
+<p>Pour les équipes de développement qui déploient des modèles en périphérie ou dans des environnements contraints en énergie, le résultat est une piste à suivre. Elle suppose néanmoins d'accepter un couplage fort entre le modèle et la plateforme, ce qui complique le déploiement multi-architectures que permettent aujourd'hui les approches classiques basées sur CUDA.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390327/Des-chercheurs-creent-un-LLM-qui-consomme-96-pourcent-d-energie-en-moins-soit-2-5-W-pour-100-mots-s-Ces-perfs-obtenues-via-une-approche-sans-multiplication-matricielle-dependent-d-une-architecture-materielle/">Developpez — Des chercheurs créent un LLM qui consomme 96 % d'énergie en moins, soit 2,5 W pour 100 mots / s. Ces perfs. obtenues via une approche sans multiplication matricielle dépendent d'une architecture matérielle</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>
