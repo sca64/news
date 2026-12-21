@@ -5,9 +5,78 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:04:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:46:35 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Les développeurs contre Anthropic, jusqu'au record sur GitHub</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-les-developpeurs-contre-anthropic-jusqu-au-record-sur.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-les-developpeurs-contre-anthropic-jusqu-au-record-sur</guid>
+      <pubDate>Mon, 21 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Un outil Block Anthropic traffic from your websites , un dépôt GitHub qui permet de bloquer le trafic d'Anthropic sur ses propres sites web, a rassemblé 1486 points et 613 commentaires sur Hacker News — un score qui en fait l'une des discussions les plus suivies du jour.</description>
+      <content:encoded><![CDATA[<p>Un outil <a href="https://github.com/LEXUGE/robotic">Block Anthropic traffic from your websites</a>, un dépôt GitHub qui permet de bloquer le trafic d'Anthropic sur ses propres sites web, a rassemblé 1486 points et 613 commentaires sur Hacker News — un score qui en fait l'une des discussions les plus suivies du jour. Un autre message, <a href="https://twitter.com/hanoverr56/status/2134663585133412667">Anthropic's developer backlash has officially broken a GitHub record</a>, affirme que cette vague de contestation a franchi un seuil historique sur la plateforme.</p>
+<p>Le texte <a href="https://verne.sh/goodbye-anthropic/">Goodbye, Anthropic</a>, publié sur le blog de Verne, a lui aussi rencontré un écho massif : 835 points et 379 commentaires. Le titre à lui seul résume un sentiment partagé par une partie de la communauté.</p>
+<p>À l'origine de ces tensions, plusieurs décisions d'Anthropic. La société a annoncé vouloir <a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html">bloquer Claude de la pré-entraînement de nouveaux modèles IA</a>, une mesure qui touche directement les équipes cherchant à construire leurs propres modèles. Un autre message, <a href="https://twitter.com/macintogdev/status/2134722652149358923">Anthropic designed Rattle to prevent ML research</a>, suggère qu'un projet baptisé Rattle aurait été conçu pour empêcher la recherche en apprentissage automatique à partir de leurs produits.</p>
+<p>Le fil conducteur est simple : des outils pour se protéger, des billets de rupture, un record sur GitHub. La communauté développeuse, qui constitue une part importante de la base d'utilisateurs de Claude, semble avoir atteint un point de bascule.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://github.com/LEXUGE/robotic">Hacker News (100 points et plus) — Block Anthropic traffic from your websites</a></li>
+<li><a href="https://verne.sh/goodbye-anthropic/">Hacker News (100 points et plus) — Goodbye, Anthropic</a></li>
+<li><a href="https://twitter.com/hanoverr56/status/2134663585133412667">Hacker News (100 points et plus) — Anthropic's developer backlash has officially broken a GitHub record</a></li>
+<li><a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html">Hacker News (100 points et plus) — Anthropic to block Claude from being used to pretrain new AI models</a></li>
+<li><a href="https://twitter.com/macintogdev/status/2134722652149358923">Hacker News (100 points et plus) — Anthropic designed Rattle to prevent ML research</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Neuf mis en examen après la cyberattaque au Crédit mutuel Arkéa</title>
+      <link>https://sca64.github.io/news/articles/national-neuf-mis-en-examen-apres-la-cyberattaque-au-credit.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-neuf-mis-en-examen-apres-la-cyberattaque-au-credit</guid>
+      <pubDate>Mon, 21 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Neuf personnes ont été mises en examen à l'issue de l'enquête sur la cyberattaque qui a frappé Crédit mutuel Arkéa , pour un préjudice estimé à « une centaine de millions d'euros », selon le parquet de Paris.</description>
+      <content:encoded><![CDATA[<p>Neuf personnes ont été mises en examen à l'issue de l'enquête sur la <a href="https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html">cyberattaque qui a frappé Crédit mutuel Arkéa</a>, pour un préjudice estimé à « une centaine de millions d'euros », selon le parquet de Paris.</p>
+<p>L'enquête a établi que les faits se sont déroulés sur une période de près de cinq mois. Concrètement, les investigations ont mis au jour :</p>
+<ul>
+<li>un piratage des systèmes informatiques de l'établissement,</li>
+<li>le vol de données,</li>
+<li>et des opérations de blanchiment d'argent.</li>
+</ul>
+<p>L'ensemble de ces activités illicites a été commis entre le 1ᵉʳ juillet et le 15 décembre, précise le parquet.</p>
+<p>Sur les neuf suspects mis en examen, cinq ont été placés en détention provisoire. Les quatre autres restent sous contrôle judiciaire, du moins rien dans la dépêche ne mentionne une détention supplémentaire.</p>
+<p>L'affaire rappelle l'ampleur que peuvent prendre les attaques cybercriminelles ciblant des institutions financières françaises. Le préjudice d'une centaine de millions d'euros en fait l'un des épisodes les plus coûteux recensés dans ce domaine.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html">Le Monde — Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Airbus fait voler ses avions en V comme les oiseaux migrateurs</title>
+      <link>https://sca64.github.io/news/articles/occitanie-airbus-fait-voler-ses-avions-en-v-comme-les-oiseaux.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-airbus-fait-voler-ses-avions-en-v-comme-les-oiseaux</guid>
+      <pubDate>Mon, 21 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Airbus expérimente une idée empruntée au monde animal : le vol en formation, à l'image des oiseaux migrateurs.</description>
+      <content:encoded><![CDATA[<p>Airbus expérimente une idée empruntée au monde animal : le vol en formation, à l'image des oiseaux migrateurs. Le principe est simple sur le papier, complexe à mettre en œuvre — un appareil se place dans le sillage aérodynamique d'un autre, profitant du courant ascendant pour alléger sa consommation de carburant, <a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/airbus-s-inspire-des-oiseaux-migrateurs-ses-avions-testent-le-vol-en-v-pour-economiser-du-carburant-3468647.html">rapporte France 3 Occitanie</a>.</p>
+<p>Après plusieurs essais menés au-dessus de l'Atlantique, l'avionneur toulousain avance un chiffre qui donne la mesure de l'enjeu : ce vol en binôme pourrait permettre d'économiser plus de 5 % de kérosène sur les long-courriers. Un gain modeste à l'échelle d'un seul trajet, mais potentiellement considérable à l'échelle d'une flotte et d'une décennie d'exploitation.</p>
+<p>L'intérêt du projet dépasse la seule performance technique. Le secteur aéronautique reste très dépendant du pétrole, et les alternatives — biocarburants, hydrogène, électrification — peinent à s'imposer à grande échelle sur les vols transocéaniques. Améliorer l'efficacité aérodynamique sans changer de motorisation constitue, dans ce contexte, une piste sérieuse pour réduire les émissions dès maintenant.</p>
+<p>Airbus n'a pas attendu la crise climatique pour observer les oiseaux. Les migrateurs exploitent cette même physique depuis des millénaires : voler derrière son voisin, c'est se laisser porter. Il aura fallu des avions, des radars et des années d'essais pour transposer une stratégie que l'oie cendrée maîtrise instinctivement.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/airbus-s-inspire-des-oiseaux-migrateurs-ses-avions-testent-le-vol-en-v-pour-economiser-du-carburant-3468647.html">France 3 Occitanie — Airbus s’inspire des oiseaux migrateurs : ses avions testent le "vol en V" pour économiser du carburant</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Un étudiant reconstitue des documents Epstein avec ChatGPT</title>
+      <link>https://sca64.github.io/news/articles/techno-un-etudiant-reconstitue-des-documents-epstein-avec.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-un-etudiant-reconstitue-des-documents-epstein-avec</guid>
+      <pubDate>Mon, 21 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Le FBI n'était jamais parvenu à reconstituer qu'une faible partie des documents déchiquetés retrouvés sur l'île de Jeffrey Epstein.</description>
+      <content:encoded><![CDATA[<p>Le FBI n'était jamais parvenu à reconstituer qu'une faible partie des documents déchiquetés retrouvés sur l'île de Jeffrey Epstein. En quelques heures, l'étudiant Thijs Simonian a utilisé <a href="https://www.lesnumeriques.com/intelligence-artificielle/un-etudiant-utilise-chatgpt-pour-reconstituer-182-documents-dechiquetes-de-l-affaire-epstein-en-quelques-heures-la-ou-le-fbi-avait-echoue-en-grande-partie-n269860.html">ChatGPT pour assembler les fragments de 182 documents</a>, là où les enquêteurs fédéraux avaient échoué en grande partie.</p>
+<p>Certains de ces documents restent incomplets, précise la dépêche. Le résultat n'est donc pas une restitution parfaite, mais un assemblage partiel obtenu par un modèle de langage à la place d'un travail d'investigation long et coûteux. L'écart entre les moyens déployés — une agence nationale d'un côté, un étudiant et une interface web de l'autre — donne la mesure de ce que la tâche de reconstitution fragmentaire, autrefois réservée à des équipes spécialisées, peut désormais devenir pour un particulier.</p>
+<p>Ce que l'affaire met en lumière, au-delà du fait divers, c'est la capacité de l'IA générative à traiter un problème de reconstruction visuelle et logique à grande échelle : trier des milliers de bouts de papier, identifier les correspondances de texte, de police et de marge, et proposer un agencement cohérent. Le FBI, de son côté, n'avait reconstitué qu'une faible partie de l'ensemble.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/un-etudiant-utilise-chatgpt-pour-reconstituer-182-documents-dechiquetes-de-l-affaire-epstein-en-quelques-heures-la-ou-le-fbi-avait-echoue-en-grande-partie-n269860.html">Les Numériques — Un étudiant utilise ChatGPT pour reconstituer 182 documents déchiquetés de l'affaire Epstein en quelques heures, là où le FBI avait échoué en grande partie</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>La trilogie Dune s'achève, le bilan en six manches</title>
       <link>https://sca64.github.io/news/articles/culture-la-trilogie-dune-s-acheve-le-bilan-en-six-manches.html</link>
