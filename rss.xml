@@ -5,9 +5,117 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:48:27 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:04:48 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Décadrage : six moyens métrages ressortent en salles</title>
+      <link>https://sca64.github.io/news/articles/culture-decadrage-six-moyens-metrages-ressortent-en-salles.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-decadrage-six-moyens-metrages-ressortent-en-salles</guid>
+      <pubDate>Tue, 22 Dec 2026 20:04:00 GMT</pubDate>
+      <description>Il est des initiatives de production dont on mesure le chemin parcouru des années plus tard, en reconnaissant le nom d'un cinéaste devenu familier.</description>
+      <content:encoded><![CDATA[<p>Il est des initiatives de production dont on mesure le chemin parcouru des années plus tard, en reconnaissant le nom d'un cinéaste devenu familier. <a href="https://www.telerama.fr/cinema/emmanuel-mouret-ou-les-freres-larrieu-y-ont-debute-les-films-de-de-l-operation-decadrage-ressortent-en-salles-7034468.php">L'opération Décadrage</a> fut de celles-là. Au début des années 2000, elle permit à sept cinéastes de faire leurs premières armes dans des conditions leur laissant une vraie marge de manœuvre.</p>
+<p>Le principe était simple et, à l'époque, presque audacieux : donner à de jeunes réalisateurs l'occasion d'affirmer leur liberté de ton, sans les écraser sous le poids d'un format ou d'une logique commerciale trop contraignante. Le résultat fut une série de moyens métrages à l'identité marquée, loin des premières œuvres timorées qu'on attendait d'eux.</p>
+<p>Parmi les noms que cette opération a vus éclore, <em>Télérama</em> cite ceux d'Emmanuel Mouret et des frères Larrieu. Deux parcours que le public a depuis largement suivis, mais que ces courts premiers pas racontent autrement : on y entend déjà une voix, un rythme, une manière de filmer les relations qui deviendra une signature.</p>
+<p>Aujourd'hui, six de ces moyens métrages refont surface en salles. L'occasion, pour ceux qui n'étaient pas nés — ou pas encore cinéphiles — au tournant des années 2000, de découvrir un pan un peu enfoui du cinéma français. Et pour les autres, de mesurer à quel point ces débuts contenaient déjà la suite.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/cinema/emmanuel-mouret-ou-les-freres-larrieu-y-ont-debute-les-films-de-de-l-operation-decadrage-ressortent-en-salles-7034468.php">Télérama — Emmanuel Mouret ou les frères Larrieu y ont débuté : les films de l’opération “Décadrage” ressortent en salles</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>VS Code 1.151 : agents IA en arrière-plan et Apple Container</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-vs-code-1-151-agents-ia-en-arriere-plan-et-apple.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-vs-code-1-151-agents-ia-en-arriere-plan-et-apple</guid>
+      <pubDate>Tue, 22 Dec 2026 20:04:00 GMT</pubDate>
+      <description>Microsoft a publié Visual Studio Code 1.151 , une mise à jour dont la principale nouveauté est la disponibilité générale des environnements GitHub, qui permettent aux développeurs de partager leurs machines de développement.</description>
+      <content:encoded><![CDATA[<p>Microsoft a publié <a href="https://visualstudio.developpez.com/actu/390387/Microsoft-annonce-Visual-Studio-Code-1-151-avec-la-disponibilite-generale-des-environnements-GitHub-des-automatisations-en-arriere-plan-pour-les-agents-IA-et-la-prise-en-charge-d-Apple-Container/">Visual Studio Code 1.151</a>, une mise à jour dont la principale nouveauté est la disponibilité générale des environnements GitHub, qui permettent aux développeurs de partager leurs machines de développement.</p>
+<p>Deux autres évolutions accompagnent ce lancement, toutes deux orientées vers les agents IA et les conteneurs :</p>
+<ul>
+<li>Des <em>automatisations en arrière-plan pour les agents IA</em>, qui laissent l'éditeur déclencher des tâches de manière asynchrone sans que le développeur doive rester dans le flux de conversation.</li>
+<li>La prise en charge d'Apple Container, élargissant les options de conteneurisation directement depuis l'éditeur.</li>
+</ul>
+<p>Ces trois changements dessinent une trajectoire cohérente : Microsoft pousse VS Code au-delà de l'éditeur pour en faire un point d'entrée vers des environnements de développement distants partagés, tout en intégrant de plus en plus les agents IA dans le cycle de travail — cette fois en les déplaçant hors de la conversation immédiate, vers des routines qui s'exécutent en tâche de fond. La prise en charge d'Apple Container, de son côté, répond à un besoin d'hétérogénéité des outils d'emballage et de déploiement local.</p>
+<p>L'intégration des agents en arrière-plan est sans doute l'élément le plus notable pour les équipes qui utilisent déjà l'assistant intégré à VS Code : elle ouvre la voie à des workflows où l'agent prépare, teste ou restructure du code pendant que le développeur fait autre chose, plutôt que de monopoliser l'attention dans un aller-retour constant.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://visualstudio.developpez.com/actu/390387/Microsoft-annonce-Visual-Studio-Code-1-151-avec-la-disponibilite-generale-des-environnements-GitHub-des-automatisations-en-arriere-plan-pour-les-agents-IA-et-la-prise-en-charge-d-Apple-Container/">Developpez — Microsoft annonce Visual Studio Code 1.151 avec la disponibilité générale des environnements GitHub, des automatisations en arrière-plan pour les agents IA et la prise en charge d'Apple Container</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Dialoguistes :  Bref ,  Parlement ,  En thérapie  et un quatrième titre à l'honneur</title>
+      <link>https://sca64.github.io/news/articles/series-dialoguistes-bref-parlement-en-therapie-et-un.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-dialoguistes-bref-parlement-en-therapie-et-un</guid>
+      <pubDate>Tue, 22 Dec 2026 20:04:00 GMT</pubDate>
+      <description>Le métier de dialoguiste reste dans l'ombre, alors qu'il est peut-être le plus décisif dans la fabrication d'une série.</description>
+      <content:encoded><![CDATA[<p>Le métier de dialoguiste reste dans l'ombre, alors qu'il est peut-être le plus décisif dans la fabrication d'une série. <em>Télérama</em> donne la parole à quatre auteurs français de séries — issus de « Bref », « Parlement » et « En thérapie », entre autres — qui racontent comment ils « donnent vie aux personnages et ciselent leurs échanges ».</p>
+<p>L'interview couvre trois aspects concrets de ce travail d'orfèvre : les sources d'inspiration, les pièges à éviter et les méthodes de travail. Des questions rarement traitées dans les making-of de séries, qui se concentrent plutôt sur la mise en scène ou le jeu des comédiens.</p>
+<p>Ces dialoguistes interviennent en amont, en aval ou pendant le tournage, mais le résultat se juge à une seule aune : est-ce que cette réplique sonne juste dans la bouche de ce personnage, à cet instant précis ? C'est un artisanat du langage appliqué au feuilleton.</p>
+<p>Pour lire leurs réponses complètes, direction <a href="https://www.telerama.fr/series-tv/bref-parlement-en-therapie-quatre-dialoguistes-de-series-livrent-leurs-secrets-de-fabrication-7034460.php">l'article de Télérama</a>.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/series-tv/bref-parlement-en-therapie-quatre-dialoguistes-de-series-livrent-leurs-secrets-de-fabrication-7034460.php">Télérama Séries — “Bref”, “Parlement”, “En thérapie”... : quatre dialoguistes de séries livrent leurs secrets de fabrication</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anthropic automatise la revue de code grâce à Claude Approvals</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-anthropic-automatise-la-revue-de-code-grace-a-claude.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-anthropic-automatise-la-revue-de-code-grace-a-claude</guid>
+      <pubDate>Tue, 22 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Le volume de pull requests ayant explosé en interne, Anthropic a repensé sa revue de code et construit Claude Approvals , un moteur de politiques encore en bêta qui décide, pour chaque changement, s'il sera revu par zéro, un ou deux humains.</description>
+      <content:encoded><![CDATA[<p>Le volume de pull requests ayant explosé en interne, Anthropic a repensé sa revue de code et construit <strong>Claude Approvals</strong>, un moteur de politiques encore en bêta qui décide, pour chaque changement, s'il sera revu par zéro, un ou deux humains. L'article d'<a href="https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ</a> décrit aussi un cycle d'audits quotidiens portant sur les résultats observés en production, afin de corriger les politiques de routage quand un changement s'avère problématique.</p>
+<p>Le système s'appuie sur une logique de confiance progressive : le moteur évalue chaque pull request et l'oriente vers le niveau de supervision humaine qui lui semble proportionné. Les modifications à faible risque peuvent passer sans relecteur ; celles qui touchent à des zones critiques reçoivent deux regards humains. L'audit quotidien des déploiements sert de filet de sécurité, en vérifiant <em>a posteriori</em> que les décisions de triage n'ont pas laissé passer d'erreurs coûteuses.</p>
+<p>Les chiffres communiqués pour novembre 2026 donnent la mesure de l'adoption interne : 96 pour cent des changements nécessitaient un seul relecteur ou aucun. Le titre de l'article promet une réduction des reverts par deux, même si le texte disponible ne détaille pas ce dernier point.</p>
+<p>Pour un développeur, l'intérêt du retour d'expérience dépasse Anthropic. Le principe — router une revue de code par politique plutôt que par répartition uniforme, puis vérifier chaque jour en production — est transposable à toute équipe dont le flux de pull requests sature les relecteurs humains. Il suppose toutefois de pouvoir mesurer les reverts et les incidents liés à chaque commit, ce qui n'est pas le cas partout.</p>
+<p>L'article ne précise pas si Claude Approvals sera exposé comme produit pour des clients externes, ni sur quels critères le moteur classe les pull requests à faible ou à haut risque.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fêtes de Bayonne 2027 : le concours de l'affiche est ouvert</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-fetes-de-bayonne-2027-le-concours-de-l-affiche-est.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-fetes-de-bayonne-2027-le-concours-de-l-affiche-est</guid>
+      <pubDate>Tue, 22 Dec 2026 20:03:00 GMT</pubDate>
+      <description>La Ville de Bayonne a lancé le concours de l'affiche des Fêtes 2027 , qui se dérouleront du 15 au 19 juillet 2027.</description>
+      <content:encoded><![CDATA[<p>La Ville de Bayonne a lancé le <a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/fetes-de-bayonne-2027-le-concours-de-l-affiche-des-fetes-est-lance-9750162?at_medium=lien_RSS&amp;amp;at_locale=41">concours de l'affiche des Fêtes 2027</a>, qui se dérouleront du 15 au 19 juillet 2027.</p>
+<p>Les Fêtes de Bayonne, l'un des plus grands rendez-vous festifs du sud-ouest, attendent donc leur visuel officiel plusieurs mois à l'avance. Le concours est réservé aux graphistes professionnels, qui devront remettre leur copie le 8 janvier au plus tard.</p>
+<p>C'est cette affiche qui, comme chaque année, donnera le ton de cinq jours de liesse populaire dans les rues de la cité labordine.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/fetes-de-bayonne-2027-le-concours-de-l-affiche-des-fetes-est-lance-9750162?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — Fêtes de Bayonne 2027 : le concours de l'affiche des Fêtes est lancé</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google efface un billet sur l'impact des aperçus IA pour le trafic web</title>
+      <link>https://sca64.github.io/news/articles/techno-google-efface-un-billet-sur-l-impact-des-apercus-ia.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-google-efface-un-billet-sur-l-impact-des-apercus-ia</guid>
+      <pubDate>Tue, 22 Dec 2026 20:03:00 GMT</pubDate>
+      <description>Les internautes cliquent beaucoup moins sur les liens quand une IA leur fournit directement une réponse.</description>
+      <content:encoded><![CDATA[<p>Les internautes cliquent beaucoup moins sur les liens quand une IA leur fournit directement une réponse. Ce constat, <a href="https://next.ink/275177/google-contredit-google-sur-les-consequences-des-apercus-ia-pour-le-trafic-web/">largement partagé par les éditeurs de sites web</a>, Google l'a lui-même formulé… le temps de publier un billet de blog.</p>
+<p>Billet aussitôt supprimé pour cause d'« erreur éditoriale ». L'entreprise a donc admis, noir sur blanc, un effet négatif de ses propres aperçus IA sur le trafic des sites tiers, puis retiré l'aveu. Le texte disponible s'interrompt sur « Google prend bien soin de ne pas… », formulation inachevée qui, ironie mise à part, résume bien la situation.</p>
+<p>La séquence est édifiante. Reconnaître que les aperçus IA réduisent les clics vers les éditeurs, c'est documenter par écrit un mécanisme que Google a lui-même conçu et intégré à ses résultats de recherche. Le supprimer pour « erreur éditoriale », c'est refuser que cette reconnaissance subsiste. Entre l'un et l'autre, Google ne peut pas avoir les deux.</p>
+<p>Les éditeurs, eux, n'ont pas besoin d'un billet de blog pour mesurer la baisse.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/275177/google-contredit-google-sur-les-consequences-des-apercus-ia-pour-le-trafic-web/">Next — Google contredit Google sur les conséquences des aperçus IA pour le trafic web</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Data centers d'OVHcloud : la grève entre dans son 13ᵉ jour</title>
+      <link>https://sca64.github.io/news/articles/national-data-centers-d-ovhcloud-la-greve-entre-dans-son-13-jour.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-data-centers-d-ovhcloud-la-greve-entre-dans-son-13-jour</guid>
+      <pubDate>Tue, 22 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Depuis treize jours, les salariés des data centers d'OVHcloud ont cessé le travail pour réclamer une hausse des salaires et de meilleures conditions de travail.</description>
+      <content:encoded><![CDATA[<p>Depuis treize jours, les salariés des data centers d'OVHcloud ont cessé le travail pour réclamer une hausse des salaires et de meilleures conditions de travail. Mardi, le conflit s'est encore durci : la contestation ne porte plus seulement sur la rémunération, mais aussi sur la dégradation des conditions au quotidien. Les grévistes dénoncent le manque de reconnaissance de la pénibilité de leur travail, notamment pendant <a href="https://www.lemonde.fr/economie/article/2026/12/22/dans-les-data-centers-d-ovhcloud-la-greve-pour-les-salaires-s-etend-a-la-contestation-des-conditions-de-travail-degradees_6824522_3234.html">l'été caniculaire de 2026</a>.</p>
+<p>Un protocole de fin de conflit est actuellement en discussion avec la direction. Mais en attendant une issue, le mouvement s'étend, signe que le ressenti des équipes dépasse la seule question de la fiche de paie. Les data centers, ces immenses salles serveurs où l'on travaille souvent en environnement bruyant et à température contrainte, apparaissent au cœur du boom numérique sans que la pénibilité du poste soit compensée à la hauteur de ce que réclament les salariés.</p>
+<p>Ce bras de fer intervient dans un contexte où les entreprises technologiques françaises sont scrutées, sur fond de compétition internationale sur l'intelligence artificielle et les infrastructures de calcul. Pour les grévistes d'OVHcloud, le message est clair : sans reconnaissance concrète de la réalité du terrain, la course à la puissance de calcul se fait à leurs dépens.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/economie/article/2026/12/22/dans-les-data-centers-d-ovhcloud-la-greve-pour-les-salaires-s-etend-a-la-contestation-des-conditions-de-travail-degradees_6824522_3234.html">Le Monde — Dans les data centers d’OVHcloud, la grève pour les salaires et de meilleures conditions de travail se prolonge</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Partager ses traces d'agents IA pour nourrir l'open source</title>
       <link>https://sca64.github.io/news/articles/dev-ia-partager-ses-traces-d-agents-ia-pour-nourrir-l-open.html</link>

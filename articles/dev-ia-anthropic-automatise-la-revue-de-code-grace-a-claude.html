@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anthropic automatise la revue de code grâce à Claude Approvals — News</title>
+<meta name="description" content="Le volume de pull requests ayant explosé en interne, Anthropic a repensé sa revue de code et construit Claude Approvals , un moteur de politiques encore en bêta qui décide, pour chaque changement, s'il sera revu par zéro, un ou deux humains.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>Anthropic automatise la revue de code grâce à Claude Approvals</h1>
+<time datetime="2026-12-22T20:03:00.000Z">22 décembre 2026</time>
+<p>Le volume de pull requests ayant explosé en interne, Anthropic a repensé sa revue de code et construit <strong>Claude Approvals</strong>, un moteur de politiques encore en bêta qui décide, pour chaque changement, s'il sera revu par zéro, un ou deux humains. L'article d'<a href="https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ</a> décrit aussi un cycle d'audits quotidiens portant sur les résultats observés en production, afin de corriger les politiques de routage quand un changement s'avère problématique.</p>
+<p>Le système s'appuie sur une logique de confiance progressive : le moteur évalue chaque pull request et l'oriente vers le niveau de supervision humaine qui lui semble proportionné. Les modifications à faible risque peuvent passer sans relecteur ; celles qui touchent à des zones critiques reçoivent deux regards humains. L'audit quotidien des déploiements sert de filet de sécurité, en vérifiant <em>a posteriori</em> que les décisions de triage n'ont pas laissé passer d'erreurs coûteuses.</p>
+<p>Les chiffres communiqués pour novembre 2026 donnent la mesure de l'adoption interne : 96 pour cent des changements nécessitaient un seul relecteur ou aucun. Le titre de l'article promet une réduction des reverts par deux, même si le texte disponible ne détaille pas ce dernier point.</p>
+<p>Pour un développeur, l'intérêt du retour d'expérience dépasse Anthropic. Le principe — router une revue de code par politique plutôt que par répartition uniforme, puis vérifier chaque jour en production — est transposable à toute équipe dont le flux de pull requests sature les relecteurs humains. Il suppose toutefois de pouvoir mesurer les reverts et les incidents liés à chaque commit, ce qui n'est pas le cas partout.</p>
+<p>L'article ne précise pas si Claude Approvals sera exposé comme produit pour des clients externes, ni sur quels critères le moteur classe les pull requests à faible ou à haut risque.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>
