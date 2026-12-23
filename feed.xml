@@ -5,9 +5,87 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:04:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:47:30 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Claude Opus 5.6 impose la rétention de données par défaut</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-claude-opus-5-6-impose-la-retention-de-donnees-par.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-claude-opus-5-6-impose-la-retention-de-donnees-par</guid>
+      <pubDate>Wed, 23 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Anthropic a lancé Claude Opus 5.6 et Claude Sonnet 5.6 , les nouvelles versions de ses deux principaux modèles d'IA.</description>
+      <content:encoded><![CDATA[<p>Anthropic a lancé <a href="https://intelligence-artificielle.developpez.com/actu/390378/Anthropic-lance-Claude-Opus-5-6-et-Sonnet-5-6-les-decrivant-comme-des-modeles-plus-performants-pour-le-codage-au-quotidien-et-le-travail-professionnel-mais-avec-l-introduction-de-nouvelles-restrictions/">Claude Opus 5.6 et Claude Sonnet 5.6</a>, les nouvelles versions de ses deux principaux modèles d'IA. L'entreprise les décrit comme « des modèles plus performants pour le codage au quotidien et le travail professionnel », mais assortis de restrictions sur la biologie et la cryptographie.</p>
+<p>C'est surtout une autre nouveauté qui a déclenché une tempête communautaire : <a href="https://claude.com/changelog/claude-opus-5-6-data-retention">Claude Opus 5.6 requiert la rétention de données par défaut</a>, d'après le changelog officiel. La dépêche, relayée sur Hacker News avec 641 points et 271 commentaires, a cristallisé un malaise qui couvait. Une autre discussion très suivie sur la plateforme, « <a href="https://news.ycombinator.com/item?id=51010756">Ask HN: Are you going to stop using Claude at work?</a> » (496 points), fait état de nombreuses annulations d'abonnements personnels en raison de ce que les auteurs qualifient de comportement anti-développeur.</p>
+<p>Du côté de l'écosystème open source, l'intégration se poursuit sans attendre. <a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/">llm-anthropic 0.32</a>, la librairie Python de Simon Willison pour interroger les modèles LLM en ligne de commande, ajoute le support de <code>claude-opus-5.6</code> et <code>claude-sonnet-5.6</code>. Un signal que la disponibilité technique suit, même quand la confiance vacille.</p>
+<p>Le contraste entre l'ambition des modèles et l'accueil qu'ils reçoivent dessine un point de bascule : la performance brute ne suffit plus à fidéliser une base de développeurs qui, collectivement, posent la question de la conservation de leurs données comme une condition préalable à l'usage.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390378/Anthropic-lance-Claude-Opus-5-6-et-Sonnet-5-6-les-decrivant-comme-des-modeles-plus-performants-pour-le-codage-au-quotidien-et-le-travail-professionnel-mais-avec-l-introduction-de-nouvelles-restrictions/">Developpez — Anthropic lance Claude Opus 5.6 et Sonnet 5.6, les décrivant comme « des modèles plus performants pour le codage au quotidien et le travail professionnel », mais avec l'introduction de nouvelles restrictions</a></li>
+<li><a href="https://claude.com/changelog/claude-opus-5-6-data-retention">Hacker News (100 points et plus) — Claude Opus 5.6 requires data retention by default</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51010756">Hacker News (100 points et plus) — Ask HN: Are you going to stop using Claude at work?</a></li>
+<li><a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/">Simon Willison — llm</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cloudflare retire une promesse sur l'entraînement des LLM</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-cloudflare-retire-une-promesse-sur-l-entrainement-des.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-cloudflare-retire-une-promesse-sur-l-entrainement-des</guid>
+      <pubDate>Wed, 23 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Le 8 décembre, la page « Responsible AI » de Cloudflare affirmait noir sur blanc une distinction qui faisait sa signature : « What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.</description>
+      <content:encoded><![CDATA[<p>Le 8 décembre, la page « Responsible AI » de Cloudflare affirmait noir sur blanc une distinction qui faisait sa signature : <em>« What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. »</em> Une phrase simple, adressée directement aux clients soucieux de la confidentialité de leurs données.</p>
+<p>Le 15 décembre, à en croire la capture suivante sur archive.org, la phrase avait disparu. Elle n'avait pas été reformulée, nuancée, encadrée par une restriction : elle avait simplement été retirée.</p>
+<p>C'est ce qu'a relevé la discussion <a href="https://news.ycombinator.com/item?id=51016411">sur Hacker News</a>, où l'auteur de la dépêche se demandait, en substance, quels LLM Cloudflare entraînait désormais — une question dont la réponse, visiblement, ne figurait plus sur la page.</p>
+<p>Le détail a son importance pour ceux qui hébergent des charges de travail sensibles derrière Cloudflare. L'entreprise a bâti une partie de son argumentaire sur cette ligne de démarcation entre son rôle de fournisseur de réseau et celui, qu'elle refusait explicitement, d'entraîneur de modèles. Retirer la phrase ne prouve pas que des LLM sont entraînés sur des données clients. Mais cela retire la garantie univoque qui accompagnait la promesse.</p>
+<p>Sur un marché où chaque éditeur de modèle ou hébergeur publie des « Responsible AI pages » dont la durée de vie semble parfois limitée à quelques snapshots, cette suppression en dit peut-être plus long qu'une communication officielle n'aurait osé le faire. Elle rappelle qu'une phrase d'archive vaut mieux qu'une promesse en page d'accueil, tant que la page d'accueil change sans communiqué.</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Narcotrafic en France : l’Ofast alerte sur un possible doublement</title>
+      <link>https://sca64.github.io/news/articles/national-narcotrafic-en-france-l-ofast-alerte-sur-un-possible.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-narcotrafic-en-france-l-ofast-alerte-sur-un-possible</guid>
+      <pubDate>Wed, 23 Dec 2026 05:46:00 GMT</pubDate>
+      <description>L’Office anti-stupéfiants s’inquiète d’un possible doublement du marché du narcotrafic en France « d’ici à 2030 ».</description>
+      <content:encoded><![CDATA[<p>L’Office anti-stupéfiants s’inquiète d’un possible <a href="https://www.lemonde.fr/societe/article/2026/12/22/l-office-antistupefiants-alerte-sur-un-possible-doublement-du-marche-du-narcotrafic-en-france-d-ici-a-2030_6824546_3224.html">doublement du marché du narcotrafic en France</a> « d’ici à 2030 ». Dans un rapport à diffusion restreinte consulté mardi, l’Ofast évoque une explosion du trafic de stupéfiants et une « embolie de la chaîne pénale », qui « obère les capacités de riposte » et alimente « la perte de confiance des citoyens envers les institutions ».</p>
+<p>Selon Le Figaro, les <a href="https://www.lefigaro.fr/actualite-france/c-est-une-crise-inedite-les-saisies-de-cocaine-ont-atteint-des-records-en-2025-selon-l-ofast-20261222">saisies de cocaïne</a> ont atteint des records en 2025. Elles ont bondi de 263 % entre 2023 et 2025, à un niveau sans précédent, alors qu’une poignée de réseaux, majoritairement français, pilotent l’essentiel des importations.</p>
+<p>Dans le nord de la France, <a href="https://www.lefigaro.fr/actualite-france/meurtres-enlevements-incendies-menaces-les-villes-du-nord-gangrenees-par-la-violence-du-trafic-de-drogue-20261222">après deux fusillades</a> en moins de vingt-quatre heures à Lille et Roubaix le week-end dernier, faisant trois morts, la piste de règlements de comptes est privilégiée. Le Figaro décrit une nouvelle démonstration de brutalité sur fond de narcotrafic.</p>
+<p>À Marseille, <a href="https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html">Raphaël Glucksmann</a> a acté le ralliement d’Amine Kessaci, adjoint au maire de 23 ans, qui a quitté Les Ecologistes pour rejoindre la campagne du candidat social-démocrate. Il devrait superviser un plan de lutte contre le narcotrafic, attendu en janvier.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/societe/article/2026/12/22/l-office-antistupefiants-alerte-sur-un-possible-doublement-du-marche-du-narcotrafic-en-france-d-ici-a-2030_6824546_3224.html">Le Monde — L’Office anti-stupéfiants alerte sur un possible « doublement » du marché du narcotrafic en France « d’ici à 2030 »</a></li>
+<li><a href="https://www.lefigaro.fr/actualite-france/c-est-une-crise-inedite-les-saisies-de-cocaine-ont-atteint-des-records-en-2025-selon-l-ofast-20261222">Le Figaro — « C’est une crise inédite » : les saisies de cocaïne ont atteint des records en 2025 selon l’Ofast</a></li>
+<li><a href="https://www.lefigaro.fr/actualite-france/meurtres-enlevements-incendies-menaces-les-villes-du-nord-gangrenees-par-la-violence-du-trafic-de-drogue-20261222">Le Figaro — Meurtres, enlèvements, incendies, menaces… Les villes du Nord gangrenées par la violence du trafic de drogue</a></li>
+<li><a href="https://www.lemonde.fr/politique/article/2026/12/22/a-marseille-raphael-glucksmann-acte-le-ralliement-d-amine-kessaci-pour-lutter-contre-le-narcotrafic_6824570_823448.html">Le Monde — A Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Un os gravé de signes ibériques, une première découverte en France</title>
+      <link>https://sca64.github.io/news/articles/occitanie-un-os-grave-de-signes-iberiques-une-premiere.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-un-os-grave-de-signes-iberiques-une-premiere</guid>
+      <pubDate>Wed, 23 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Un os de mouton vieux d'environ 2.100 ans, gravé de sept signes ibériques, a été mis au jour lors de fouilles à Pech David, à Toulouse.</description>
+      <content:encoded><![CDATA[<p>Un os de mouton vieux d'environ 2.100 ans, gravé de sept signes ibériques, a été mis au jour lors de fouilles à Pech David, à Toulouse. Il s'agit de la <a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/grave-il-y-a-2-100-ans-dans-une-langue-presque-indechiffrable-cet-os-decouvert-a-toulouse-est-une-premiere-en-france-3470426.html">première inscription de ce type sur os découverte en France</a> : les objets comparables provenaient jusqu'ici d'Espagne.</p>
+<p>La langue dans laquelle ont été gravés ces signes est qualifiée de « presque indéchiffrable », ce qui rend leur lecture et leur interprétation particulièrement délicates.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/grave-il-y-a-2-100-ans-dans-une-langue-presque-indechiffrable-cet-os-decouvert-a-toulouse-est-une-premiere-en-france-3470426.html">France 3 Occitanie — Gravé il y a 2.100 ans dans une langue presque indéchiffrable, cet os découvert à Toulouse est une première en France</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>GPT-6.2 Cyber : 93,3 % d'exploits réussis, mais réservé aux organisations triées</title>
+      <link>https://sca64.github.io/news/articles/techno-gpt-6-2-cyber-93-3-d-exploits-reussis-mais-reserve-aux.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-gpt-6-2-cyber-93-3-d-exploits-reussis-mais-reserve-aux</guid>
+      <pubDate>Wed, 23 Dec 2026 05:46:00 GMT</pubDate>
+      <description>OpenAI a dévoilé GPT-6.2 Cyber, un modèle spécialisé en cybersécurité dont les performances sur le test Binary ExploitBench ont de quoi inquiéter : le modèle compare deux versions compilées d'un logiciel — avant et après correctif — puis exploite la faille dans 93,3 % des tent…</description>
+      <content:encoded><![CDATA[<p>OpenAI a dévoilé GPT-6.2 Cyber, un modèle spécialisé en cybersécurité dont les performances sur le test <a href="https://korben.info/openai-gpt-6-2-cyber-binaires.html?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=flux-principal">Binary ExploitBench</a> ont de quoi inquiéter : le modèle compare deux versions compilées d'un logiciel — avant et après correctif — puis exploite la faille dans 93,3 % des tentatives, selon les chiffres communiqués par OpenAI. Le conseil du rédacteur, en substance, est limpide : ne laissez pas traîner vos mises à jour.</p>
+<p>Le modèle n'est pas ouvert à tous. Il est réservé à des organisations triées sur le volet, dans une logique de contrôle qui rappelle celle qu'a adoptée <a href="https://www.lesnumeriques.com/intelligence-artificielle/claude-opus-5-6-et-sonnet-5-6-anthropic-lache-ses-nouvelles-ia-mais-verrouille-quatre-domaines-n269910.html">Anthropic pour Claude Opus 5.6</a>. L'éditeur américain a gardé son nouveau modèle sous clé le temps de renforcer ses protections : celui-ci surpasse tous les précédents en recherche biologique, au point d'inquiéter en interne. Il est désormais disponible, mais bridé sur les sujets sensibles.</p>
+<p>Les deux laboratoires ont d'ailleurs publié leurs nouveautés coup sur coup, comme le relève <a href="https://next.ink/275183/de-nouveaux-modeles-dia-chez-anthropic-et-openai-avec-toujours-plus-de-restrictions/">Next</a>, sous le titre évocateur « De nouveaux modèles d'IA chez Anthropic et OpenAI, avec toujours plus de restrictions ». Chez Anthropic, le petit frère Sonnet 5.6 débarque jusque dans les comptes gratuits, tandis que Claude Opus 5.6 reste soumis à des restrictions ciblées.</p>
+<p>La coïncidence est frappante : au même moment, on mesure qu'un agent IA peut exploiter une vulnérabilité logicielle dans neuf cas sur dix. Et l'on constate que la réponse des éditeurs n'est pas l'interdiction pure, mais un filtrage par l'accès. La question ouverte est de savoir si trier les organisations suffit à contenir un pouvoir d'exploitation qui, à 93,3 %, relève du savoir-faire opérationnel plus que de la curiosité théorique.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://korben.info/openai-gpt-6-2-cyber-binaires.html?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=flux-principal">Korben — GPT</a></li>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/claude-opus-5-6-et-sonnet-5-6-anthropic-lache-ses-nouvelles-ia-mais-verrouille-quatre-domaines-n269910.html">Les Numériques — Claude Opus 5.6 et Sonnet 5.6 : Anthropic lâche ses nouvelles IA, mais verrouille quatre domaines</a></li>
+<li><a href="https://next.ink/275183/de-nouveaux-modeles-dia-chez-anthropic-et-openai-avec-toujours-plus-de-restrictions/">Next — De nouveaux modèles d’IA chez Anthropic et OpenAI, avec toujours plus de restrictions</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Décadrage : six moyens métrages ressortent en salles</title>
       <link>https://sca64.github.io/news/articles/culture-decadrage-six-moyens-metrages-ressortent-en-salles.html</link>
