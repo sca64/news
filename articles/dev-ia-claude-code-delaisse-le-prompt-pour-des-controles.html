@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code délaisse le prompt pour des contrôles automatisés — News</title>
+<meta name="description" content="Anthropic a refondé ses recommandations d'usage pour Claude Code.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>Claude Code délaisse le prompt pour des contrôles automatisés</h1>
+<time datetime="2026-12-23T20:01:00.000Z">23 décembre 2026</time>
+<p>Anthropic a refondé ses recommandations d'usage pour Claude Code. Le message central, exposé par InfoQ, est sans ambiguïté : la rédaction soignée de prompts passe au second plan, remplacée par une chaîne automatisée de configuration, de classification des permissions et de vérification des résultats.</p>
+<p>Le changement le plus visible pour les développeurs est la généralisation du mode automatique, désormais activé par défaut. Ce mode repose sur un classifieur interposé avant l'exécution des commandes, chargé de détecter et de bloquer celles qui présentent un risque. <a href="https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">Dans une étude publiée par Anthropic</a>, ce mécanisme a intercepté 89 % des commandes dangereuses volontairement injectées par les testeurs — un chiffre solide, mais qui laisse tout de même une commande sur dix franchir le barrage.</p>
+<p>La philosophie sous-jacente est un déplacement de la charge cognitive. Plutôt que de demander à chaque utilisateur de formuler des garde-fous explicites dans chaque prompt — <em>ne touche pas à ce répertoire</em>, <em>ne supprime pas ces fichiers</em>, <em>confirme avant tout déploiement</em> — l'outil intègre une couche de sécurité indépendante du langage naturel. Le développeur configure un périmètre ; le classifieur applique le tri.</p>
+<p>C'est un tournant pratique : les équipes qui ont bâti leur workflow sur des instructions détaillées et des vérifications manuelles de chaque sortie doivent repenser leur interaction avec l'agent. Le rôle du prompt se réduit à l'intention fonctionnelle, tandis que le <em>cadre opérationnel</em> — ce que l'agent a le droit de faire, dans quelles limites, et avec quelle validation — relève désormais de la configuration du harnais.</p>
+<p>On notera qu'Anthropic reconnaît l'imperfection du système : le classifieur n'est pas une garantie absolue, et la dépêche s'interrompt justement sur cette réserve. Rien n'indique pour l'instant si le mode automatique pourra être désactivé par les équipes ayant des exigences de conformité spécifiques.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>
