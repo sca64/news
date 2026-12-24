@@ -5,9 +5,112 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:48:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 20:02:10 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Clint Eastwood est mort à 96 ans, les chaînes lui rendent hommage</title>
+      <link>https://sca64.github.io/news/articles/culture-clint-eastwood-est-mort-a-96-ans-les-chaines-lui.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-clint-eastwood-est-mort-a-96-ans-les-chaines-lui</guid>
+      <pubDate>Thu, 24 Dec 2026 20:01:00 GMT</pubDate>
+      <description>La légende américaine nous a quittés mardi 22 décembre , à l'âge de 96 ans.</description>
+      <content:encoded><![CDATA[<p>La légende américaine nous a quittés <a href="https://www.telerama.fr/television/mort-de-clint-eastwood-les-chaines-bousculent-leurs-programmes-pour-lui-rendre-hommage-4824-7034485.php">mardi 22 décembre</a>, à l'âge de 96 ans. Le départ de Clint Eastwood ferme une page que peu de cinéastes auront aussi longuement et intensément écrite, devant comme derrière la caméra.</p>
+<p>Les chaînes françaises n'ont pas attendu pour réagir. Arte, TF1, France Télévisions ou encore Canal+ bousculent leurs programmes pour proposer de (re)voir ses plus belles œuvres, selon <a href="https://www.telerama.fr/television/mort-de-clint-eastwood-les-chaines-bousculent-leurs-programmes-pour-lui-rendre-hommage-4824-7034485.php">Télérama</a>. De quoi laisser à chacun le temps de revisiter une filmographie qui traverse les décennies, du cow-boy solitaire au vieux flic désabusé, du boxeur blessé au vieux cow-boy crépusculaire — sans qu'on ait besoin d'inventer un seul détail : les images sont là, elles parlent d'elles-mêmes.</p>
+<p>Il y a quelque chose de juste dans le fait que la fin de l'année, temps des bilans et des retours en arrière, soit aussi le moment où les grilles de programmes se transforment en rétrospectives. On ne saura pas, dans ces colonnes, ce que les chaînes ont retiré de leurs cases pour faire place à <em>Impitoyable</em> ou à <em>Million Dollar Baby</em> — Télérama ne le détaille pas. On sait seulement que le geste est collectif, multiple, et qu'il porte la même évidence que lorsqu'une génération entière s'arrête : on reprogramme, on rallume la lumière sur les films, et on regarde une dernière fois le visage de celui qui les a faits.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/television/mort-de-clint-eastwood-les-chaines-bousculent-leurs-programmes-pour-lui-rendre-hommage-4824-7034485.php">Télérama — Mort de Clint Eastwood : les chaînes bousculent leurs programmes pour lui rendre hommage</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chez Databricks, un agent pilote une usine de code par agents</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-chez-databricks-un-agent-pilote-une-usine-de-code-par.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-chez-databricks-un-agent-pilote-une-usine-de-code-par</guid>
+      <pubDate>Thu, 24 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Les ingénieurs de Databricks ont présenté à QCon AI New York une architecture qu'ils qualifient d'usine logicielle : un agent principal coordonne plusieurs agents de codage spécialisés par rôle, tous connectés à un tableau de tickets partagé, comme le rapporte InfoQ .</description>
+      <content:encoded><![CDATA[<p>Les ingénieurs de Databricks ont présenté à QCon AI New York une architecture qu'ils qualifient d'usine logicielle : un agent principal coordonne plusieurs agents de codage spécialisés par rôle, tous connectés à un tableau de tickets partagé, <a href="https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">comme le rapporte InfoQ</a>.</p>
+<p>Le principe est celui d'une équipe humaine transposée en automatisation : chaque agent reçoit un rôle défini — par exemple développement, revue ou tests — et le chef d'orchestre répartit le travail en fonction des tickets ouverts. L'originalité du dispositif, exposée par Mark Silvester dans son compte rendu, réside dans l'ajout d'une couche d'acheminement intelligent : le routage du code vers l'agent le plus adapté permet d'économiser environ 30 % en moyenne sur les coûts d'exécution.</p>
+<p>Les ingénieurs n'ont pas masqué les limites. Le principal goulot d'étranglement qu'ils identifient n'est pas la puissance des modèles ni la qualité des prompts, mais la préparation du codebase lui-même : un dépôt mal documenté, trop couplé ou sans tests clairs rend l'orchestration multi-agents contre-productive. En d'autres termes, l'usine logicielle n'excuse pas la dette technique — elle l'amplifie.</p>
+<p>Ce retour d'expérience s'inscrit dans une tendance plus large que l'<a href="https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ Software Architecture and Design Trends Report 2026</a> place au cœur de la catégorie Innovators : les « AI software factories », les passerelles IA (<em>AI gateways</em>) et l'évaluation continue des modèles deviennent des sujets d'adoption précoce, loin encore d'être stabilisés.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude Opus bloquera la recherche sur le pré-entraînement des LLM</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-claude-opus-bloquera-la-recherche-sur-le-pre.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-claude-opus-bloquera-la-recherche-sur-le-pre</guid>
+      <pubDate>Thu, 24 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Anthropic a annoncé que son prochain modèle, Claude Opus, refusera de contribuer aux travaux liés au pré-entraînement des grands modèles de langage, une première étape dans la construction d'un LLM.</description>
+      <content:encoded><![CDATA[<p>Anthropic a annoncé que son prochain modèle, Claude Opus, refusera de contribuer aux travaux liés au pré-entraînement des grands modèles de langage, une première étape dans la construction d'un LLM. La restriction couvre plusieurs volets : les données, les tokeniseurs, les architectures et la mise à l'échelle. C'est <a href="https://intelligence-artificielle.developpez.com/actu/390492/Anthropic-critique-apres-avoir-annonce-que-son-prochain-modele-Claude-Opus-bloquera-les-travaux-lies-au-pre-entrainement-des-LLM-y-compris-donnees-tokeniseurs-architectures-et-mise-a-l-echelle/">Sam McCandlish, cofondateur de l'entreprise</a>, qui a présenté cette limitation.</p>
+<p>L'annonce a suscité des critiques. Le pré-entraînement est la phase qui donne à un modèle ses compétences linguistiques et générales de raisonnement ; en exclure un outil aussi répandu que Claude dans les workflows des chercheurs en apprentissage automatique revient, selon certains, à verrouiller une brique du développement des futurs modèles.</p>
+<p>Anthropic n'est pas la seule à restreindre l'usage de ses modèles dans le contexte du développement d'autres IA. OpenAI <a href="https://www.reddit.com/r/codex/s/Tgrc4tzo4a">a interdit la composition musicale via Codex</a>, suscitant un débat similaire sur les limites légitimes des refus imposés aux outils de programmation assistée. La frontière entre « ce que l'IA refuse de faire » et « ce qu'elle devrait refuser de faire » reste à définir, et les développeurs qui intègrent ces modèles dans leurs chaînes d'outils doivent désormais composer avec des politiques de restriction qui peuvent évoluer sans préavis.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390492/Anthropic-critique-apres-avoir-annonce-que-son-prochain-modele-Claude-Opus-bloquera-les-travaux-lies-au-pre-entrainement-des-LLM-y-compris-donnees-tokeniseurs-architectures-et-mise-a-l-echelle/">Developpez — Anthropic critiqué après avoir annoncé que son prochain modèle Claude Opus bloquera les travaux liés au pré-entraînement des LLM, y compris données, tokeniseurs, architectures et mise à l'échelle</a></li>
+<li><a href="https://www.reddit.com/r/codex/s/Tgrc4tzo4a">Hacker News (100 points et plus) — OpenAI has banned composing music in Codex</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Série Harry Potter : des polémiques avant même sa sortie</title>
+      <link>https://sca64.github.io/news/articles/series-serie-harry-potter-des-polemiques-avant-meme-sa-sortie.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-serie-harry-potter-des-polemiques-avant-meme-sa-sortie</guid>
+      <pubDate>Thu, 24 Dec 2026 20:01:00 GMT</pubDate>
+      <description>La future série Harry Potter produite par HBO n'a pas encore été diffusée qu'elle cristallise déjà les tensions autour d'elle.</description>
+      <content:encoded><![CDATA[<p>La future série <em>Harry Potter</em> produite par HBO n'a pas encore été diffusée qu'elle cristallise déjà les tensions autour d'elle. Comme le relate <a href="https://www.lemonde.fr/pixels/article/2026/12/24/serie-harry-potter-avant-meme-sa-sortie-des-polemiques-en-pagaille_6825033_4408996.html">Le Monde</a>, le programme est la cible d'un boycott lancé par une partie des fans de la saga, au motif des positions publiques de J. K. Rowling à l'égard des femmes trans.</p>
+<p>À cette fracture idéologique s'ajoute une polémique plus directement liée à la production elle-même : le choix d'un acteur noir pour interpréter Severus Rogue provoque l'ire d'une partie des internautes. Le personnage de Rogue, professeur de Potions puis de Défense contre les Forces du Mal, est un pilier de la saga littéraire et cinématographique, et son interprétation à l'écran suscite ici un débat sur la fidélité attendue d'une adaptation face aux choix de casting.</p>
+<p>Ces deux fronts de contestation — l'un portant sur l'autrice originelle, l'autre sur la distribution — montrent à quel point la franchise reste un objet culturel surinvesti, où chaque décision créative est passée au crible d'une communauté de fans longtemps habituée à un visage et à une voix pour chaque rôle. HBO, de son côté, fait face à un lancement qu'elle devra accompagner avec d'autant plus de doigté que la série n'a pas encore eu l'occasion de se confronter aux spectateurs dans le cadre d'un premier épisode.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/pixels/article/2026/12/24/serie-harry-potter-avant-meme-sa-sortie-des-polemiques-en-pagaille_6825033_4408996.html">Le Monde Séries — Série « Harry Potter » : avant même sa sortie, des polémiques en pagaille</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Le tribunal donne raison à un mari qui a préparé son procès avec ChatGPT</title>
+      <link>https://sca64.github.io/news/articles/techno-le-tribunal-donne-raison-a-un-mari-qui-a-prepare-son.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-le-tribunal-donne-raison-a-un-mari-qui-a-prepare-son</guid>
+      <pubDate>Thu, 24 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Une assurance refusait de rembourser l'opération de sa femme, et un avocat coûtait trop cher.</description>
+      <content:encoded><![CDATA[<p>Une assurance refusait de rembourser l'opération de sa femme, et un avocat coûtait trop cher. Alors ce mari a ouvert ChatGPT.</p>
+<p><a href="https://www.lesnumeriques.com/intelligence-artificielle/il-trouve-l-avocat-trop-cher-et-prepare-le-proces-de-sa-femme-avec-chatgpt-le-tribunal-condamne-l-assurance-a-rembourser-toute-l-operation-n270006.html">Face à une grande compagnie d'assurance qui bloquait le remboursement</a>, il a monté son dossier juridique avec l'aide de l'IA, puis l'a défendu seul devant le tribunal. Résultat : le juge a condamné l'assurance à rembourser la totalité de la somme réclamée.</p>
+<p>C'est une histoire qui dit quelque chose du moment que traversent les assistantes juridiques. On parle beaucoup des modèles capables de rédiger des contrats ou d'analyser de la jurisprudence, mais peu de situations aussi concrètes qu'un particulier qui, faute de budget, s'assoit face à une compagnie d'assurance en s'appuyant sur ce que lui a fourni un chatbot. Le dossier a tenu. Le tribunal a tranché en sa faveur, intégralement.</p>
+<p>Ce qui frappe dans cette affaire, ce n'est pas tant la prouesse technique que l'asymétrie qu'elle révèle. Une assurance dispose d'un service juridique entier ; ce particulier disposait d'un abonnement à ChatGPT et de son obstination. Et l'écart de résultats, ce jour-là, a penché du côté du plus démuni.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/il-trouve-l-avocat-trop-cher-et-prepare-le-proces-de-sa-femme-avec-chatgpt-le-tribunal-condamne-l-assurance-a-rembourser-toute-l-operation-n270006.html">Les Numériques — Il trouve l'avocat trop cher et prépare le procès de sa femme avec ChatGPT : le tribunal condamne l'assurance à rembourser toute l'opération</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Deux piratages au ministère de l'intérieur, la DGSI saisie</title>
+      <link>https://sca64.github.io/news/articles/national-deux-piratages-au-ministere-de-l-interieur-la-dgsi.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-deux-piratages-au-ministere-de-l-interieur-la-dgsi</guid>
+      <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Le ministère de l'intérieur a été la cible de deux cyberattaques distinctes, dont l'une a été menée « dans le but de servir les intérêts d'une puissance étrangère », selon Le Monde .</description>
+      <content:encoded><![CDATA[<p>Le ministère de l'intérieur a été la cible de deux cyberattaques distinctes, dont l'une a été menée « dans le but de servir les intérêts d'une puissance étrangère », selon <a href="https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html">Le Monde</a>. Les connexions malveillantes visaient le système d'information qui gère les téléphones mobiles professionnels des agents administratifs du ministère.</p>
+<p>La direction générale de la sécurité intérieure (DGSI) a été saisie par la section cyber du parquet de Paris pour mener l'enquête sur ces intrusions. L'affaire met en lumière la vulnérabilité des infrastructures numériques de l'État, notamment celles qui équipent ses agents de terrain et de bureau.</p>
+<p>Le fait que l'un des deux piratages soit explicitement rattaché à des intérêts étrangers en fait un dossier sensible, qui relève à la fois de la cybercriminalité et de l'espionnage. La saisine conjointe du parquet et de la DGSI traduit la gravité que les autorités attribuent à l'affaire.</p>
+<p>Le second piratage n'est pas, dans la dépêche du Monde, attribué à un acteur identifié. On ignore à ce stade s'il procède d'une logique distincte ou s'il s'inscrit dans la même opération. L'enquête devra établir les liens, ou l'absence de liens, entre les deux incidents.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html">Le Monde — Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Vague à Anglet : quinze blessés sur le front de mer le 24 décembre</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-vague-a-anglet-quinze-blesses-sur-le-front-de-mer-le.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-vague-a-anglet-quinze-blesses-sur-le-front-de-mer-le</guid>
+      <pubDate>Thu, 24 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Jeudi 24 décembre, une vague a fauché les nombreux passants qui déambulaient sur le front de mer à la Chambre d'Amour, à Anglet.</description>
+      <content:encoded><![CDATA[<p>Jeudi 24 décembre, une vague a fauché les nombreux passants qui déambulaient sur le front de mer à la Chambre d'Amour, à Anglet. <a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/anglet/anglet-15-personnes-blessees-par-une-vague-sur-le-front-de-mer-1620130?at_medium=lien_RSS&amp;amp;at_locale=41">Quinze personnes, dont un bébé, ont été légèrement blessées</a>.</p>
+<p>Le incident n'était pas une surprise. La côte basque avait été placée en vigilance jaune vagues-submersion dès le matin, les services de prévision annonçant des vagues de 4 mètres pour le réveillon. À Biarritz, la municipalité avait annoncé plusieurs interdictions, dont <a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/biarritz/des-vagues-de-4-metres-attendues-pour-le-reveillon-de-noel-le-pays-basque-en-vigilance-jaune-vagues-submersion-6589240?at_medium=lien_RSS&amp;amp;at_locale=41">l'accès aux plages</a>, de 14 heures à 20 heures au moins. Les Pyrénées-Atlantiques restaient sous cette alerte tout l'après-midi du réveillon.</p>
+<p>Le front de mer de la Chambre d'Amour, avec ses balustrades et ses terrasses en bord d'océan, attire traditionnellement de nombreuses familles pour la promenade d'avant-réveillon. La vague a surpris cette affluence un soir de Noël.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/anglet/anglet-15-personnes-blessees-par-une-vague-sur-le-front-de-mer-1620130?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — Anglet : 15 personnes blessées par une vague sur le front de mer</a></li>
+<li><a href="https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/biarritz/des-vagues-de-4-metres-attendues-pour-le-reveillon-de-noel-le-pays-basque-en-vigilance-jaune-vagues-submersion-6589240?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — Des vagues de 4 mètres attendues pour le réveillon de Noël : le Pays Basque en vigilance jaune vagues</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Claude Code écrit désormais la quasi-totalité du code chez Anthropic</title>
       <link>https://sca64.github.io/news/articles/dev-ia-claude-code-ecrit-desormais-la-quasi-totalite-du-code.html</link>
