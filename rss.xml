@@ -5,9 +5,73 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 24 Dec 2026 20:02:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:47:27 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Mistral AI crée une équipe de recherche dédiée à la découverte scientifique</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-mistral-ai-cree-une-equipe-de-recherche-dediee-a-la.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-mistral-ai-cree-une-equipe-de-recherche-dediee-a-la</guid>
+      <pubDate>Fri, 25 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Mistral AI lance Mistral Discovery , une équipe de recherche dont la mission est d'utiliser l'intelligence artificielle pour faire progresser la découverte scientifique.</description>
+      <content:encoded><![CDATA[<p>Mistral AI <a href="https://intelligence-artificielle.developpez.com/actu/390507/Mistral-AI-lance-Mistral-Discovery-une-equipe-de-recherche-dont-l-objectif-est-d-utiliser-l-IA-pour-faire-progresser-la-recherche-scientifique-notamment-des-simulations-en-physique-quantique/">lance Mistral Discovery</a>, une équipe de recherche dont la mission est d'utiliser l'intelligence artificielle pour faire progresser la découverte scientifique.</p>
+<p>L'initiative ne se limite pas à un seul domaine. Mistral AI réunira des scientifiques spécialisés dans divers champs disciplinaires, des chercheurs en IA et des ingénieurs afin de travailler sur des problèmes fondamentaux en physique, chimie, science des matériaux, mathématiques et biologie. Les simulations en physique quantique sont citées comme l'un des axes de travail.</p>
+<p>*</p>
+<p>Le projet s'inscrit dans une tendance visible de l'année : les laboratoires d'IA ne se contentent plus d'entraîner des modèles généralistes ou spécialisés dans le code, et cherchent à appliquer ces capacités aux sciences dures. On retrouve cette logique dans d'autres annonces du jour — OpenAI avec son programme restreint Voyager et le modèle GPT-Ada, destiné à des entreprises et organismes de recherche sélectionnés, ou encore le modèle GPT-6.2 Cyber, pensé pour la détection de vulnérabilités.</p>
+<p>Mistral Discovery se distingue par sa structure : il ne s'agit pas d'un modèle unique à déployer, mais d'une équipe hybride où la méthode scientifique et la recherche en apprentissage automatique coexistent dans un même collectif. Le format rappelle les collaborations entre centres de calcul et laboratoires académiques, avec cette différence que l'entreprise qui le porte est un éditeur de modèles.</p>
+<p>Ce que les dépêches ne précisent pas : les premiers résultats attendus, les partenariats éventuels avec des universités, ni la taille de l'équipe.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390507/Mistral-AI-lance-Mistral-Discovery-une-equipe-de-recherche-dont-l-objectif-est-d-utiliser-l-IA-pour-faire-progresser-la-recherche-scientifique-notamment-des-simulations-en-physique-quantique/">Developpez — Mistral AI lance Mistral Discovery, une équipe de recherche dont l'objectif est d'utiliser l'IA pour faire progresser la recherche scientifique, notamment des simulations en physique quantique</a></li>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390483/OpenAI-presente-GPT-Ada-un-nouveau-modele-puissant-du-programme-restreint-Voyager-offrant-un-acces-anticipe-a-des-modeles-de-pointe-a-des-entreprises-et-organismes-de-recherche-selectionnes/">Developpez — OpenAI présente GPT-Ada, un nouveau modèle puissant du programme restreint Voyager, offrant un accès anticipé à des modèles de pointe à des entreprises et organismes de recherche sélectionnés</a></li>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390479/OpenAI-lance-GPT-6-2-Cyber-un-modele-d-IA-specialise-et-restreint-concu-pour-detecter-et-corriger-des-vulnerabilites-destine-aux-chercheurs-en-cybersecurite-pour-des-tests-offensifs-autorises/">Developpez — OpenAI lance GPT 6.2 Cyber, un modèle d'IA spécialisé et restreint conçu pour détecter et corriger des vulnérabilités, destiné aux chercheurs en cybersécurité, pour des tests offensifs autorisés</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Aux Pays-Bas, la justice interdit les lunettes connectées de Meta</title>
+      <link>https://sca64.github.io/news/articles/techno-aux-pays-bas-la-justice-interdit-les-lunettes.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-aux-pays-bas-la-justice-interdit-les-lunettes</guid>
+      <pubDate>Fri, 25 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Cadeau de Noël empoisonné pour Meta : la justice néerlandaise a interdit à l'entreprise de vendre ses lunettes connectées aux Pays-Bas.</description>
+      <content:encoded><![CDATA[<p>Cadeau de Noël empoisonné pour Meta : la justice néerlandaise a interdit à l'entreprise de vendre ses lunettes connectées aux Pays-Bas. La décision, rendue en référé, est provisoire, mais elle pourrait bien donner des idées aux défenseurs de la vie privée dans le reste de l'Union européenne (<a href="https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/">Next</a>).</p>
+<p>Un tribunal d'Amsterdam a ordonné le 24 décembre à Meta de cesser de vendre ses lunettes connectées sur le territoire néerlandais (<a href="https://www.lesnumeriques.com/lunette-connectee/les-gens-ne-peuvent-plus-etre-librement-eux-memes-la-justice-interdit-la-vente-des-lunettes-meta-aux-pays-bas-n270021.html">Les Numériques</a>). Le jugement décrit des atteintes « massives et systématiques à la vie privée » (<a href="https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/">Next</a>).</p>
+<p>Le principe du litige tient à une monture d'apparence banale, dotée d'une caméra de quelques millimètres qui filme les passants sans qu'ils le sachent (<a href="https://www.lesnumeriques.com/lunette-connectee/les-gens-ne-peuvent-plus-etre-librement-eux-memes-la-justice-interdit-la-vente-des-lunettes-meta-aux-pays-bas-n270021.html">Les Numériques</a>). Le jugement révèle aussi un détail que bien des porteurs ignorent sur leur petit voyant lumineux (<a href="https://www.lesnumeriques.com/lunette-connectee/les-gens-ne-peuvent-plus-etre-librement-eux-memes-la-justice-interdit-la-vente-des-lunettes-meta-aux-pays-bas-n270021.html">Les Numériques</a>).</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/275629/pays-bas-la-justice-interdit-a-meta-de-vendre-ses-lunettes-connectees/">Next — Pays-Bas : la justice interdit à Meta de vendre ses lunettes connectées</a></li>
+<li><a href="https://www.lesnumeriques.com/lunette-connectee/les-gens-ne-peuvent-plus-etre-librement-eux-memes-la-justice-interdit-la-vente-des-lunettes-meta-aux-pays-bas-n270021.html">Les Numériques — “Les gens ne peuvent plus être librement eux-mêmes” : la justice interdit la vente des lunettes Meta aux Pays</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Le BHV Marais fermera définitivement ses portes le 27 décembre</title>
+      <link>https://sca64.github.io/news/articles/national-le-bhv-marais-fermera-definitivement-ses-portes-le-27.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-le-bhv-marais-fermera-definitivement-ses-portes-le-27</guid>
+      <pubDate>Fri, 25 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Le grand magasin parisien du BHV Marais, ainsi que son antenne de Parly 2 , vont fermer définitivement leurs portes le 27 décembre au soir.</description>
+      <content:encoded><![CDATA[<p>Le grand magasin parisien du BHV Marais, ainsi que <a href="https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html">son antenne de Parly 2</a>, vont fermer définitivement leurs portes le 27 décembre au soir. L'enseigne, qui a connu de nombreux revers ces derniers mois, avait été placée en redressement judiciaire début novembre. Elle s'apprête désormais à être placée en liquidation judiciaire, faute d'offre de reprise en mesure de remplir toutes les conditions nécessaires à sa survie, selon <a href="https://www.lefigaro.fr/societes/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-20261224">Le Figaro</a>.</p>
+<p>La fermeture concerne les deux sites en activité du BHV, le magasin historique parisien et son antenne installée dans le centre commercial de Parly 2.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html">Le Monde — Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir</a></li>
+<li><a href="https://www.lefigaro.fr/societes/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-20261224">Le Figaro — Le BHV fermera définitivement ses portes le 27 décembre au soir</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Un jardin remarquable menacé à Cordes-sur-Ciel</title>
+      <link>https://sca64.github.io/news/articles/occitanie-un-jardin-remarquable-menace-a-cordes-sur-ciel.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-un-jardin-remarquable-menace-a-cordes-sur-ciel</guid>
+      <pubDate>Fri, 25 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Le 16 décembre dernier, la mairie de Cordes-sur-Ciel a pris une décision qui fait grincer des dents dans le Tarn : la mise en vente de la Maison du Fourmiguier , avec ou sans son jardin.</description>
+      <content:encoded><![CDATA[<p>Le 16 décembre dernier, la mairie de Cordes-sur-Ciel a pris une décision qui fait grincer des dents dans le Tarn : la <a href="https://france3-regions.franceinfo.fr/occitanie/tarn/un-poumon-de-fraicheur-la-mise-en-vente-d-un-espace-vert-classe-jardin-remarquable-inquiete-et-mobilise-plus-de-900-signataires-3470663.html">mise en vente de la Maison du Fourmiguier</a>, avec ou sans son jardin. Jusque-là, ce jardin classé « Jardin remarquable » était ouvert à tous. Il ne le sera peut-être plus bientôt.</p>
+<p>L'opposition municipale a tiré la sonnette d'alarme. Les élus craignent que cet espace, véritable « poumon de fraîcheur » dans la commune, ne soit fermé au public et cédé à un acheteur privé. Une perspective qui a déclenché une mobilisation en ligne : plus de 900 personnes ont déjà signé une pétition pour s'opposer au projet.</p>
+<p>Ce qui inquiète, au fond, dépasse le seul sort d'un bâtiment. C'est la question de l'accès libre à un espace vert classé, un lieu que les habitants considèrent comme faisant partie du patrimoine commun. Vendre une telle propriété, c'est faire peser le risque — pas encore une certitude, mais une possibilité que la mairie laisse ouverte en ne conditionnant pas explicitement la vente à une réouverture publique — qu'un jardin remarquable devienne une propriété fermée à clé.</p>
+<p>Le débat reste entier, car la mairie n'a pas, dans les éléments rapportés, précisé si la vente serait conditionnée à une obligation de maintenir l'accès du public. C'est précisément ce flou qui nourrit l'inquiétude de l'opposition et l'ampleur de la mobilisation citoyenne.</p>
+<p>Le temps presse pour ceux qui veulent que ce jardin reste un lieu partagé : la mise en vente a été actée, et chaque semaine qui passe rapproche Cordes-sur-Ciel d'un choix irréversible.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/tarn/un-poumon-de-fraicheur-la-mise-en-vente-d-un-espace-vert-classe-jardin-remarquable-inquiete-et-mobilise-plus-de-900-signataires-3470663.html">France 3 Occitanie — "Un poumon de fraîcheur" : la mise en vente d'un espace vert classé "Jardin remarquable" inquiète et mobilise plus de 900 signataires</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Clint Eastwood est mort à 96 ans, les chaînes lui rendent hommage</title>
       <link>https://sca64.github.io/news/articles/culture-clint-eastwood-est-mort-a-96-ans-les-chaines-lui.html</link>
