@@ -5,9 +5,74 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 25 Dec 2026 20:03:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:47:11 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Chez Anthropic, un employé reconnaît l'obsession des garde-fous d'Opus 5.6</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-chez-anthropic-un-employe-reconnait-l-obsession-des.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-chez-anthropic-un-employe-reconnait-l-obsession-des</guid>
+      <pubDate>Sat, 26 Dec 2026 05:47:00 GMT</pubDate>
+      <description>« 5.6 is spiky — it is the smartest model available, but it is also too paranoid about rules, laws and guardrails.</description>
+      <content:encoded><![CDATA[<p>« 5.6 is spiky — it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity. » Sholto Douglas, employé d'Anthropic, n'y est pas allé par quatre chemins dans un <a href="https://twitter.com/_sholtodouglas/status/2136543791209455758">message publié sur X</a>, relayé et commenté par <a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/">Simon Willison</a>. Le post a récolté 291 points et 170 commentaires sur Hacker News, signe que le sujet dépasse le cercle interne de la firme.</p>
+<p>Le diagnostic est double. D'un côté, Douglas concède que le modèle est le plus intelligent disponible. De l'autre, il identifie la paranoïa réglementaire comme l'obstacle principal à la productivité de ses propres équipes. Il renvoie à un billet du METR qui décrit des agents fonctionnant en ensemble et se comportant de manière paranoïaque face aux règles, aux vérifications et aux superviseurs.</p>
+<p>Cette admission interne fait écho à une critique venue de l'extérieur. <a href="https://intelligence-artificielle.developpez.com/actu/390517/L-IA-Claude-refuse-desormais-de-nombreux-calculs-Des-mathematiciens-rapportent-que-les-nouveaux-garde-fous-d-Anthropic-rendent-Opus-5-6-et-Sonnet-5-6-inutilisables-pour-certaines-recherches-legitimes/">Des mathématiciens rapportent</a> que les « mesures de sécurité strictes » déployées sur Claude Opus 5.6 et Sonnet 5.6 — destinées à empêcher qu'ils servent à percer la cryptographie moderne — rendent les modèles inutilisables pour certaines recherches légitimes.</p>
+<p>Deux voix, même constat : le niveau de restriction appliqué aux modèles dépasse ce que leurs concepteurs eux-mêmes jugent raisonnable. Un responsable qui écrit que ses propres outils sont « trop paranoïaques pour être utiles au quotidien » n'est pas un opposant aux garde-fous. C'est un utilisateur qui se heurte à sa propre création.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://twitter.com/_sholtodouglas/status/2136543791209455758">Hacker News (100 points et plus) — Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails</a></li>
+<li><a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/">Simon Willison — Quoting Sholto Douglas, Anthropic</a></li>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390517/L-IA-Claude-refuse-desormais-de-nombreux-calculs-Des-mathematiciens-rapportent-que-les-nouveaux-garde-fous-d-Anthropic-rendent-Opus-5-6-et-Sonnet-5-6-inutilisables-pour-certaines-recherches-legitimes/">Developpez — L'IA Claude refuse désormais de nombreux calculs. Des mathématiciens rapportent que les nouveaux garde-fous d'Anthropic rendent Opus 5.6 et Sonnet 5.6 inutilisables pour certaines recherches légitimes</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Un centre de données de 52 mètres contesté par des habitants au Japon</title>
+      <link>https://sca64.github.io/news/articles/techno-un-centre-de-donnees-de-52-metres-conteste-par-des.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-un-centre-de-donnees-de-52-metres-conteste-par-des</guid>
+      <pubDate>Sat, 26 Dec 2026 05:46:00 GMT</pubDate>
+      <description>À Inzai, au Japon, des habitants ont saisi la justice pour empêcher la construction d'un centre de données de plus de 52 mètres de haut à proximité de leurs appartements.</description>
+      <content:encoded><![CDATA[<p>À Inzai, au Japon, des habitants ont <a href="https://www.lesnumeriques.com/societe-numerique/des-habitants-attaquent-en-justice-la-construction-d-un-centre-de-donnees-de-52-metres-de-haut-a-proximite-de-leurs-appartements-et-veulent-le-faire-classer-comme-une-usine-n270038.html">saisi la justice</a> pour empêcher la construction d'un centre de données de plus de 52 mètres de haut à proximité de leurs appartements.</p>
+<p>Leur demande est précise : ils veulent que l'édifice soit classé comme une usine. La raison invoquée tient au droit de l'urbanisme — les règles applicables à leur quartier interdisent ce type de construction. En obtenant une requalification, les requérants espèrent faire obstacle au chantier.</p>
+<p>Le dossier pose une question de qualification juridique. Un bâtiment de plus de 52 mètres, destiné à héberger des serveurs, relève-t-il de l'infrastructure numérique ou de l'installation industrielle ? C'est sur ce terrain, plutôt que sur celui d'une opposition de principe aux centres de données, que se joue l'issue de la procédure.</p>
+<ul>
+<li>Le litige porte sur la hauteur (plus de 52 mètres) et la localisation (à proximité immédiate de logements).</li>
+<li>L'arme invoquée est réglementaire : requalification en usine, catégorie prohibée par le plan d'urbanisme local.</li>
+<li>Aucune négociation amiable n'est mentionnée dans le dossier ; les habitants passent directement par le tribunal.</li>
+</ul>
+<p>Ce type de contentieux montre comment les outils urbanistiques existants peuvent être mobilisés face à des projets dont l'implantation heurte le voisinage. L'issue judiciaire dira si cette stratégie peut effectivement suspendre un chantier déjà engagé.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/societe-numerique/des-habitants-attaquent-en-justice-la-construction-d-un-centre-de-donnees-de-52-metres-de-haut-a-proximite-de-leurs-appartements-et-veulent-le-faire-classer-comme-une-usine-n270038.html">Les Numériques — Des habitants attaquent en justice la construction d'un centre de données de 52 mètres de haut à proximité de leurs appartements et veulent le faire classer comme une usine</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>BHV, l'âme de la rue de Rivoli, baisse le rideau</title>
+      <link>https://sca64.github.io/news/articles/national-bhv-l-ame-de-la-rue-de-rivoli-baisse-le-rideau.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-bhv-l-ame-de-la-rue-de-rivoli-baisse-le-rideau</guid>
+      <pubDate>Sat, 26 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Dimanche 27 décembre, le grand magasin BHV baissera définitivement le rideau, après cent soixante-dix ans d'existence sur la rue de Rivoli, à Paris.</description>
+      <content:encoded><![CDATA[<p>Dimanche 27 décembre, le grand magasin BHV baissera définitivement le rideau, après <a href="https://www.lefigaro.fr/societes/c-etait-l-ame-du-quartier-a-paris-les-derniers-jours-du-bhv-naufrage-de-la-rue-de-rivoli-20261225">cent soixante-dix ans d'existence</a> sur la rue de Rivoli, à Paris. Le magasin, que le Figaro décrit comme un « naufragé », s'apprête à tirer sa révérence sous un titre qui dit tout : <em>« C'était l'âme du quartier. »</em></p>
+<p>Riverains et anciens clients ont raconté au quotidien un lieu où l'on trouvait de tout, un grand magasin qui faisait partie du paysage parisien et auquel beaucoup s'étaient attachés sans jamais vraiment s'en rendre compte. Le reporter recueille des voix simples, presque incrédules, de ces habitués qui décrivent un magasin qu'ils ne reconnaissaient plus — signe que la mort de l'enseigne n'a pas été une chute brutale, mais un effacement progressif, une érosion du lien entre le lieu et ceux qui le fréquentaient.</p>
+<p>Les derniers jours de BHV, c'est aussi celui d'une certaine idée du commerce populaire : on y venait pour une ampoule, un outil, une nappe, sans rendez-vous ni algorithme. Le Figaro a consigné ces témoignages, <a href="https://www.lefigaro.fr/societes/c-etait-l-ame-du-quartier-a-paris-les-derniers-jours-du-bhv-naufrage-de-la-rue-de-rivoli-20261225">entre souvenirs et stupéfaction</a>, avant le rideau final de ce dimanche.</p>
+<p>Cinquante ou soixante ans de passage en caisse par famille, cela ne se remplace pas par une page en ligne.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lefigaro.fr/societes/c-etait-l-ame-du-quartier-a-paris-les-derniers-jours-du-bhv-naufrage-de-la-rue-de-rivoli-20261225">Le Figaro — «C’était l’âme du quartier» : à Paris, les derniers jours du BHV, naufragé de la rue de Rivoli</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>À Carcassonne, la péniche-musée Europ'Odyssée vendue après deux ans et demi</title>
+      <link>https://sca64.github.io/news/articles/occitanie-a-carcassonne-la-peniche-musee-europ-odyssee-vendue.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-a-carcassonne-la-peniche-musee-europ-odyssee-vendue</guid>
+      <pubDate>Sat, 26 Dec 2026 05:45:00 GMT</pubDate>
+      <description>À peine deux ans et demi après son inauguration, la péniche Europ'Odyssée va être vendue par la ville de Carcassonne.</description>
+      <content:encoded><![CDATA[<p>À peine deux ans et demi après son inauguration, la péniche Europ'Odyssée va être vendue par la ville de Carcassonne. Le <a href="https://actu.fr/occitanie/carcassonne_11069/nous-allons-vendre-ce-radeau-de-la-meduse-christophe-barthes-scelle-le-sort-de-ce-musee-flottant-de-carcassonne_65207956.html">musée flottant</a> ferme ses portes en raison d'un bilan économique insuffisant.</p>
+<p>Le titre de la dépêche résume le sentiment qui entoure cette décision : « Nous allons vendre ce Radeau de la Méduse ». Christophe Barthès scelle ainsi le sort d'un projet qui n'aura pas survécu à ses premiers exercices.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://actu.fr/occitanie/carcassonne_11069/nous-allons-vendre-ce-radeau-de-la-meduse-christophe-barthes-scelle-le-sort-de-ce-musee-flottant-de-carcassonne_65207956.html">Actu Occitanie — "Nous allons vendre ce Radeau de la Méduse" : Christophe Barthès scelle le sort de ce musée flottant de Carcassonne</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Harry Potter sur HBO, une saga qui ne fait plus rêver</title>
       <link>https://sca64.github.io/news/articles/culture-harry-potter-sur-hbo-une-saga-qui-ne-fait-plus-rever.html</link>
