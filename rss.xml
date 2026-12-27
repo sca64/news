@@ -5,9 +5,85 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 26 Dec 2026 20:03:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:46:54 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>L'IA de pointe arrive dans les modèles ouverts pour portable avec un décalage de onze mois</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-l-ia-de-pointe-arrive-dans-les-modeles-ouverts-pour.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-l-ia-de-pointe-arrive-dans-les-modeles-ouverts-pour</guid>
+      <pubDate>Sun, 27 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Un décalage de onze mois sépare l'apparition des capacités d'IA de pointe dans les modèles fermés et leur arrivée dans des modèles ouverts tenant dans un portable.</description>
+      <content:encoded><![CDATA[<p>Un décalage de onze mois sépare l'apparition des capacités d'IA de pointe dans les modèles fermés et leur arrivée dans des modèles ouverts tenant dans un portable. C'est le constat que publie <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Epoch AI dans une note d'analyse</a>, relayée massivement sur Hacker News où elle recueille plus de 900 points et près de 370 commentaires.</p>
+<p>Le calcul de cet écart repose sur la comparaison entre les modèles propriétaires de pointe et les modèles ouverts de taille réduite, ceux que l'on peut exécuter sur un ordinateur portable sans dépendre d'un cloud distant. Le message central est simple : ce qui est disponible dans les laboratoires met environ onze mois à devenir accessible localement, gratuitement, avec des poids ouverts.</p>
+<p>C'est un chiffre qui intéresse autant les développeurs qui cherchent à déployer l'inférence sans dépendre d'une API payante que les chercheurs en politique technologique, pour qui l'écart entre « frontière » et « disponibilité ouverte » est une métrique de santé de l'écosystème. La discussion sur Hacker News montre que l'écart de onze mois est perçu à la fois comme rassurant — la diffusion a lieu, elle finit par arriver — et comme trop long pour certains cas d'usage en temps réel ou en environnement contraint.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap">Hacker News (100 points et plus) — Frontier AI arrives in laptop-sized open models approximately 11 months later</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>L'inférence de modèles devient une infrastructure à part entière</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-l-inference-de-modeles-devient-une-infrastructure-a.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-l-inference-de-modeles-devient-une-infrastructure-a</guid>
+      <pubDate>Sun, 27 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Les bots représentent désormais environ 60 % des requêtes HTML sur le réseau de Cloudflare , selon le rapport annuel Radar publié par l'entreprise : les requêtes automatisées ont bondi de 94 % de janvier à novembre, contre 27 % pour celles des humains.</description>
+      <content:encoded><![CDATA[<p>Les bots représentent désormais environ 60 % des requêtes HTML sur le réseau de <a href="https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">Cloudflare</a>, selon le rapport annuel Radar publié par l'entreprise : les requêtes automatisées ont bondi de 94 % de janvier à novembre, contre 27 % pour celles des humains. Parmi les requêtes agentiques, c'est Claude qui arrive en tête. Le rapport signale par ailleurs que le chiffrement post-quantique couvre 73 % des connexions HTTPS humaines, et que 102 des 137 pannes recensées sur le réseau étaient d'origine électrique.</p>
+<p>Puisque le trafic change, les outils d'inférence suivent. Cloudflare a open-sourcé <a href="https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">Infire</a>, un moteur d'inférence de LLM écrit en Rust et pensé pour Workers AI, conçu pour améliorer l'utilisation des GPU, réduire les coûts d'inférence et augmenter le débit sans dégrader la latence — sans pour l'instant prendre en charge les dernières architectures de LLM.</p>
+<p>Chez <a href="https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">Netflix</a>, Rajat Shah et Fan Yang ont raconté à QCon AI New York 2026 cinq années de consolidation de l'inférence ML sur une plateforme unique, servant environ un million de requêtes par seconde pour plus de 300 modèles : sortie de l'inférence hors de la JVM, remplacement du routeur Switchboard par Lightbulb, et ajout d'un backend Kubernetes.</p>
+<p>Un même paysage se dessine : la course ne porte plus seulement sur les modèles, mais sur l'infrastructure qui les sert, face à un trafic désormais majoritairement automatisé.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ</a></li>
+<li><a href="https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization</a></li>
+<li><a href="https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Netflix at QCon AI NY 2026: One Infrastructure, Every Model</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Manifestations sauvages à Paris : 28 interpellations après des dégradations</title>
+      <link>https://sca64.github.io/news/articles/national-manifestations-sauvages-a-paris-28-interpellations.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-manifestations-sauvages-a-paris-28-interpellations</guid>
+      <pubDate>Sun, 27 Dec 2026 05:45:00 GMT</pubDate>
+      <description>La Préfecture de police de Paris a annoncé l'interpellation de 28 personnes après des dégradations commises lors de « manifestations sauvages » , à la veille de Noël.</description>
+      <content:encoded><![CDATA[<p>La Préfecture de police de Paris a annoncé l'interpellation de <a href="https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html">28 personnes après des dégradations commises lors de « manifestations sauvages »</a>, à la veille de Noël.</p>
+<p>L'institution a précisé que, depuis plusieurs jours, « des appels à des manifestations sauvages circulent sur les réseaux sociaux, visant à semer le désordre et à troubler l'ordre public ». Ces rassemblements spontanés, qui ne font l'objet d'aucune déclaration préalable auprès des autorités, se sont accompagnés de dégradations sur la voie publique.</p>
+<p>La Préfecture de police n'a pas précisé, dans le communiqué relayé par <em>Le Monde</em>, la nature exacte des dégâts constatés, leur localisation dans la capitale ni les suites judiciaires envisagées pour les personnes interpellées. L'annonce intervient dans une période de fortes festivités — Noël et Nouvel An — où les rassemblements non autorisés peuvent perturber la sécurité des grands axes parisiens.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html">Le Monde — A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cyberattaque chez Suez : l'assainissement de Toulouse coupé en ligne</title>
+      <link>https://sca64.github.io/news/articles/occitanie-cyberattaque-chez-suez-l-assainissement-de-toulouse.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-cyberattaque-chez-suez-l-assainissement-de-toulouse</guid>
+      <pubDate>Sun, 27 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Juste avant Noël, Suez, le géant français de la gestion de l'eau, a subi une cyberattaque qui a paralysé l'accès en ligne à vingt-sept de ses sites, parmi lesquels celui de l'assainissement de Toulouse Métropole .</description>
+      <content:encoded><![CDATA[<p>Juste avant Noël, Suez, le géant français de la gestion de l'eau, a subi une cyberattaque qui a paralysé l'accès en ligne à vingt-sept de ses sites, parmi lesquels celui de <a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/cyberattaque-de-suez-l-acces-en-ligne-au-service-d-assainissement-de-toulouse-coupe-3471881.html">l'assainissement de Toulouse Métropole</a>.</p>
+<p>Concrètement, les usagers toulousains ne peuvent plus se connecter aux services numériques liés à l'assainissement géré par l'opérateur sur le territoire de la métropole. Le portail, habituellement sollicité pour les démarches en ligne, est resté inaccessible depuis l'incident.</p>
+<p>Que risque-t-on côté réseau physique ? La collectivité comme l'opérateur se veulent rassurants : le service rendu aux usagers — collecte et traitement des eaux usées — n'est pas touché par l'attaque. Il s'agit d'une indisponibilité numérique, pas d'une panne du réseau d'assainissement lui-même.</p>
+<p>Cette affaire rappelle la fragilité des services publics délégués à de grands opérateurs privés : une faille informatique sur un système centralisé peut, en quelques heures, couper les canaux de communication entre des millions d'abonnés et leur prestataire. À Toulouse comme sur les vingt-six autres sites concernés, la restauration de l'accès en ligne reste, à ce stade, conditionnée à la maîtrise complète de l'intrusion par les équipes de Suez.</p>
+<p>En attendant le rétablissement, les Toulousains qui doivent effectuer une démarche relative à l'assainissement n'ont d'autre choix que de recourir aux guichets physiques ou aux services téléphoniques habituels de Toulouse Métropole.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/cyberattaque-de-suez-l-acces-en-ligne-au-service-d-assainissement-de-toulouse-coupe-3471881.html">France 3 Occitanie — Cyberattaque de Suez : l'accès en ligne au service d'assainissement de Toulouse coupé</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>220 000 puces Nvidia pour former Grok en 20 jours, annonce Elon Musk</title>
+      <link>https://sca64.github.io/news/articles/techno-220-000-puces-nvidia-pour-former-grok-en-20-jours.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-220-000-puces-nvidia-pour-former-grok-en-20-jours</guid>
+      <pubDate>Sun, 27 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Elon Musk a annoncé que SpaceX vient de lancer l'entraînement d'un nouveau modèle de Grok doté de 3 600 milliards de paramètres, en s'appuyant sur 220 000 puces Nvidia GB300.</description>
+      <content:encoded><![CDATA[<p>Elon Musk a annoncé que SpaceX vient de lancer l'entraînement d'un nouveau modèle de <a href="https://www.lesnumeriques.com/intelligence-artificielle/elon-musk-annonce-que-220-000-puces-nvidia-permettent-de-former-la-prochaine-generation-de-grok-en-20-jours-contre-plus-de-six-mois-auparavant-n270049.html">Grok</a> doté de 3 600 milliards de paramètres, en s'appuyant sur 220 000 puces Nvidia GB300.</p>
+<p>Le chiffre frappant n'est pas tant la taille du modèle que le gain de temps revendiqué. Selon Musk, cette configuration permet de boucler l'opération en 20 jours, alors que la même tâche aurait demandé plus de six mois avec l'ancien logiciel. Un facteur d'accélération considérable, qui place SpaceX dans une position à part parmi les acteurs de l'entraînement de très grands modèles.</p>
+<p>L'annonce soulève naturellement une question de méthode : ce gain provient-il des puces GB300 elles-mêmes, d'une réécriture du logiciel d'entraînement, ou de l'infrastructure spécifique déployée par SpaceX ? La dépêche ne détaille pas la répartition entre ces facteurs. Ce que l'on sait, c'est que le constructeur des puces est une fois de plus Nvidia, et que l'effort porte sur un modèle qui, par son nombre de paramètres, se situe parmi les plus ambitieux actuellement en développement.</p>
+<p>Pour les observateurs de l'infrastructure IA, l'annonce confirme aussi une tendance de fond : la course à la formation des modèles les plus grands se joue désormais autant sur le nombre d'accélérateurs mobilisés simultanément que sur l'architecture logicielle qui les orchestre. 220 000 puces Nvidia alignées sur une même tâche, c'est un centre de données entier dédié à un seul entraînement, pendant trois semaines.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/elon-musk-annonce-que-220-000-puces-nvidia-permettent-de-former-la-prochaine-generation-de-grok-en-20-jours-contre-plus-de-six-mois-auparavant-n270049.html">Les Numériques — Elon Musk annonce que 220 000 puces Nvidia permettent de former la prochaine génération de Grok en 20 jours contre plus de six mois auparavant</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>La saison 5 de Bridgerton arrive en un seul bloc sur Netflix</title>
       <link>https://sca64.github.io/news/articles/series-la-saison-5-de-bridgerton-arrive-en-un-seul-bloc-sur.html</link>

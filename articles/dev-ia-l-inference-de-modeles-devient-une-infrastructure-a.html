@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'inférence de modèles devient une infrastructure à part entière — News</title>
+<meta name="description" content="Les bots représentent désormais environ 60 % des requêtes HTML sur le réseau de Cloudflare , selon le rapport annuel Radar publié par l'entreprise : les requêtes automatisées ont bondi de 94 % de janvier à novembre, contre 27 % pour celles des humains.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>L'inférence de modèles devient une infrastructure à part entière</h1>
+<time datetime="2026-12-27T05:46:00.000Z">27 décembre 2026</time>
+<p>Les bots représentent désormais environ 60 % des requêtes HTML sur le réseau de <a href="https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">Cloudflare</a>, selon le rapport annuel Radar publié par l'entreprise : les requêtes automatisées ont bondi de 94 % de janvier à novembre, contre 27 % pour celles des humains. Parmi les requêtes agentiques, c'est Claude qui arrive en tête. Le rapport signale par ailleurs que le chiffrement post-quantique couvre 73 % des connexions HTTPS humaines, et que 102 des 137 pannes recensées sur le réseau étaient d'origine électrique.</p>
+<p>Puisque le trafic change, les outils d'inférence suivent. Cloudflare a open-sourcé <a href="https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">Infire</a>, un moteur d'inférence de LLM écrit en Rust et pensé pour Workers AI, conçu pour améliorer l'utilisation des GPU, réduire les coûts d'inférence et augmenter le débit sans dégrader la latence — sans pour l'instant prendre en charge les dernières architectures de LLM.</p>
+<p>Chez <a href="https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">Netflix</a>, Rajat Shah et Fan Yang ont raconté à QCon AI New York 2026 cinq années de consolidation de l'inférence ML sur une plateforme unique, servant environ un million de requêtes par seconde pour plus de 300 modèles : sortie de l'inférence hors de la JVM, remplacement du routeur Switchboard par Lightbulb, et ajout d'un backend Kubernetes.</p>
+<p>Un même paysage se dessine : la course ne porte plus seulement sur les modèles, mais sur l'infrastructure qui les sert, face à un trafic désormais majoritairement automatisé.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ</a></li>
+<li><a href="https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization</a></li>
+<li><a href="https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Netflix at QCon AI NY 2026: One Infrastructure, Every Model</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>
