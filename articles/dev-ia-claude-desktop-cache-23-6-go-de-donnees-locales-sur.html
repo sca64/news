@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Desktop cache 23,6 Go de données locales sur macOS — News</title>
+<meta name="description" content="L'audit réalisé par Giorgio Natili sur Claude Desktop pour macOS révèle un emprise disque que peu d'utilisateurs soupçonnent.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>Claude Desktop cache 23,6 Go de données locales sur macOS</h1>
+<time datetime="2026-12-27T20:03:00.000Z">27 décembre 2026</time>
+<p>L'audit réalisé par Giorgio Natili sur Claude Desktop pour macOS révèle un emprise disque que peu d'utilisateurs soupçonnent. L'application installe en local pas moins de <a href="https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">23,6 Go de données</a>, dont l'essentiel n'a rien à voir avec le travail de l'utilisateur.</p>
+<p>Le poste le plus gourmand est une machine virtuelle Ubuntu de 19 Go, utilisée par le mode Cowork. Sur l'ensemble des données stockées, seulement 318 Mo correspondent au travail réel de l'utilisateur. Le reste est de l'infrastructure embarquée par l'éditeur.</p>
+<p>Plus troublant pour ceux qui tenteraient un nettoyage manuel : supprimer l'image racine de la machine virtuelle ne fait pas disparaître le problème. Un mécanisme de reconstruction automatique la recrée, probablement au prochain lancement.</p>
+<p>Natili recommande une démarche précise avant toute suppression : extraire les sorties de session et les fichiers de configuration qui constituent le travail utilisateur, puis retirer l'ensemble. Autrement dit, sauvegarder ce qui a de la valeur avant de nettoyer ce qui encombre le disque sans jamais servir.</p>
+<p>L'histoire rappelle que les outils de développement assisté par IA fonctionnent de plus en plus comme des systèmes d'exploitation dans le système d'exploitation. On télécharge une application, on croit installer un client léger, et on se retrouve avec un environnement d'exécution complet — VM Linux incluse — dont on ignore l'existence jusqu'à ce qu'un audit le mette en lumière. Pour les développeurs qui gèrent des machines avec un stockage contraint, ou qui travaillent dans des environnements où chaque octet compte, ce type d'information mérite d'être lue avant de laisser un outil « s'installer tranquillement ».</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>
