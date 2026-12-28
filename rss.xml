@@ -5,9 +5,88 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 27 Dec 2026 20:04:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:47:55 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bend 2, un langage pour LLM compilant sur CPU et GPU</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-bend-2-un-langage-pour-llm-compilant-sur-cpu-et-gpu.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-bend-2-un-langage-pour-llm-compilant-sur-cpu-et-gpu</guid>
+      <pubDate>Mon, 28 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Victor Taelin, chercheur en programmation fonctionnelle, a présenté Bend 2 lors du SF Lean Meetup.</description>
+      <content:encoded><![CDATA[<p>Victor Taelin, chercheur en programmation fonctionnelle, a présenté Bend 2 lors du SF Lean Meetup. Il s'agit d'un langage Python-like à parallélisme automatique, conçu pour compiler directement vers du code machine natif ou des kernels GPU, avec un effort d'ingénierie minimal : pas de threads, de verrous, de mutex ni de CUDA à manipuler explicitement (<a href="https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ</a>).</p>
+<p>Le nom fait référence au système de preuves Lean : Bend 2 intègre des preuves de type Lean-like, ce qui permet de vérifier formellement certaines propriétés du code compilé. Pour des modèles qui doivent tourner sur des architectures hétérogènes — CPU et GPU côte à côte —, cette combinaison de formalisation et de compilation transparente constitue une approche originale.</p>
+<p>L'intérêt pour le développement assisté par LLM est double. D'un côté, la surface d'abstraction réduite (pas de gestion manuelle du parallélisme) diminue le nombre de pièges dans lesquels un agent générant du code peut tomber. De l'autre, la compilation native sans couche intermédiaire supprime une source fréquente d'erreurs silencieuses : le code testé sur une VM n'est pas exactement le code exécuté sur la cible.</p>
+<p>Le positionnement « Python-like » est également stratégique : il évite le coût cognitif d'un apprentissage syntaxique lourd tout en offrant des garanties que le Python classique ne fournit pas.</p>
+<p>La présentation au SF Lean Meetup, plutôt qu'à une conférence système ou ML, signale une orientation communautaire marquée : Bend 2 se veut d'abord un outil pour des personnes qui écrivent et vérifient des programmes, pas un framework d'entraînement de modèles.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>L'intelligence de GoLand débarque dans Cursor et VS Code</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-l-intelligence-de-goland-debarque-dans-cursor-et-vs.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-l-intelligence-de-goland-debarque-dans-cursor-et-vs</guid>
+      <pubDate>Mon, 28 Dec 2026 05:47:00 GMT</pubDate>
+      <description>GoLand , l'environnement de développement intégré de JetBrains spécialisé pour le langage Go, voit ses capacités propres s'étendre à d'autres éditeurs.</description>
+      <content:encoded><![CDATA[<p><a href="https://jetbrains.developpez.com/actu/390542/L-intelligence-de-GoLand-l-EDI-JetBrains-concu-pour-Go-est-disponible-dans-Cursor-et-VS-Code-permettant-d-utiliser-des-fonctionnalites-propres-au-langage-independamment-de-l-EDI/">GoLand</a>, l'environnement de développement intégré de JetBrains spécialisé pour le langage Go, voit ses capacités propres s'étendre à d'autres éditeurs. Son intelligence — entendons ses fonctionnalités de compréhension et d'assistance du langage — est désormais accessible depuis Cursor et VS Code.</p>
+<p>Concrètement, un développeur qui préfère l'ergonomie de VS Code ou l'approche agentic de Cursor n'est plus obligé de basculer dans l'EDI JetBrains pour profiter d'outils taillés pour Go. La complétion intelligente du code, l'une des forces historiquement associées à GoLand, devient disponible indépendamment du choix d'éditeur.</p>
+<p>C'est un mouvement que l'on retrouve ailleurs dans l'écosystème : Google a également élargi l'<a href="https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">Android CLI et son dépôt de skills</a> pour couvrir tout le cycle de développement assisté par IA sur Android, de l'implémentation de l'interface à l'analyse de performance, en passant par le débogage et la conformité Google Play. L'idée directrice est la même : détacher l'intelligence du langage ou de la plateforme d'un outil unique pour la rendre disponible là où le développeur choisit de travailler.</p>
+<p>Pour les équipes qui jonglent entre plusieurs éditeurs ou qui expérimentent des workflows agentiques, cette portabilité réduit la friction : plus besoin de maintenir un environnement JetBrains en parallèle d'un éditeur générique simplement pour la robustesse de l'analyse statique Go. Le langage reste servi, quel que soit l'éditeur.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://jetbrains.developpez.com/actu/390542/L-intelligence-de-GoLand-l-EDI-JetBrains-concu-pour-Go-est-disponible-dans-Cursor-et-VS-Code-permettant-d-utiliser-des-fonctionnalites-propres-au-langage-independamment-de-l-EDI/">Developpez — L'intelligence de GoLand, l'EDI JetBrains conçu pour Go, est disponible dans Cursor et VS Code, permettant d'utiliser des fonctionnalités propres au langage indépendamment de l'EDI</a></li>
+<li><a href="https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>PocketNT : des logiciels Windows 11 sur Android sans machine virtuelle</title>
+      <link>https://sca64.github.io/news/articles/techno-pocketnt-des-logiciels-windows-11-sur-android-sans.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-pocketnt-des-logiciels-windows-11-sur-android-sans</guid>
+      <pubDate>Mon, 28 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Un développeur surnommé Everett a publié sur GitHub PocketNT , une application Android destinée à faire tourner des logiciels de Windows 11 directement sur un smartphone ou une tablette, sans recourir à une machine virtuelle.</description>
+      <content:encoded><![CDATA[<p>Un développeur surnommé Everett a publié sur GitHub <a href="https://www.lesnumeriques.com/telephone-portable/un-developpeur-permet-aux-smartphones-android-de-faire-tourner-les-logiciels-de-windows-11-sans-machine-virtuelle-n270068.html">PocketNT</a>, une application Android destinée à faire tourner des logiciels de Windows 11 directement sur un smartphone ou une tablette, sans recourir à une machine virtuelle.</p>
+<p>Le principe décrit par Les Numériques repose sur l'exploitation des fichiers du système d'exploitation de Microsoft : PocketNT utiliserait ces fichiers pour exécuter les programmes en local sur l'appareil Android, plutôt que de simuler un système entier à travers un hyperviseur. C'est là que réside la particularité de la démarche, par rapport aux solutions classiques de type émulation complète ou streaming distant.</p>
+<p>L'article ne détaille pas la liste des logiciels compatibles, les performances obtenues ni les restrictions éventuelles liées à cette approche. Le projet est publié sous un pseudonyme GitHub, sans indication claire d'une gouvernance communautaire ou d'une feuille de route.</p>
+<p>À noter que la question de la légalité d'une telle manipulation des fichiers de Windows 11, sous licence propriétaire, n'est pas abordée dans la dépêche. On peut imaginer que l'outil fonctionne à partir de fichiers déjà légitimement présents sur un PC Windows, ou qu'il s'agit d'un portage à but expérimental — mais rien dans le texte ne permet de trancher.</p>
+<p>L'initiative rejoint une vague récente de portages et d'hybridations entre écosystèmes, observée aussi dans d'autres brèves du jour : le portage natif de <em>GTA San Andreas</em> sur New 3DS modifiée, ou <a href="https://korben.info/steamgrator-switch-2-steam.html?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=flux-principal">Steamgrator</a> qui connecte une Switch 2 débridée à Steam pour lancer certains jeux PC.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/telephone-portable/un-developpeur-permet-aux-smartphones-android-de-faire-tourner-les-logiciels-de-windows-11-sans-machine-virtuelle-n270068.html">Les Numériques — Un développeur permet aux smartphones Android de faire tourner les logiciels de Windows 11 sans machine virtuelle</a></li>
+<li><a href="https://korben.info/steamgrator-switch-2-steam.html?utm_source=rss&amp;amp;utm_medium=feed&amp;amp;utm_campaign=flux-principal">Korben — Steamgrator - Dark Souls III PC tourne sur une Switch 2 débridée</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>La France à l'heure du déclassement</title>
+      <link>https://sca64.github.io/news/articles/national-la-france-a-l-heure-du-declassement.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-la-france-a-l-heure-du-declassement</guid>
+      <pubDate>Mon, 28 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Désindustrialisation, recul des performances en matière d'éducation, dette record, instabilité gouvernementale : de nombreux indicateurs alimentent un profond pessimisme quant à la situation de la France, selon une enquête du Monde consacrée à « la peur du déclassement françai…</description>
+      <content:encoded><![CDATA[<p>Désindustrialisation, recul des performances en matière d'éducation, dette record, instabilité gouvernementale : de nombreux indicateurs alimentent un profond pessimisme quant à la situation de la France, selon une <a href="https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html">enquête du <em>Monde</em></a> consacrée à « la peur du déclassement français ». Un contexte qui influence d'ores et déjà la campagne pour l'élection présidentielle de 2027.</p>
+<p>La trajectoire présidentielle éclaire ce délitement. Dans une série sur le quinquennat, <em>Le Monde</em> revient sur la <a href="https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html">« promesse perdue » d'Emmanuel Macron de lutter contre le déterminisme social</a>. Parvenu au pouvoir en 2017 en promettant de mettre fin à « l'assignation à résidence », le chef de l'État a souvent opposé la « réussite » et la « rente », avant de se retrouver à gérer les urgences sociales sans enrayer le creusement des inégalités.</p>
+<p>La série sur le déclassement s'annonce en dix volets, couvrant un spectre large — de l'éducation à la dette en passant par le modèle gouvernemental. En six épisodes, la série consacrée au quinquennat Macron dresse, elle, le constat d'une « révolution manquée ». Les deux enquêtes, indépendantes, dessinent un même tableau : celui d'un modèle qui, sur plusieurs fronts simultanément, donne des signes d'essoufflement.</p>
+<p>Pour les candidats à l'élection de 2027, la question du déclassement ne relève plus de l'analyse sociologique : elle est devenue une donnée électorale.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html">Le Monde — La France à l’heure du déclassement : enquête sur un modèle qui vacille</a></li>
+<li><a href="https://www.lemonde.fr/politique/article/2026/12/27/emmanuel-macron-et-la-promesse-perdue-de-lutter-contre-le-determinisme-social_6825900_823448.html">Le Monde — Emmanuel Macron et la promesse perdue de lutter contre le déterminisme social</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>La grotte du Cheval rachetée par la mairie de Foix</title>
+      <link>https://sca64.github.io/news/articles/occitanie-la-grotte-du-cheval-rachetee-par-la-mairie-de-foix.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-la-grotte-du-cheval-rachetee-par-la-mairie-de-foix</guid>
+      <pubDate>Mon, 28 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Pour entrer dans la « grotte du Cheval », à Foix, il fallait obtenir l'accord du propriétaire, grimper au troisième étage d'une maison, traverser le salon et la cuisine pour atteindre le jardin.</description>
+      <content:encoded><![CDATA[<p>Pour entrer dans la « grotte du Cheval », à Foix, il fallait obtenir l'accord du propriétaire, grimper au troisième étage d'une maison, traverser le salon et la cuisine pour atteindre le jardin. Il n'existait pas d'autre chemin. L'accès était verrouillé, et la grotte avec ses gravures préhistoriques restait prisonnière d'un logement privé.</p>
+<p>Après le décès du propriétaire, la mairie de Foix a racheté l'habitation. L'objectif était de sauver la grotte.</p>
+<p>Richard Danis, explorateur de 1968, est retourné sur place. <a href="https://france3-regions.franceinfo.fr/occitanie/ariege/verrouille-par-son-ancien-proprietaire-l-acces-a-la-grotte-du-cheval-a-ete-rachete-par-la-mairie-de-foix-le-dernier-temoin-de-sa-decouverte-raconte-3471161.html">France 3 Occitanie</a> recueille le témoignage de cet homme, présenté comme le dernier témoin de la découverte. Son récit fait revivre ce parcours improbable — un escalier, un salon, une cuisine — qui donnait accès à des gravures préhistoriques. Un site qui dépendait, concrètement, du bon vouloir d'un habitant. Une situation qui durait depuis que le propriétaire avait verrouillé l'accès et qui prend fin avec le rachat opéré par la mairie.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/ariege/verrouille-par-son-ancien-proprietaire-l-acces-a-la-grotte-du-cheval-a-ete-rachete-par-la-mairie-de-foix-le-dernier-temoin-de-sa-decouverte-raconte-3471161.html">France 3 Occitanie — Verrouillé par son ancien propriétaire, l'accès à la "grotte du Cheval" a été racheté par la mairie de Foix, le dernier témoin de sa découverte raconte</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>La Chute de l'empire romain, le péplum qui a inspiré Gladiator</title>
       <link>https://sca64.github.io/news/articles/culture-la-chute-de-l-empire-romain-le-peplum-qui-a-inspire.html</link>
