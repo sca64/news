@@ -5,9 +5,85 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 28 Dec 2026 20:01:57 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:47:54 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Un ingénieur  toujours pas convaincu  par le code de l'IA</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-un-ingenieur-toujours-pas-convaincu-par-le-code-de-l-ia.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-un-ingenieur-toujours-pas-convaincu-par-le-code-de-l-ia</guid>
+      <pubDate>Tue, 29 Dec 2026 05:47:00 GMT</pubDate>
+      <description>Sur Hacker News , un message Tell HN résume une réserve en quatre mots : I am still not convinced .</description>
+      <content:encoded><![CDATA[<p>Sur <a href="https://news.ycombinator.com/item?id=51092820">Hacker News</a>, un message <em>Tell HN</em> résume une réserve en quatre mots : <em>I am still not convinced</em>. L'auteur y formule trois refus nets.</p>
+<p>Il juge que la sortie de code de l'IA n'est pas si bonne. Il doute que des humains puissent raisonner sur l'ensemble du code produit par un LLM. Et il affirme que ne pas connaître son codebase <em>in any strong capacity</em> n'est pas une solution soutenable pour une entreprise.</p>
+<p>Il situe un point d'inflexion — <em>the middle of this past year</em>, écrit-il — au-delà duquel, selon lui, de nombreuses entreprises reposent encore sur un noyau d'ingénieurs antérieurs à ce tournant, ingénieurs qui possèdent, selon ses propres mots, « the mental »… Le message, ici, est interrompu : la suite n'apparaît pas dans le fil public.</p>
+<p>Le post recueille plus de 100 points. Dans ce qu'il laisse paraître, il ne propose ni processus d'adoption ni outil de vérification. Il formule une inquiétude : ne pas savoir pourquoi le code fonctionne, selon cet auteur, n'est pas un état vers lequel tendre — et le fait qu'un certain confort s'installe autour de l'automatisation ne change rien à cette inquiétude.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://news.ycombinator.com/item?id=51092820">Hacker News (100 points et plus) — Tell HN: I am still not convinced</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Microsoft confie à Claude la réécriture de l'application Photos</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-microsoft-confie-a-claude-la-reecriture-de-l.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-microsoft-confie-a-claude-la-reecriture-de-l</guid>
+      <pubDate>Tue, 29 Dec 2026 05:46:00 GMT</pubDate>
+      <description>Microsoft a confirmé avoir utilisé Claude Code d'Anthropic puis GitHub Copilot pour refondre la galerie de l'application Photos sous Windows 11.</description>
+      <content:encoded><![CDATA[<p>Microsoft a confirmé avoir utilisé <a href="https://windows.developpez.com/actu/390576/Microsoft-utilise-Claude-pour-refondre-une-appli-integree-a-Windows-11-sous-forme-d-application-web-et-non-d-application-native-WinUI-Une-partie-de-son-code-porte-le-nom-de-VibePhotos/">Claude Code d'Anthropic</a> puis GitHub Copilot pour refondre la galerie de l'application Photos sous Windows 11. Le choix technique est notable : là où l'on aurait attendu une application native WinUI 3, la nouvelle version est une application web s'appuyant sur Edge WebView2 et WebGL.</p>
+<p>L'abandon de l'architecture native au profit d'un conteneur web est une décision lourde pour une application intégrée à Windows. Le fait que cette bascule ait été opérée via deux outils d'IA successifs — Claude Code d'Anthropic en premier lieu, GitHub Copilot ensuite — montre que Microsoft n'hésite plus à confier une réécriture d'interface à des modèles génératifs sur l'un de ses logiciels les plus visibles.</p>
+<p>Un détail a retenu l'attention : une partie du code porte le nom de <em>VibePhotos</em>, allusion directe au <em>vibe coding</em>, cette pratique consistant à déléguer la rédaction du code à un assistant IA en se concentrant sur l'intention plutôt que sur l'implémentation. Le choix de ce nom, dans un produit expédié par Microsoft, traduit un certain désinvolture quant à la traçabilité du code généré.</p>
+<p>L'affaire s'inscrit dans un contexte où la confiance envers les assistants de code est parfois mise à l'épreuve : le même jour, <a href="https://github.com/LayoutXML/Umber-Finch-check">un outil tiers</a> permet de vérifier si Claude Desktop a effectué une vérification de dispositif cachée sur un ordinateur, et <a href="https://de-claude.net/">« Time to DeClaude »</a> dépasse les 1 480 points sur Hacker News.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://windows.developpez.com/actu/390576/Microsoft-utilise-Claude-pour-refondre-une-appli-integree-a-Windows-11-sous-forme-d-application-web-et-non-d-application-native-WinUI-Une-partie-de-son-code-porte-le-nom-de-VibePhotos/">Developpez — Microsoft utilise Claude pour refondre une appli intégrée à Windows 11 sous forme d'application web et non d'application native WinUI. Une partie de son code porte le nom de VibePhotos</a></li>
+<li><a href="https://github.com/LayoutXML/Umber-Finch-check">Hacker News (100 points et plus) — Check if Claude Desktop's hidden device check ran on your computer</a></li>
+<li><a href="https://de-claude.net/">Hacker News (100 points et plus) — Time to DeClaude</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bercy victime d'un vol de données sur le site du cadastre</title>
+      <link>https://sca64.github.io/news/articles/national-bercy-victime-d-un-vol-de-donnees-sur-le-site-du.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-bercy-victime-d-un-vol-de-donnees-sur-le-site-du</guid>
+      <pubDate>Tue, 29 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Le ministère de l'Économie et des Finances a annoncé avoir été victime d'un nouveau « vol de données » à la suite d'une intrusion sur son service de consultation du plan cadastral, selon Le Monde .</description>
+      <content:encoded><![CDATA[<p>Le ministère de l'Économie et des Finances a annoncé avoir été victime d'un nouveau « vol de données » à la suite d'une intrusion sur son service de consultation du plan cadastral, <a href="https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html">selon Le Monde</a>.</p>
+<p>L'accès au site « cadastre.gouv.fr » est interrompu par les services du ministère depuis le 24 décembre. Cette mise hors ligne immédiate suggère que l'intrusion a été détectée et traitée dans la foulée des fêtes de Noël, au moment où la fréquentation du service public en ligne est pourtant en baisse — ce qui ne réduit en rien la sensibilité des données hébergées sur la plateforme.</p>
+<p>À ce stade, l'ampleur des informations dérobées et le nombre de personnes concernées sont toujours en cours d'analyse, précisait le ministère. Aucun chiffre n'a donc été communiqué quant à l'importance réelle de la brèche, ce qui laisse les usagers — propriétaires, acheteurs, notaires, géomètres — dans une période d'incertitude, privés d'un outil devenu indispensable pour toute transaction ou vérification foncière.</p>
+<p>Le mot « nouveau » dans la communication de Bercy est notable : il indique que cet épisode s'inscrit dans une série déjà entamée d'incidents de sécurité touchant les systèmes d'information ministériels. Le service du cadastre, qui recense l'ensemble des parcelles du territoire français et les identités de leurs propriétaires, constitue en effet un réservoir de données personnelles d'une ampleur considérable.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html">Le Monde — Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Un jeune homme de 22 ans jugé pour les cyberattaques de Perpignan</title>
+      <link>https://sca64.github.io/news/articles/occitanie-un-jeune-homme-de-22-ans-juge-pour-les-cyberattaques.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-un-jeune-homme-de-22-ans-juge-pour-les-cyberattaques</guid>
+      <pubDate>Tue, 29 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Un jeune homme de 22 ans sera jugé pour son implication dans une cyberattaque ayant visé le centre hospitalier de Perpignan ainsi que le Grand Orient de France, rapporte France 3 Occitanie .</description>
+      <content:encoded><![CDATA[<p>Un jeune homme de 22 ans sera jugé pour son implication dans une cyberattaque ayant visé le centre hospitalier de Perpignan ainsi que le Grand Orient de France, rapporte <a href="https://france3-regions.franceinfo.fr/occitanie/pyrenees-orientales/perpignan/un-jeune-homme-de-22-ans-sera-juge-pour-une-cyberattaque-contre-l-hopital-de-perpignan-et-le-grand-orient-de-france-3472559.html">France 3 Occitanie</a>.</p>
+<p>Selon les éléments rapportés, le suspect aurait d'abord piraté le système informatique du Grand Orient de France, avant d'être également lié à la cyberattaque du centre hospitalier de Perpignan, survenue en mai dernier.</p>
+<p>Il a été arrêté mi-novembre par la DGSI, la Direction générale de la sécurité intérieure, et devra comparaître pour ces faits.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/pyrenees-orientales/perpignan/un-jeune-homme-de-22-ans-sera-juge-pour-une-cyberattaque-contre-l-hopital-de-perpignan-et-le-grand-orient-de-france-3472559.html">France 3 Occitanie — Un jeune homme de 22 ans sera jugé pour une cyberattaque contre l'hôpital de Perpignan et le Grand Orient de France</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Freenet 1.0 : un réseau libre pour s'affranchir des géants de la Tech</title>
+      <link>https://sca64.github.io/news/articles/techno-freenet-1-0-un-reseau-libre-pour-s-affranchir-des.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-freenet-1-0-un-reseau-libre-pour-s-affranchir-des</guid>
+      <pubDate>Tue, 29 Dec 2026 05:45:00 GMT</pubDate>
+      <description>Vingt-six ans après la mise en service de son premier réseau, Freenet revient avec sa version 1.0.</description>
+      <content:encoded><![CDATA[<p>Vingt-six ans après la mise en service de son premier réseau, Freenet revient avec sa version 1.0. Le logiciel libre permet de créer des forums, des messageries et d'autres services décentralisés, sans transiter par les serveurs d'une multinationale.</p>
+<p>L'ambition reste la même qu'en <a href="https://www.lesnumeriques.com/societe-numerique/26-ans-apres-la-naissance-de-son-premier-reseau-freenet-lance-sa-version-1-0-pour-s-affranchir-des-geants-qui-controlent-desormais-internet-n270111.html">1999</a> : s'émanciper des plateformes qui monétisent les données des internautes et multiplient les publicités à leur contact. Là où les réseaux sociaux et les messageries grand public reposent sur une infrastructure centralisée, Freenet distribue les données entre les machines des participants.</p>
+<p>L'outil reste très jeune en comparaison des services commerciaux qui ont occupé le terrain pendant ces deux décennies. Le projet a mûri lentement, dans un contexte où la surveillance et l'économie de l'attention sont devenues des modèles industriels dominants. La sortie de cette version 1.0 coïncide avec une lassitude croissante de certains utilisateurs à l'égard des intermédiaires qui captent leurs métadonnées.</p>
+<p>Reste à savoir si une communauté suffisamment large acceptera les compromis techniques — lenteur, courbe d'apprentissage, absence d'indexation — pour faire de Freenet 1.0 une alternative réellement habitable plutôt qu'un objet de curiosité militante.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/societe-numerique/26-ans-apres-la-naissance-de-son-premier-reseau-freenet-lance-sa-version-1-0-pour-s-affranchir-des-geants-qui-controlent-desormais-internet-n270111.html">Les Numériques — 26 ans après la naissance de son premier réseau, Freenet lance sa version 1.0 pour s'affranchir des géants qui contrôlent désormais Internet</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Télérama dresse une liste de dix films d'animation pour les grands</title>
       <link>https://sca64.github.io/news/articles/culture-telerama-dresse-une-liste-de-dix-films-d-animation.html</link>
