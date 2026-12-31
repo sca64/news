@@ -5,9 +5,104 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:47:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:02:38 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ces voix et ces images qui se sont tues en 2026</title>
+      <link>https://sca64.github.io/news/articles/culture-ces-voix-et-ces-images-qui-se-sont-tues-en-2026.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-ces-voix-et-ces-images-qui-se-sont-tues-en-2026</guid>
+      <pubDate>Thu, 31 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Chaque année, la revue télématique consacre un retour aux personnalités dont la disparition a, un moment, suspendu le cours des écrans et des pages.</description>
+      <content:encoded><![CDATA[<p>Chaque année, la revue télématique consacre un retour aux personnalités dont la disparition a, un moment, suspendu le cours des écrans et des pages. Cette année, <a href="https://www.telerama.fr/debats-reportages/nathalie-baye-clint-eastwood-marjane-satrapi-david-hockney-ginette-kolinka-ils-nous-ont-quittes-en-2026-0013-7034553.php">le panorama rassemble des actrices, des chanteurs, des réalisateurs et des écrivaines</a> — autant de formes de présence qui, chacune à sa manière, ont ému, fait rêver ou fait penser.</p>
+<p>Le titre lui-même égrène les noms comme un rappel : Nathalie Baye, Clint Eastwood, Marjane Satrapi, David Hockney, Ginette Kolinka. Cinq trajectoires, cinq champs d'expression — le cinéma français et hollywoodien, la bande dessinée et le film animé, la peinture, la mémoire testimoniale — qui couvrent une large part de ce qui, en 2026, nous a tenus éveillés devant un écran, une page ou une toile.</p>
+<p>Ce n'est pas un faire-part : c'est un inventaire affectif. Télérama parle de <em>personnalités disparues</em>, au pluriel, et assume le désordre de l'évocation plutôt que la hiérarchie du classement. « Ils nous ont quittés », dit le titre — une formulation simple, sans adjectif, qui laisse au lecteur le soin de mesurer, nom après nom, ce qui s'est retiré du monde.</p>
+<p>L'article est une invitation à se souvenir autrement qu'en chronologie : en cherchant, derrière chaque prénom, la scène, la voix, la case de BD ou le tableau qui, dans une autre année, nous avait accaparés.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/debats-reportages/nathalie-baye-clint-eastwood-marjane-satrapi-david-hockney-ginette-kolinka-ils-nous-ont-quittes-en-2026-0013-7034553.php">Télérama — Nathalie Baye, Clint Eastwood, Marjane Satrapi, David Hockney, Ginette Kolinka… Ils nous ont quittés en 2026</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>PayPal reconstruit son front end en une semaine grâce aux agents IA</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-paypal-reconstruit-son-front-end-en-une-semaine-grace.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-paypal-reconstruit-son-front-end-en-une-semaine-grace</guid>
+      <pubDate>Thu, 31 Dec 2026 20:02:00 GMT</pubDate>
+      <description>PayPal a eu recours à un workflow coordonné d'agents intelligents pour reconstruire l'interface de son produit de gestion des litiges de paiement.</description>
+      <content:encoded><![CDATA[<p>PayPal a eu recours à un workflow coordonné d'agents intelligents pour reconstruire l'interface de son produit de gestion des litiges de paiement. Le résultat, décrit par Sergio De Simone sur <a href="https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ</a>, a de quoi faire réfléchir les équipes qui planifient encore des refontes pluriannuelles : une réécriture initialement estimée à dix-huit mois a produit une version fonctionnelle en environnement de staging en une semaine seulement, avant d'atteindre la production en trois mois.</p>
+<p>L'intérêt du retour d'expérience tient moins à la vitesse brute qu'à la méthode : ce ne sont pas des agents isolés mais un <em>workflow multi-agents coordonné</em> qui a pris en charge la tâche. La distinction est importante, car elle suggère que la difficulté n'était pas tant de faire écrire du code par une machine que d'orchestrer la cohérence entre plusieurs agents sur un périmètre front end complet.</p>
+<p>Le cas PayPal s'inscrit dans une tendance plus large visible dans les dépêches du jour. Google et le projet Harbor viennent de publier la version 2.0 du format ATIF, un format ouvert destiné à enregistrer les trajectoires d'agents IA à travers différents outils, avec streaming d'événements en append-only et appels de tools normalisés. De son côté, TestMu AI a annoncé Embody, un sandbox hébergé donnant aux agents d'accès à de vrais appareils iOS, Android, macOS et Linux. Enfin, Nuxt 4.7 intègre des outils WebMCP expérimentaux pensés pour les agents IA s'exécutant dans le navigateur.</p>
+<p>L'infrastructure nécessaire pour coordonner et observer ces agents se normalise, et les organisations qui l'adoptent commencent à livrer des métriques de gain de temps concrètes plutôt que des démonstrations.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Au-delà du cercle : le procès médiatique des miraculés des Andes</title>
+      <link>https://sca64.github.io/news/articles/series-au-dela-du-cercle-le-proces-mediatique-des-miracules.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-au-dela-du-cercle-le-proces-mediatique-des-miracules</guid>
+      <pubDate>Thu, 31 Dec 2026 20:02:00 GMT</pubDate>
+      <description>Le documentaire « Au-delà du cercle » , disponible sur Netflix, raconte le procès médiatique des rescapés du vol Fuerza Aérea Uruguaya 571, en 1972.</description>
+      <content:encoded><![CDATA[<p>Le documentaire <a href="https://www.telerama.fr/series-tv/au-dela-du-cercle-sur-netflix-un-documentaire-passionnant-sur-les-miracules-des-andes_cri-7047541.php">« Au-delà du cercle »</a>, disponible sur Netflix, raconte le procès médiatique des rescapés du vol Fuerza Aérea Uruguaya 571, en 1972. Télérama le présente comme un documentaire « passionnant ».</p>
+<p>Ce qui distingue cette enquête, c'est son angle : le film ne revient pas seulement sur la survie, mais sur ce qui s'est joué <em>après</em>. Sur la façon dont la société a traité les miraculés. Télérama résume la thèse du documentaire par une formule qui frappe juste — la vie en société peut être aussi sauvage qu'un séjour de soixante-dix jours au milieu de nulle part.</p>
+<p>L'intérêt du film tient donc à ce renversement. On croit parler d'un accident d'avion et de la faim ; on parle en réalité des procès, des unes, des jugements moraux rendus à distance par ceux qui n'ont pas eu faim. Le titre, <em>Au-delà du cercle</em>, évoque cette frontière entre l'équipage et ceux qui l'entourent une fois revenu — famille, journalistes, magistrats.</p>
+<p>Télérama n'en dit pas davantage sur la structure du documentaire, sur la durée exacte des audiences ou sur les personnes qui y témoignent. Le résumé reste volontairement large, peut-être pour ne pas gâcher une progression qui, selon le titre, vaut le déplacement. On sort de la lecture avec une envie simple : voir ce que soixante-dix jours au milieu de nulle part ont produit dans les têtes, puis voir ce que la société en a fait.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/series-tv/au-dela-du-cercle-sur-netflix-un-documentaire-passionnant-sur-les-miracules-des-andes_cri-7047541.php">Télérama Séries — “Au-delà du cercle”, sur Netflix : un documentaire passionnant sur les miraculés des Andes</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Grok aurait été entraîné sur Claude, à l'insu d'Anthropic</title>
+      <link>https://sca64.github.io/news/articles/techno-grok-aurait-ete-entraine-sur-claude-a-l-insu-d.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-grok-aurait-ete-entraine-sur-claude-a-l-insu-d</guid>
+      <pubDate>Thu, 31 Dec 2026 20:01:00 GMT</pubDate>
+      <description>Des ingénieurs de SpaceX auraient puisé pendant plus d'un an dans les réponses de Claude, le modèle d'Anthropic, pour muscler Grok, l'IA développée par les entreprises d'Elon Musk.</description>
+      <content:encoded><![CDATA[<p>Des ingénieurs de SpaceX auraient puisé pendant plus d'un an dans les réponses de Claude, le modèle d'Anthropic, pour muscler Grok, l'IA développée par les entreprises d'Elon Musk. Selon <a href="https://www.lesnumeriques.com/intelligence-artificielle/elon-musk-grok-aurait-copie-en-secret-claude-l-ia-d-un-rival-qu-il-jugeait-malefique-n270205.html">Les Numériques</a>, cette distillation aurait été menée à l'insu d'Anthropic, qui a fini par apprendre la nouvelle.</p>
+<p><a href="https://next.ink/276350/grok-aurait-beaucoup-appris-de-claude-a-linsu-danthropic/">Next</a> précise que SpaceX a été « pris la main dans le sac à distiller les modèles d'Anthropic ». L'entreprise a alors coupé l'accès de Claude à ses ingénieurs, et dans la foulée, ceux de Tesla en ont également été privés. Les employés des deux sociétés se servaient massivement des modèles d'Anthropic pour travailler et programmer, ce qui explique sans doute l'ampleur de la décision.</p>
+<p>Pourtant, la fermeture de l'accès n'a pas tout arrêté. Les ingénieurs de SpaceX ont contourné la mesure en passant par leurs comptes personnels pour continuer à interroger Claude.</p>
+<p>Ironie du dossier : le titre de l'article des Numériques rappelle qu'Elon Musk jugeait l'IA de son rival « maléfique ». Dans les réactions rapportées, le milliardaire crie au mensonge face aux accusations, sans pour autant démentir l'emprunt.</p>
+<p>Le sujet n'est pas anodin pour l'écosystème des modèles d'IA. La distillation d'un modèle sur un autre soulève des questions de propriété intellectuelle et de compétition entre acteurs du secteur — des questions d'autant plus pressantes que les entreprises de l'IA se retrouvent aussi, par ailleurs, sous la menace directe de pirates cherchant à subtiliser leurs secrets et leurs données.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/276350/grok-aurait-beaucoup-appris-de-claude-a-linsu-danthropic/">Next — Grok aurait beaucoup appris de Claude, à l’insu d’Anthropic</a></li>
+<li><a href="https://www.lesnumeriques.com/intelligence-artificielle/elon-musk-grok-aurait-copie-en-secret-claude-l-ia-d-un-rival-qu-il-jugeait-malefique-n270205.html">Les Numériques — Elon Musk : Grok aurait copié en secret Claude, l'IA d'un rival qu'il jugeait “maléfique”</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tempête Eric : trains coupés et prudence sur les routes</title>
+      <link>https://sca64.github.io/news/articles/national-tempete-eric-trains-coupes-et-prudence-sur-les-routes.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-tempete-eric-trains-coupes-et-prudence-sur-les-routes</guid>
+      <pubDate>Thu, 31 Dec 2026 20:00:00 GMT</pubDate>
+      <description>Vendredi 1er janvier, la tempête Eric traverse l'Hexagone.</description>
+      <content:encoded><![CDATA[<p>Vendredi 1er janvier, la tempête Eric traverse l'Hexagone. <a href="https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231">Selon Le Figaro</a>, le pays entre dans une séquence de fortes intempéries, avec le passage d'Eric à 6 heures du matin dans le Nord-Ouest, à la mi-journée en Île-de-France puis en cours d'après-midi dans l'Est.</p>
+<p>En amont, <a href="https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html">Le Monde</a> indiquait que les premières rafales étaient attendues «au lever du jour, sur l'ouest du pays», tandis que des pluies importantes devaient s'abattre sur le Sud-Ouest vers la mi-journée, avec 63 départements en vigilance orange. <a href="https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231">Le Figaro</a> fait ensuite état de 67 départements placés en vigilance orange pour la journée de vendredi.</p>
+<p>Sur le plan des transports, <a href="https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231">la SNCF</a> a choisi d'interrompre totalement la circulation des trains dans plusieurs régions, alors que d'importantes perturbations sont attendues sur le reste du réseau ferroviaire et que les aéroports sont surveillés. Le ministre des Transports appelle également à la prudence sur les routes.</p>
+<p><a href="https://www.lefigaro.fr/meteo/tempete-eric-sebastien-lecornu-appelle-a-la-plus-grande-prudence-sur-les-routes-au-retour-du-reveillon-20261231">Sébastien Lecornu</a>, premier ministre, avait de son côté exhorté les Français à limiter leurs déplacements et à faire preuve de «plus grande prudence» sur les routes au retour du réveillon.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html">Le Monde — La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie</a></li>
+<li><a href="https://www.lefigaro.fr/meteo/tempete-eric-une-grande-partie-du-pays-en-vigilance-orange-vendredi-toute-l-ile-de-france-concernee-20261231">Le Figaro — Tempête Eric : 67 départements désormais en vigilance orange pour la journée de vendredi, toute l’Île-de</a></li>
+<li><a href="https://www.lefigaro.fr/conjoncture/tempete-eric-trains-interrompus-aeroports-surveilles-et-conduite-difficile-les-transports-lourdement-perturbes-ce-1er-janvier-20261231">Le Figaro — Tempête Eric : trains interrompus, aéroports surveillés et conduite difficile... Les transports lourdement perturbés le 1er janvier</a></li>
+<li><a href="https://www.lefigaro.fr/meteo/tempete-eric-sebastien-lecornu-appelle-a-la-plus-grande-prudence-sur-les-routes-au-retour-du-reveillon-20261231">Le Figaro — Tempête Éric : Sébastien Lecornu appelle à la «plus grande prudence» sur les routes au retour du réveillon</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>NØGEN : dix ans de scène et un dernier album annoncé</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-n-gen-dix-ans-de-scene-et-un-dernier-album-annonce.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-n-gen-dix-ans-de-scene-et-un-dernier-album-annonce</guid>
+      <pubDate>Thu, 31 Dec 2026 20:00:00 GMT</pubDate>
+      <description>NØGEN a fêté ses dix ans en 2026.</description>
+      <content:encoded><![CDATA[<p>NØGEN a fêté ses dix ans en 2026. Le groupe basque a célébré cette étape par dix concerts, avant d'annoncer officiellement, par la voix de ses membres, qu'il publierait en 2027 son dernier disque.</p>
+<p>Les musiciens ont également fait savoir qu'ils entreprendraient à cette occasion une ultime tournée, pour dire au revoir au public qui les a suivis depuis une décennie.</p>
+<p>C'était l'un des sujets évoqués dans <a href="https://www.ici.fr/emissions/ici-euskal-herri-hemengo-magazina-xexili-foix-rekin/besta-giro-noegen-5857555?at_medium=lien_RSS&amp;amp;at_locale=41">BESTA GIRO</a>, la magazine d'ICI Euskal Herria présenté par Xexili Foix, qui dresse un bilan de l'actualité culturelle basque.</p>
+<p>Pour les fans, la fin d'un cycle se profile donc en 2027, avec un album terminal suivi d'une dernière série de dates. Le groupe n'a pas précisé dans cette annonce si la tournée s'arrêterait au Pays basque ou dans d'autres villes.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/emissions/ici-euskal-herri-hemengo-magazina-xexili-foix-rekin/besta-giro-noegen-5857555?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — BESTA GIRO</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Parcel 3 alpha : le bundler JavaScript réécrit en Rust</title>
       <link>https://sca64.github.io/news/articles/dev-ia-parcel-3-alpha-le-bundler-javascript-reecrit-en-rust.html</link>
