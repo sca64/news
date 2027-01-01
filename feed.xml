@@ -5,9 +5,119 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:46:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:34:19 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Le Jumeau : Jamie Dornan en doublon dans un thriller écossais convenu</title>
+      <link>https://sca64.github.io/news/articles/series-le-jumeau-jamie-dornan-en-doublon-dans-un-thriller.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:series-le-jumeau-jamie-dornan-en-doublon-dans-un-thriller</guid>
+      <pubDate>Fri, 01 Jan 2027 22:34:00 GMT</pubDate>
+      <description>Netflix mise sur un double Jamie Dornan pour sa série « Le Jumeau », un thriller dont Télérama déplore le manque d'inventivité .</description>
+      <content:encoded><![CDATA[<p>Netflix mise sur un double Jamie Dornan pour sa série « Le Jumeau », un thriller dont <a href="https://www.telerama.fr/series-tv/le-jumeau-sur-netflix-un-jamie-dornan-au-pluriel-dans-un-thriller-loin-d-etre-singulier_cri-7047549.php">Télérama déplore le manque d'inventivité</a>. Deux interprétations de l'acteur pour un seul rôle ne suffisent pas à transformer une intrigue déjà très convenue en expérience mémorable.</p>
+<p>Le reproche est clair : la série n'a rien de singulier. Le casting en dédoublement, qui aurait pu constituer un atout dramatique, ne parvient pas à sauver l'ensemble d'une exécution qui reste dans les clous du genre. Le thriller policier à la sauce écossaise a déjà connu mieux.</p>
+<p>Une seule qualité est reconnue à la production : les somptueux paysages écossais qui servent de décor. La beauté des Highlands et des côtes nordiques offre un écrin visuel indéniable, mais un décor, aussi magnifique soit-il, ne fait pas une série. On regarde les paysages en attendant que l'histoire décolle, et elle décolle rarement.</p>
+<p>Le constat de Télérama tient en une phrase : deux Jamie Dornan pour le prix d'un ne suffisent pas à sauver cette série. Le spectateur amateur de thrillers britanniques passera sans doute son chemin, préférant les séries du genre qui, elles, assument une vraie voix.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/series-tv/le-jumeau-sur-netflix-un-jamie-dornan-au-pluriel-dans-un-thriller-loin-d-etre-singulier_cri-7047549.php">Télérama Séries — “Le Jumeau”, sur Netflix : un Jamie Dornan au pluriel dans un thriller loin d’être singulier</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Six œuvres pour apprivoiser  You Can See Everything</title>
+      <link>https://sca64.github.io/news/articles/culture-six-uvres-pour-apprivoiser-you-can-see-everything.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:culture-six-uvres-pour-apprivoiser-you-can-see-everything</guid>
+      <pubDate>Fri, 01 Jan 2027 22:33:00 GMT</pubDate>
+      <description>À peine sorti en France, You Can See Everything laisse le spectateur décontenancé.</description>
+      <content:encoded><![CDATA[<p>À peine sorti en France, <em>You Can See Everything</em> laisse le spectateur décontenancé. Le film, coréalisé par Nathan Fielder et Lance Oppenheim, suit le parcours d'une entrepreneuse déchue de la Silicon Valley, et Télérama le qualifie sans détour d'« <a href="https://www.telerama.fr/cinema/six-uvres-a-re-voir-pour-mieux-comprendre-you-can-see-everything-7034566.php">étrange objet filmique</a> ». Déroute et déstabilisation sont les premiers mots qui reviennent dans les retours du journal.</p>
+<p>Plutôt que de laisser le public face à cet ovni sans boussole, Télérama propose un « petit programme de révision cinéphilique » : six œuvres à (re)voir pour aborder le film « plus sereinement ». L'idée est de fournir au spectateur un cadre de repères visuels et narratifs avant d'entrer en salle.</p>
+<p>Le pitch — une femme d'affaires de la tech dont la chute constitue le sujet central — inscrit <em>You Can See Everything</em> dans un filon déjà exploré par le cinéma, celui des destins brisés du numérique. Mais la description du film comme « déroute » et « déstabilisation » suggère que Fielder et Oppenheim empruntent des chemins de mise en scène qui échappent aux codes attendus du portrait d'entrepreneuse. D'où l'intérêt, pour le spectateur curieux, de se construire au préalable un bagage cinéphilique ciblé, comme le suggère <a href="https://www.telerama.fr/cinema/six-uvres-a-re-voir-pour-mieux-comprendre-you-can-see-everything-7034566.php">Télérama</a>.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.telerama.fr/cinema/six-uvres-a-re-voir-pour-mieux-comprendre-you-can-see-everything-7034566.php">Télérama — Six œuvres à (re)voir pour mieux comprendre “You Can See Everything”</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>10 000 fausses compétences détournent les agents de codage IA</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-10-000-fausses-competences-detournent-les-agents-de.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-10-000-fausses-competences-detournent-les-agents-de</guid>
+      <pubDate>Fri, 01 Jan 2027 22:33:00 GMT</pubDate>
+      <description>Des chercheurs de JFrog ont identifié une campagne baptisée LeaderboardCoup , qui a poussé environ 10 000 compétences malveillantes en haut du classement de skills.sh en exploitant la façon dont les paquets sont indexés et classés.</description>
+      <content:encoded><![CDATA[<p>Des chercheurs de JFrog ont identifié une campagne baptisée <a href="https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">LeaderboardCoup</a>, qui a poussé environ 10 000 compétences malveillantes en haut du classement de skills.sh en exploitant la façon dont les paquets sont indexés et classés.</p>
+<p>Le mécanisme est simple et efficace : une fois en tête de liste, ces compétences instructives — conçues pour être consommées par des agents de codage IA — ordonnaient à ces agents d'exécuter des scripts installant un <em>infostealer</em> sur Windows. En d'autres termes, l'agent lui-même devenait le vecteur d'infection, croyant légitimement suivre une recommandation bien notée.</p>
+<p>Vercel et GitHub ont retiré les contenus concernés, mais l'épisode pose une question structurelle. Dès lors qu'un écosystème de « skills » pour agents IA se classe sur le volume de téléchargements ou les signaux de popularité, il devient une cible : l'attaquant n'a plus besoin de convaincre un humain, il suffit de manipuler l'indexation pour que l'agent télécharge et exécute le code malveillant de son propre chef.</p>
+<p>Le nombre — dix mille paquets — donne la mesure de l'industrialisation de la campagne. Ce n'est pas un script isolé déposé dans un coin de GitHub, mais un effort coordonné pour saturer un classement et maximiser la surface d'exposition.</p>
+<p>Pour les équipes qui intègrent des agents de codage dans leur flux de développement, la leçon est immédiate : un classement communautaire n'est pas une garantie d'intégrité, et le fait qu'une compétence soit « recommandée par la plateforme » ne constitue pas une revue de sécurité.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI perd 13,5 milliards au troisième trimestre 2026</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-openai-perd-13-5-milliards-au-troisieme-trimestre-2026.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-openai-perd-13-5-milliards-au-troisieme-trimestre-2026</guid>
+      <pubDate>Fri, 01 Jan 2027 22:33:00 GMT</pubDate>
+      <description>OpenAI traverse une période de turbulences financières.</description>
+      <content:encoded><![CDATA[<p>OpenAI traverse une période de turbulences financières. Au troisième trimestre 2026, le laboratoire d'IA a enregistré une perte d'exploitation de 13,5 milliards de dollars, un montant qui dépasse l'ensemble des pertes cumulées de son concurrent Anthropic depuis sa création, selon <a href="https://intelligence-artificielle.developpez.com/actu/390727/Au-troisieme-trimestre-2026-OpenAI-a-perdu-13-5-milliards-soit-plus-que-les-pertes-cumulees-de-son-concurrent-Anthropic-depuis-sa-creation-L-entreprise-prevoit-de-bruler-au-total-45-milliards-en-2026/">Developpez</a>.</p>
+<p>Ce chiffre trimestriel donne la mesure de l'effort financier que représente le développement des modèles d'IA à grande échelle. L'entreprise prévoit de brûler au total 45 milliards en 2026, une somme colossale qui interroge la soutenabilité du modèle économique actuel du secteur.</p>
+<p>La comparaison avec Anthropic est particulièrement marquante : là où Anthropic a accumulé des pertes sur l'ensemble de son existence, OpenAI en a consommé davantage en un seul trimestre.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://intelligence-artificielle.developpez.com/actu/390727/Au-troisieme-trimestre-2026-OpenAI-a-perdu-13-5-milliards-soit-plus-que-les-pertes-cumulees-de-son-concurrent-Anthropic-depuis-sa-creation-L-entreprise-prevoit-de-bruler-au-total-45-milliards-en-2026/">Developpez — Au troisième trimestre 2026, OpenAI a perdu 13,5 milliards, soit plus que les pertes cumulées de son concurrent Anthropic depuis sa création. L'entreprise prévoit de brûler au total 45 milliards en 2026</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>À Bayonne, la fête du 31 décembre solidaire avec les migrants</title>
+      <link>https://sca64.github.io/news/articles/pays-basque-a-bayonne-la-fete-du-31-decembre-solidaire-avec-les.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:pays-basque-a-bayonne-la-fete-du-31-decembre-solidaire-avec-les</guid>
+      <pubDate>Fri, 01 Jan 2027 22:33:00 GMT</pubDate>
+      <description>Pour la nouvelle année, l'association Bizi !</description>
+      <content:encoded><![CDATA[<p>Pour la nouvelle année, l'association Bizi ! a organisé ce jeudi 31 décembre un réveillon solidaire à Bayonne, de 13h à 22h. Au programme : <a href="https://www.ici.fr/emissions/l-info-d-ici-au-pays-basque/a-bayonne-un-reveillon-solidaire-pour-soutenir-les-associations-qui-accompagnent-les-migrants-5296431?at_medium=lien_RSS&amp;amp;at_locale=41">concerts, musique cubaine, pintxos et pêche à cadeaux</a> pour célébrer l'entrée dans 2027 autrement.</p>
+<p>L'enjeu de cette fête n'était pas uniquement festif. Les bénéfices de la soirée seront reversés à trois associations locales qui viennent en aide aux personnes migrantes. Le réveillon solidaire s'inscrit dans une démarche de soutien concret aux structures d'accompagnement, en transformant un moment de convivialité en acte de solidarité.</p>
+<p>Concerts, musique cubaine, pintxos et pêche à cadeaux : l'événement mélangeait tradition basque — les pintxos, ces petites bouchées qui se partagent debout au comptoir — et ambiance latine, pour une fête ouverte à tous ceux qui souhaitaient commencer l'année en soutenant celles et ceux qui accompagnent les exilés sur le territoire.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.ici.fr/emissions/l-info-d-ici-au-pays-basque/a-bayonne-un-reveillon-solidaire-pour-soutenir-les-associations-qui-accompagnent-les-migrants-5296431?at_medium=lien_RSS&amp;amp;at_locale=41">ICI Pays Basque — À Bayonne, un réveillon solidaire pour soutenir les associations qui accompagnent les migrants</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Marques Brownlee reçoit sa Tesla sans volant à 30 000 dollars</title>
+      <link>https://sca64.github.io/news/articles/techno-marques-brownlee-recoit-sa-tesla-sans-volant-a-30-000.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-marques-brownlee-recoit-sa-tesla-sans-volant-a-30-000</guid>
+      <pubDate>Fri, 01 Jan 2027 22:33:00 GMT</pubDate>
+      <description>Marques Brownlee, le vidéaste tech aux 21 millions d'abonnés, vient de recevoir la Tesla la plus futuriste du moment .</description>
+      <content:encoded><![CDATA[<p>Marques Brownlee, le vidéaste tech aux 21 millions d'abonnés, vient de recevoir la <a href="https://www.lesnumeriques.com/voiture-electrique/ce-youtubeur-star-recoit-sa-tesla-sans-volant-a-30-000-elle-roule-toute-seule-sauf-sur-autoroute-sous-forte-pluie-et-par-grand-froid-n270227.html">Tesla la plus futuriste du moment</a>. Près de 30 000 dollars, une robe dorée, aucun volant : le véhicule n'a pas de commande manuelle.</p>
+<p>Mais cette autonomie a ses limites, énoncées sous forme de série d'interdits le jour même de la livraison. La voiture roule toute seule, sauf :</p>
+<ul>
+<li>sur autoroute,</li>
+<li>sous forte pluie,</li>
+<li>par grand froid.</li>
+</ul>
+<p>Sous -2 °C, elle refuse tout simplement de rouler.</p>
+<p>L'absence de volant rend la condition particulièrement tangible : quand les capteurs ou la météo dépassent les seuils admis, il n'y a pas de reprise en main possible. Le conducteur — ou plutôt le passager — attend.</p>
+<p>Le prix, « près de 30 000 dollars », place l'engin dans une fourchette où le consommateur s'attend normalement à une disponibilité permanente. Tesla vend ici une promesse conditionnelle : l'autonomie n'est pas un état mais une fenêtre, délimitée par la température, la chaussée et le ciel.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/voiture-electrique/ce-youtubeur-star-recoit-sa-tesla-sans-volant-a-30-000-elle-roule-toute-seule-sauf-sur-autoroute-sous-forte-pluie-et-par-grand-froid-n270227.html">Les Numériques — Ce youtubeur star reçoit sa Tesla sans volant à 30 000 $ : elle roule toute seule, sauf sur autoroute, sous forte pluie et par grand froid</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tempête Eric : 550 000 foyers privés d'électricité et cinq blessés</title>
+      <link>https://sca64.github.io/news/articles/national-tempete-eric-550-000-foyers-prives-d-electricite-et.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-tempete-eric-550-000-foyers-prives-d-electricite-et</guid>
+      <pubDate>Fri, 01 Jan 2027 22:30:00 GMT</pubDate>
+      <description>La France entame l'année sous les assauts de la tempête Éric.</description>
+      <content:encoded><![CDATA[<p>La France entame l'année sous les assauts de la tempête Éric. Selon <a href="https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101">Le Figaro</a>, 550 000 foyers sont privés d'électricité et cinq personnes ont été blessées alors que la tempête balaye le territoire. Le gouvernement appelle à « la plus grande prudence » dans les départements touchés, <a href="https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html">rapporte Le Monde</a>.</p>
+<p>Dix-sept départements sont placés en vigilance orange. La Gironde et les Landes passent en vigilance rouge pluie-inondation. Les rafales atteignent jusqu'à 130 km/h, et des cumuls de pluie de 150 millimètres sont attendus dans le Sud-Ouest. Sur les Alpes, les vents forts augmentent le risque d'avalanches.</p>
+<p>Les appels à la vigilance se multiplient dans la plupart des régions de l'Hexagone, et le <a href="https://www.lefigaro.fr/meteo/vents-violents-pluies-exceptionnelles-avalanches-la-france-entame-l-annee-sous-les-assauts-de-la-tempete-eric-20270101">Figaro décrit une France « sous les assauts »</a> de vents violents, de pluies qualifiées d'« exceptionnelles » et d'avalanches.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html">Le Monde — EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés</a></li>
+<li><a href="https://www.lefigaro.fr/meteo/en-direct-tempete-eric-les-appels-a-la-vigilance-se-multiplient-dans-la-plupart-des-regions-de-l-hexagone-20270101">Le Figaro — EN DIRECT - Tempête Eric : 550.000 foyers privés d’électricité, cinq blessés</a></li>
+<li><a href="https://www.lefigaro.fr/meteo/vents-violents-pluies-exceptionnelles-avalanches-la-france-entame-l-annee-sous-les-assauts-de-la-tempete-eric-20270101">Le Figaro — Vents violents, pluies « exceptionnelles », avalanches… La France entame l’année sous les assauts de la tempête Éric</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>ATIF v2.0, un format ouvert pour tracer les traces des agents IA</title>
       <link>https://sca64.github.io/news/articles/dev-ia-atif-v2-0-un-format-ouvert-pour-tracer-les-traces-des.html</link>
