@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATIF v2.0, un format ouvert pour tracer les traces des agents IA — News</title>
+<meta name="description" content="Google et le projet Harbor ont publié la version 2.0 d'ATIF, un format ouvert destiné à enregistrer les exécutions d'agents IA.">
+<link rel="alternate" type="application/rss+xml" title="News" href="https://sca64.github.io/news/feed.xml">
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.6;
+       font: 18px/1.6 -apple-system, system-ui, sans-serif; }
+a { color: inherit; }
+h1 { line-height: 1.25; margin-bottom: .3rem; }
+time { opacity: .6; font-size: .9rem; }
+blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid currentColor; opacity: .85; }
+pre { overflow-x: auto; background: rgba(127,127,127,.14); padding: .8rem; border-radius: 6px; }
+code { font-family: ui-monospace, monospace; font-size: .92em; }
+nav { margin-top: 4rem; border-top: 1px solid rgba(127,127,127,.4); padding-top: 1rem; font-size: .9rem; }
+</style>
+<article>
+<h1>ATIF v2.0, un format ouvert pour tracer les traces des agents IA</h1>
+<time datetime="2027-01-01T05:46:00.000Z">1 janvier 2027</time>
+<p>Google et le projet Harbor ont publié la version 2.0 d'ATIF, un format ouvert destiné à enregistrer les exécutions d'agents IA. L'annonce, relayée par <a href="https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ</a>, marque une tentative de standardiser la façon dont on observe ce que font ces agents — un enjeu de plus en plus pressant à mesure qu'ils prennent en charge des tâches multi-étapes.</p>
+<p>Cette version 2.0 introduit trois nouveautés notables :</p>
+<ul>
+<li>un flux d'événements en ajout seul (<em>append-only streaming</em>), qui empêche la réécriture rétroactive d'un historique de session ;</li>
+<li>une normalisation des appels aux outils (<em>tool calls</em>), pour que les traces restent comparables d'un agent à l'autre ;</li>
+<li>des historiques de sous-agents reliés entre eux, afin de suivre la logique quand un agent principal délègue à un sous-agent.</li>
+</ul>
+<p>Le texte relève toutefois deux limites. D'une part, la cartographie vers OpenTelemetry n'est pas encore achevée, ce qui signifie que l'intégration avec les chaînes d'observabilité existantes reste inaboutie. D'autre part, seuls trois agents convertissent nativement au format — une base étroite pour un standard qui prétend traverser les différents <em>harnesses</em> (cadres d'exécution) du marché.</p>
+<p>Harbor envisage de faire d'ATIF un format par défaut, ce qui lui donnerait un poids de facto dans l'écosystème, mais l'adoption dépendra de la vitesse à laquelle les autres fournisseurs de modèles et de plateformes d'agents emboîteront le pas.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses</a></li>
+</ul>
+</article>
+<nav><a href="../index.html">News</a> · <a href="https://sca64.github.io/news/feed.xml">flux RSS</a></nav>
+</html>

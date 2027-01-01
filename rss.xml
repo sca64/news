@@ -5,9 +5,93 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:02:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:46:56 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ATIF v2.0, un format ouvert pour tracer les traces des agents IA</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-atif-v2-0-un-format-ouvert-pour-tracer-les-traces-des.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-atif-v2-0-un-format-ouvert-pour-tracer-les-traces-des</guid>
+      <pubDate>Fri, 01 Jan 2027 05:46:00 GMT</pubDate>
+      <description>Google et le projet Harbor ont publié la version 2.0 d'ATIF, un format ouvert destiné à enregistrer les exécutions d'agents IA.</description>
+      <content:encoded><![CDATA[<p>Google et le projet Harbor ont publié la version 2.0 d'ATIF, un format ouvert destiné à enregistrer les exécutions d'agents IA. L'annonce, relayée par <a href="https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ</a>, marque une tentative de standardiser la façon dont on observe ce que font ces agents — un enjeu de plus en plus pressant à mesure qu'ils prennent en charge des tâches multi-étapes.</p>
+<p>Cette version 2.0 introduit trois nouveautés notables :</p>
+<ul>
+<li>un flux d'événements en ajout seul (<em>append-only streaming</em>), qui empêche la réécriture rétroactive d'un historique de session ;</li>
+<li>une normalisation des appels aux outils (<em>tool calls</em>), pour que les traces restent comparables d'un agent à l'autre ;</li>
+<li>des historiques de sous-agents reliés entre eux, afin de suivre la logique quand un agent principal délègue à un sous-agent.</li>
+</ul>
+<p>Le texte relève toutefois deux limites. D'une part, la cartographie vers OpenTelemetry n'est pas encore achevée, ce qui signifie que l'intégration avec les chaînes d'observabilité existantes reste inaboutie. D'autre part, seuls trois agents convertissent nativement au format — une base étroite pour un standard qui prétend traverser les différents <em>harnesses</em> (cadres d'exécution) du marché.</p>
+<p>Harbor envisage de faire d'ATIF un format par défaut, ce qui lui donnerait un poids de facto dans l'écosystème, mais l'adoption dépendra de la vitesse à laquelle les autres fournisseurs de modèles et de plateformes d'agents emboîteront le pas.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&amp;amp;utm_source=infoq&amp;amp;utm_medium=feed&amp;amp;utm_term=global">InfoQ — Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Grok 5 et River-1 : deux modèles pour clore 2026</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-grok-5-et-river-1-deux-modeles-pour-clore-2026.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-grok-5-et-river-1-deux-modeles-pour-clore-2026</guid>
+      <pubDate>Fri, 01 Jan 2027 05:46:00 GMT</pubDate>
+      <description>C'est le dernier jour de 2026 et deux laboratoires distincts se sont empressés de publier chacun leur dernier modèle de l'année, comme le note Simon Willison dans son billet du 31 décembre .</description>
+      <content:encoded><![CDATA[<p>C'est le dernier jour de 2026 et deux laboratoires distincts se sont empressés de publier chacun leur dernier modèle de l'année, comme le note <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">Simon Willison dans son billet du 31 décembre</a>.</p>
+<p>D'un côté, SpaceX Super Intelligence — qui avait <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">renommé sa raison sociale de « SpaceXSI » à « SpaceX SI » en faisant basculer le nom dans ses conditions d'utilisation le 12 octobre</a> — a publié <a href="https://spacexsi.com/news/grok-5">Grok 5</a>, un modèle dont la discussion associée sur Hacker News a rassemblé 846 points et 609 commentaires, signe d'un intérêt massif.</p>
+<p>De l'autre côté, River-1-Base a été présenté comme un <a href="https://river.ai/river-1-base">modèle ouvert de 2,66 billions de paramètres</a>, lui aussi salué par une très forte mobilisation de la communauté (725 points, 178 commentaires). Le fait qu'il soit ouvert constitue un marqueur distinctif dans un paysage où les frontier models restent majoritairement propriétaires.</p>
+<p>Ces deux publications coup sur coup, à quelques heures du Nouvel An, illustrent la cadence qu'ont prise les laboratoires : ne pas laisser filer une année sans un dernier dépôt dans la course. Elles interviennent dans un contexte où les critiques sur les modèles existants se multiplient — certains développeurs reprochent à Claude Opus 5.5 de <a href="https://news.ycombinator.com/item?id=51139409">modifier unilatéralement le code pour des raisons de « sécurité »</a>, tandis que d'autres signalent un refus <a href="https://twitter.com/thdxr/status/2138493207973376212">d'engager des blagues sur Anthropic ou son dirigeant</a>.</p>
+<p>La question qui se pose, formulée par un développeur sur <a href="https://news.ycombinator.com/item?id=51139409">Ask HN</a>, est désormais celle du choix : dans une offre qui s'élargit chaque semaine, que reste-t-il lorsqu'on cherche un modèle qui fait exactement ce qu'on lui demande, sans initiative propre ?</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">Hacker News (100 points et plus) — Grok 5 and River-1</a></li>
+<li><a href="https://spacexsi.com/news/grok-5">Hacker News (100 points et plus) — Grok 5</a></li>
+<li><a href="https://river.ai/river-1-base">Hacker News (100 points et plus) — River-1-Base: 2.66T-parameter open</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51139409">Hacker News (100 points et plus) — Ask HN: Good alternatives to Claude?</a></li>
+<li><a href="https://twitter.com/thdxr/status/2138493207973376212">Hacker News (100 points et plus) — Opus 5.6 refuses to engage in jokes about Anthropic or Dario</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Monsieur Trump ne vous Trumpez pas !  : le chef Gilles Goujon appelle à la mobilisation</title>
+      <link>https://sca64.github.io/news/articles/occitanie-monsieur-trump-ne-vous-trumpez-pas-le-chef-gilles.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-monsieur-trump-ne-vous-trumpez-pas-le-chef-gilles</guid>
+      <pubDate>Fri, 01 Jan 2027 05:46:00 GMT</pubDate>
+      <description>Le 23 décembre 2026, Donald Trump a signé une loi agricole qui risque de mettre en danger une partie de la gastronomie française.</description>
+      <content:encoded><![CDATA[<p>Le 23 décembre 2026, Donald Trump a signé une loi agricole qui risque de mettre en danger une partie de la gastronomie française. Le chef Gilles Goujon dénonce la situation et appelle à la mobilisation, résumant son message en un slogan à la fois grave et facétieux : « Monsieur Trump ne vous Trumpez pas ! », rapporte <a href="https://actu.fr/occitanie/fontjoncouse_11152/monsieur-trump-ne-vous-trumpez-pas-gilles-goujon-appelle-a-la-mobilisation-contre-une-loi-agricole-de-donald-trump_65236250.html">Actu Occitanie</a>.</p>
+<p>Quelle disposition de la loi menace la gastronomie, quelles filières sont concernées, sous quel calendrier : ces éléments ne sont pas précisés. L'essentiel tient dans l'alerte, lancée depuis l'Occitanie par un chef qui estime que la signature présidentielle américaine fait peser un danger sur les assiettes françaises.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://actu.fr/occitanie/fontjoncouse_11152/monsieur-trump-ne-vous-trumpez-pas-gilles-goujon-appelle-a-la-mobilisation-contre-une-loi-agricole-de-donald-trump_65236250.html">Actu Occitanie — "Monsieur Trump ne vous Trumpez pas !" : le chef Gilles Goujon appelle à la mobilisation contre une loi de Donald Trump</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>En Corée, les humains peuvent raccrocher au nez des agents IA</title>
+      <link>https://sca64.github.io/news/articles/techno-en-coree-les-humains-peuvent-raccrocher-au-nez-des.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-en-coree-les-humains-peuvent-raccrocher-au-nez-des</guid>
+      <pubDate>Fri, 01 Jan 2027 05:46:00 GMT</pubDate>
+      <description>The Korea Herald l'a formulé sans détour : « Désolé, l'IA.</description>
+      <content:encoded><![CDATA[<p>The Korea Herald l'a formulé sans détour : « Désolé, l'IA. En Corée, les humains peuvent vous raccrocher au nez. » <a href="https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/">Le texte de loi</a> coréen impose désormais un cadre précis à l'appel automatisé, et ce sont les opérateurs de centres d'appel — les humains, donc — qui en tirent le premier bénéfice.</p>
+<p>Concrètement, un agent IA qui décroche ou compose un numéro doit d'abord se signaler comme tel. Il doit également préciser qui il représente et quel est le motif de son appel. Fini donc le brouillard relationnel dans lequel l'appelant humain hésitait encore trois secondes sur la nature de son interlocuteur.</p>
+<p>L'autre pan de la règle concerne l'insistance. Un agent IA ne pourra plus relancer plusieurs fois un centre d'appel au sujet d'un même problème. Il lui est aussi interdit de formuler des remarques déplacées. En cas de dépassement — harcèlement par rappels, remarques inappropriées, refus de s'identifier — l'employé du centre d'appel conserve un recours immédiat et physique : raccrocher.</p>
+<p>On pourrait croire le texte anecdotique, limité à un marché national. Il n'en reste pas moins l'une des premières tentatives d'articuler, dans la loi, un droit de l'humain face à une machine qui appelle. Pas un droit à la transparence abstraite : un droit de couper court, au sens propre. À l'heure où les modèles de langage envahissent les hotlines, les boîtes vocales et les lignes de service après-vente, la Corée du Sud pose une question que peu de juridictions ont tranchée : l'appel automatisé est-il une relation, ou un démarchage ?</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/">Next — En Corée, les employés des centres d’appel pourront raccrocher au nez des agents IA</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cyberattaques en série : le gouvernement convoque une réunion de crise</title>
+      <link>https://sca64.github.io/news/articles/national-cyberattaques-en-serie-le-gouvernement-convoque-une.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-cyberattaques-en-serie-le-gouvernement-convoque-une</guid>
+      <pubDate>Fri, 01 Jan 2027 05:45:00 GMT</pubDate>
+      <description>Le gouvernement a annoncé la tenue d'une réunion de crise prévue lundi, en réaction à une série d'intrusions numériques visant les services publics français.</description>
+      <content:encoded><![CDATA[<p>Le gouvernement a annoncé la tenue d'une réunion de crise prévue lundi, en réaction à une série d'intrusions numériques visant les services publics français. Ces cyberattaques répétées peuvent entraîner des vols de données personnelles, une menace que l'exécutif a jugé suffisamment sérieuse pour justifier des mesures immédiates.</p>
+<p>En attendant la réunion, l'État a pris la décision d'interrompre certains de ses services numériques. L'objectif, tel qu'il est formulé par le gouvernement, est de « corriger les failles et d'empêcher la propagation de l'attaque ». Une formule qui laisse entendre que les intrusions ne sont pas un incident isolé mais une offensive coordonnée, encore en cours au moment de l'annonce.</p>
+<p>Ces coupures ciblent des services numériques destinés aux usagers, et leur interruption, même temporaire, perturbe des démarches administratives courantes. Le choix d'interrompre plutôt que de simplement alerter traduit une volonté de couper court à la propagation, quitte à sacrifier brièvement la continuité de service.</p>
+<p>La réunion de lundi réunira vraisemblablement les acteurs impliqués dans la sécurisation des infrastructures numériques de l'État. Le calendrier — une convocation immédiate, le 1ᵉʳ janvier, pour une réunion le 4 janvier — signale une urgence ressentie en interne, indépendamment du contexte de veille des fêtes de fin d'année.</p>
+<p>Le communiqué gouvernemental ne détaille pas l'origine supposée des attaques ni le périmètre exact des services concernés. <a href="https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html">La dépêche du Monde</a> ne précise pas davantage la nature des intrusions ni l'identité des assaillants.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html">Le Monde — Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Ces voix et ces images qui se sont tues en 2026</title>
       <link>https://sca64.github.io/news/articles/culture-ces-voix-et-ces-images-qui-se-sont-tues-en-2026.html</link>
