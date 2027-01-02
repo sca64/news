@@ -5,9 +5,67 @@
     <link>https://sca64.github.io/news</link>
     <description>Flux RSS de mes articles.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 22:34:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:47:48 GMT</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://sca64.github.io/news/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Travis CI annonce sa fermeture pour juillet 2027</title>
+      <link>https://sca64.github.io/news/articles/dev-ia-travis-ci-annonce-sa-fermeture-pour-juillet-2027.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:dev-ia-travis-ci-annonce-sa-fermeture-pour-juillet-2027</guid>
+      <pubDate>Sat, 02 Jan 2027 05:46:00 GMT</pubDate>
+      <description>Travis CI a informé ses clients, par une notification envoyée récemment, de l'arrêt définitif de sa plateforme CI/CD en ligne d'ici juillet 2027.</description>
+      <content:encoded><![CDATA[<p>Travis CI a informé ses clients, par une notification envoyée récemment, de l'arrêt définitif de sa plateforme CI/CD en ligne d'ici juillet 2027. Dans le message, l'équipe écrit : « The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform. » Elle y exprime sa gratitude pour le soutien de la communauté des développeurs et pour la possibilité de « livrer des solutions CI/CD innovantes » au fil des années.</p>
+<p>Un utilisateur, qui a partagé la capture sur <a href="https://news.ycombinator.com/item?id=51150413">Hacker News</a> dans un fil « Tell HN », explique utiliser Travis CI depuis un moment et avoir reçu l'alerte « hier ». Le fil a franchi la barre des cent points.</p>
+<p>Pour les équipes dont les pipelines reposent encore sur Travis CI, l'annonce impose une migration. Le calendrier détaillé et le devenir du code source ou des plans existants ne figurent pas dans le message rapporté.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://news.ycombinator.com/item?id=51150413">Hacker News (100 points et plus) — Tell HN: Travis CI shutting down by July 2027</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Chameau, lama, buffle ou cochon : un sanctuaire animalier à Agde</title>
+      <link>https://sca64.github.io/news/articles/occitanie-chameau-lama-buffle-ou-cochon-un-sanctuaire-animalier.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:occitanie-chameau-lama-buffle-ou-cochon-un-sanctuaire-animalier</guid>
+      <pubDate>Sat, 02 Jan 2027 05:46:00 GMT</pubDate>
+      <description>À Agde, dans l'Hérault, à proximité du canal du Midi, une ferme pas tout à fait comme les autres accueille environ 70 animaux abandonnés.</description>
+      <content:encoded><![CDATA[<p>À Agde, dans l'Hérault, à proximité du canal du Midi, une ferme pas tout à fait comme les autres accueille environ 70 animaux abandonnés. Chameaux, lamas, buffles, cochons : tous partagent un point commun, celui d'avoir été issus de cirques ou destinés à être abattus.</p>
+<p>Ce sanctuaire à vocation associative propose un modèle économique et éthique singulier, où les pensionnaires trouvent une fin de vie digne plutôt qu'une fin tout court. Les animaux « retraités » de la piste circassienne ou arrachés aux abattoirs y sont recueillis, soignés, accueillis.</p>
+<p>L'association ouvre ses portes aux visiteurs, sur réservation uniquement. Une démarche qui mêle pédagogie et protection animale, dans un cadre naturel au bord du canal du Midi.</p>
+<p><a href="https://france3-regions.franceinfo.fr/occitanie/herault/agde/chameau-lama-buffle-ou-cochon-cette-ferme-pedagogique-recueille-les-animaux-de-cirque-retraites-ou-sauves-des-abattoirs-3474149.html">« Cette ferme pédagogique recueille les animaux de cirque retraités ou sauvés des abattoirs »</a>, <em>France 3 Occitanie</em>.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://france3-regions.franceinfo.fr/occitanie/herault/agde/chameau-lama-buffle-ou-cochon-cette-ferme-pedagogique-recueille-les-animaux-de-cirque-retraites-ou-sauves-des-abattoirs-3474149.html">France 3 Occitanie — Chameau, lama, buffle ou cochon : cette ferme pédagogique recueille les animaux de cirque retraités ou sauvés des abattoirs</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Il ressuscite une Tesla morte à 480 000 km avec une pièce à 280 €</title>
+      <link>https://sca64.github.io/news/articles/techno-il-ressuscite-une-tesla-morte-a-480-000-km-avec-une.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:techno-il-ressuscite-une-tesla-morte-a-480-000-km-avec-une</guid>
+      <pubDate>Sat, 02 Jan 2027 05:46:00 GMT</pubDate>
+      <description>Aux enchères, la Tesla Model S ne valait plus grand-chose.</description>
+      <content:encoded><![CDATA[<p>Aux enchères, la Tesla Model S ne valait plus grand-chose. Livrée inerte sur le plateau d'une dépanneuse, sa batterie de plus de 450 kg refusait obstinément de se recharger. Le youtubeur floridien qui l'a achetée avait pourtant dépensé plusieurs centaines d'euros pour une voiture qui, à l'époque de sa sortie, coûtait 110 000 € neuve.</p>
+<p>Le diagnostic tomba comme un couperet : remplacer la batterie reviendrait à environ 14 000 €, soit quatre fois le prix de la voiture elle-même. Le marché de l'occasion avait parlé, et avec 480 000 km au compteur, la Model S n'était plus qu'une carcasse coûteuse.</p>
+<p>Le youtubeur a fait un autre choix. Il a descendu le pack entier sur une palette, puis l'a ouvert lui-même, sans jamais l'avoir fait. À l'intérieur, il a identifié un composant défectueux et l'a remplacé par une pièce à 280 €. La batterie a repris vie. L'opération entière — main-d'œuvre comprise — aura coûté une fraction du prix du remplacement officiel.</p>
+<p><a href="https://www.lesnumeriques.com/voiture-electrique/il-achete-une-tesla-morte-aux-encheres-a-480-000-km-au-lieu-de-payer-14-000-pour-une-batterie-neuve-il-la-ressuscite-avec-une-piece-a-280-429-n270004.html">Cette histoire</a> est plus qu'une anecdote de bricolage : elle illustre un point de friction central de la voiture électrique. Quand le pack batterie est inaccessible ou surdimensionné en coût de remplacement, le véhicule tout entier devient un bien jetable au moindre faux contact. Or un composant à 280 € peut suffire à relancer une auto de 480 000 km.</p>
+<p>Le geste du youtubeur — ouvrir sans filet, sans habitude — relève aussi d'un droit à l'auto-réparation que peu de constructeurs facilitent réellement. La vidéo de l'intervention a depuis fait le tour des réseaux.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lesnumeriques.com/voiture-electrique/il-achete-une-tesla-morte-aux-encheres-a-480-000-km-au-lieu-de-payer-14-000-pour-une-batterie-neuve-il-la-ressuscite-avec-une-piece-a-280-429-n270004.html">Les Numériques — Il achète une Tesla morte aux enchères à 480 000 km : au lieu de payer 14 000 € pour une batterie neuve, il la ressuscite avec une pièce à 280 €</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cyberattaque au Logement : un pirate revendique 1,5 milliard de lignes</title>
+      <link>https://sca64.github.io/news/articles/national-cyberattaque-au-logement-un-pirate-revendique-1-5.html</link>
+      <guid isPermaLink="false">https://sca64.github.io/news:article:national-cyberattaque-au-logement-un-pirate-revendique-1-5</guid>
+      <pubDate>Sat, 02 Jan 2027 05:45:00 GMT</pubDate>
+      <description>Un pirate informatique revendique une vaste cyberattaque contre le ministère du Logement et de la Ville.</description>
+      <content:encoded><![CDATA[<p>Un pirate informatique revendique une vaste cyberattaque contre le ministère du Logement et de la Ville. Il affirme avoir dérobé près de 1,5 milliard de lignes de données, dont certaines particulièrement sensibles, selon <a href="https://www.lefigaro.fr/secteur/high-tech/un-pirate-revendique-une-vaste-cyberattaque-contre-le-ministere-du-logement-et-de-la-ville-20270101">Le Figaro</a>.</p>
+<p>Le même pirate aurait déjà ciblé le cadastre et l'Assemblée nationale ces derniers jours. Le ministère n'a, à ce stade, pas confirmé cette fuite.</p>
+<p>Sources</p>
+<ul>
+<li><a href="https://www.lefigaro.fr/secteur/high-tech/un-pirate-revendique-une-vaste-cyberattaque-contre-le-ministere-du-logement-et-de-la-ville-20270101">Le Figaro — Un pirate revendique une vaste cyberattaque contre le ministère du Logement et de la Ville</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Le Jumeau : Jamie Dornan en doublon dans un thriller écossais convenu</title>
       <link>https://sca64.github.io/news/articles/series-le-jumeau-jamie-dornan-en-doublon-dans-un-thriller.html</link>
